@@ -1,0 +1,78 @@
+{
+  "comparisons": 291998,
+  "runs": [
+    {
+      "profile": "B",
+      "cps": 3,
+      "seed": 1,
+      "completionSeconds": 1313,
+      "actions": 4448,
+      "maxDifference": 0,
+      "firstDifference": null
+    },
+    {
+      "profile": "B",
+      "cps": 5,
+      "seed": 2026,
+      "completionSeconds": 1214,
+      "actions": 6533,
+      "maxDifference": 0,
+      "firstDifference": null
+    },
+    {
+      "profile": "B",
+      "cps": 10,
+      "seed": 97,
+      "completionSeconds": 1058,
+      "actions": 10976,
+      "maxDifference": 0,
+      "firstDifference": null
+    },
+    {
+      "profile": "C",
+      "cps": 3,
+      "seed": 97,
+      "completionSeconds": 1058,
+      "actions": 3601,
+      "maxDifference": 0,
+      "firstDifference": null
+    },
+    {
+      "profile": "C",
+      "cps": 5,
+      "seed": 1,
+      "completionSeconds": 975,
+      "actions": 5303,
+      "maxDifference": 0,
+      "firstDifference": null
+    },
+    {
+      "profile": "C",
+      "cps": 10,
+      "seed": 2026,
+      "completionSeconds": 883,
+      "actions": 9253,
+      "maxDifference": 0,
+      "firstDifference": null
+    },
+    {
+      "profile": "A",
+      "cps": 0.3333333333333333,
+      "seed": 2026,
+      "completionSeconds": 3488,
+      "actions": 1408,
+      "maxDifference": 0,
+      "firstDifference": null
+    },
+    {
+      "profile": "D",
+      "cps": 0,
+      "seed": 1,
+      "completionSeconds": 3322,
+      "actions": 192,
+      "maxDifference": 0,
+      "firstDifference": null
+    }
+  ],
+  "scope": "Full audited policy action traces replayed against actual shipping classic.js, with real Golden Present engine, fake DOM/clock. Numerical differences are reported, never silently rebalanced."
+}

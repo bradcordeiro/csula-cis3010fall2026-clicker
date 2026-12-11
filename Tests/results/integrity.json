@@ -1,0 +1,19 @@
+{
+  "result": "PASS",
+  "v170OriginalFilesVerifiedUnchanged": 272,
+  "v170ZipSHA256": "6b9bd38327ea49fe6e6b1956bb729d10a15c9a882b4b2d0f3bc1fa71270c153d",
+  "originalArtAndAudioByteIdentical": 178,
+  "unchangedGoldenEngineAndAllCSS": true,
+  "modifiedRuntimeFiles": [
+    "demo.js",
+    "conveyor-motion.js",
+    "atmosphere.js",
+    "classic-ui.js",
+    "index.html",
+    "classic.js"
+  ],
+  "normalGameHasNoTestHooks": true,
+  "normalHtmlResourcesChecked": 10,
+  "cssResourceReferencesChecked": 62,
+  "javascriptSyntaxFilesChecked": 10
+}

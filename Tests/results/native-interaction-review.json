@@ -1,0 +1,21 @@
+{
+  "result": "PASS",
+  "method": "Native mouse/keyboard actions in Chrome. Fresh-game mode used actual browser localStorage, not fixture Map.",
+  "checks": [
+    "Started with zero presents, one per click, zero PPS",
+    "25 native present clicks awarded 25 lifetime presents",
+    "Purchased Elf for 25; owned count 1; PPS 1; next price 29",
+    "Reload restored purchased Elf and balance while production continued",
+    "Music and Sound Effects toggled independently and restored after reload",
+    "All three decorative effects toggled independently and restored after reload",
+    "Reset confirmation cancellation preserved Elf and balance",
+    "Confirmed reset returned balance/ownership/PPS to zero and base price 25",
+    "Native treat purchase in early fixture raised PPS 152 to 159.6",
+    "Purchased Gingerbread inspectable and read-only through Stats collection",
+    "Actual early/mid/late and 320px screenshots captured"
+  ],
+  "notes": [
+    "No auditory quality assessment",
+    "A stale v1.7.0 label in fresh-test mode was found during review; corrected before delivery"
+  ]
+}

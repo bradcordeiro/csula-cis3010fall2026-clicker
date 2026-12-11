@@ -1,0 +1,11 @@
+# Known limitations
+
+- Browser interaction and rendering tests used Chrome through an HTTP preview. Windows and other physical devices were not available. Opening the extracted ZIP through `file://` was verified by path/dependency inspection, not a Windows browser run.
+- Browsers may isolate localStorage by file path or origin. If an extracted copy cannot see v1.7.0’s save, it starts a separate new save; it does not erase the old one. Keep the previous folder/browser profile. The game retains its existing storage-unavailable warning behavior.
+- Manual fixture pages are self-contained, with their own saved prefix. Full automated iframe harnesses require same-origin access, which some browsers restrict for local files. This restriction affects test harness automation, not the normal game. Optional Node regression scripts require Node only to rerun tests; playing requires no installation.
+- Browser checks use isolated clocks/save Maps and emulated touch/reduced-motion events where labeled. Native mouse/keyboard review verified an actual treat purchase and collection inspection. These checks are not full human playthroughs or physical touchscreen tests.
+- Audio files and settings code were preserved. Browser tests observed purchase playback requests and settings independence; subjective sound quality/audibility was not evaluated. No new audio is added; manual present clicking stays silent.
+- Simulations are policy-based predictions. They cannot establish enjoyment or predict an individual player’s completion time. No full developer playthrough is requested for this update.
+- Floating-point arithmetic is retained, including the original three-decimal currency accounting and whole-number currency display. Permanent multipliers are not rounded before clicking calculations. Department text rounds for display; minor last-decimal differences between displayed department sums and precise total PPS are possible.
+
+No unresolved treat functionality failure was found in the executed tests. Test-harness issues found and fixed: the fixture driver initially executed before deferred game scripts; one test-helper comparison did not handle `undefined`; the fresh-test version label was stale; browser selector/scroll retries were resolved by reading the current UI. These were test tooling issues, not changed economy parameters.

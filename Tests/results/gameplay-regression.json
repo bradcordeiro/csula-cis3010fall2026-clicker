@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "assertions": 2908,
+  "bulkQuotes": 288,
+  "upgrades": 86,
+  "clickFormulaCases": 960,
+  "existingEconomyIdentical": true,
+  "unchangedGameplayFunctions": 9,
+  "savingAndMigration": "PASS"
+}

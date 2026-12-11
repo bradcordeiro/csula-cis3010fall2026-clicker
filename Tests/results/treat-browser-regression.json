@@ -1,0 +1,4249 @@
+{
+  "result": "PASS",
+  "assertions": 779,
+  "failed": 0,
+  "checks": [
+    {
+      "pass": true,
+      "name": "ownership factor 0",
+      "detail": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 0",
+      "detail": {
+        "actual": 1165,
+        "expected": 1165
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 0",
+      "detail": {
+        "actual": 41,
+        "expected": 41
+      }
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 0",
+      "detail": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 1",
+      "detail": {
+        "actual": 1.05,
+        "expected": 1.05
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 1",
+      "detail": {
+        "actual": 1223.25,
+        "expected": 1223.25
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 1",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 1/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 1/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 1",
+      "detail": {
+        "actual": 1.05,
+        "expected": 1.05
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 2",
+      "detail": {
+        "actual": 1.05,
+        "expected": 1.05
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 2",
+      "detail": {
+        "actual": 1223.25,
+        "expected": 1223.25
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 2",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 2/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 2/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 2",
+      "detail": {
+        "actual": 1.05,
+        "expected": 1.05
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 3",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 3",
+      "detail": {
+        "actual": 1284.4125000000001,
+        "expected": 1284.4125000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 3",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 3/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 3/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 3/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 3/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 3",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 4",
+      "detail": {
+        "actual": 1.05,
+        "expected": 1.05
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 4",
+      "detail": {
+        "actual": 1223.25,
+        "expected": 1223.25
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 4",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 4/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 4/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 4",
+      "detail": {
+        "actual": 1.05,
+        "expected": 1.05
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 5",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 5",
+      "detail": {
+        "actual": 1284.4125000000001,
+        "expected": 1284.4125000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 5",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 5/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 5/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 5/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 5/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 5",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 6",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 6",
+      "detail": {
+        "actual": 1284.4125000000001,
+        "expected": 1284.4125000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 6",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 6/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 6/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 6/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 6/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 6",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 7",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 7",
+      "detail": {
+        "actual": 1348.633125,
+        "expected": 1348.633125
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 7",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 7/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 7/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 7/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 7/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 7/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 7/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 7",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 8",
+      "detail": {
+        "actual": 1.05,
+        "expected": 1.05
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 8",
+      "detail": {
+        "actual": 1223.25,
+        "expected": 1223.25
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 8",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 8/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 8/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 8",
+      "detail": {
+        "actual": 1.05,
+        "expected": 1.05
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 9",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 9",
+      "detail": {
+        "actual": 1284.4125000000001,
+        "expected": 1284.4125000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 9",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 9/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 9/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 9/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 9/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 9",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 10",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 10",
+      "detail": {
+        "actual": 1284.4125000000001,
+        "expected": 1284.4125000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 10",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 10/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 10/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 10/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 10/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 10",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 11",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 11",
+      "detail": {
+        "actual": 1348.633125,
+        "expected": 1348.633125
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 11",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 11/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 11/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 11/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 11/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 11/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 11/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 11",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 12",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 12",
+      "detail": {
+        "actual": 1284.4125000000001,
+        "expected": 1284.4125000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 12",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 12/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 12/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 12/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 12/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 12",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 13",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 13",
+      "detail": {
+        "actual": 1348.633125,
+        "expected": 1348.633125
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 13",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 13/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 13/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 13/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 13/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 13/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 13/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 13",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 14",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 14",
+      "detail": {
+        "actual": 1348.633125,
+        "expected": 1348.633125
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 14",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 14/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 14/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 14/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 14/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 14/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 14/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 14",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 15",
+      "detail": {
+        "actual": 1.2155062500000002,
+        "expected": 1.2155062500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 15",
+      "detail": {
+        "actual": 1416.0647812500004,
+        "expected": 1416.0647812500004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 15",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 15/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 15/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 15/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 15/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 15/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 15/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 15/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 15/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 15",
+      "detail": {
+        "actual": 1.2155062500000002,
+        "expected": 1.2155062500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 16",
+      "detail": {
+        "actual": 1.05,
+        "expected": 1.05
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 16",
+      "detail": {
+        "actual": 1223.25,
+        "expected": 1223.25
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 16",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 16/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 16/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 16",
+      "detail": {
+        "actual": 1.05,
+        "expected": 1.05
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 17",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 17",
+      "detail": {
+        "actual": 1284.4125000000001,
+        "expected": 1284.4125000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 17",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 17/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 17/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 17/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 17/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 17",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 18",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 18",
+      "detail": {
+        "actual": 1284.4125000000001,
+        "expected": 1284.4125000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 18",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 18/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 18/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 18/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 18/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 18",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 19",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 19",
+      "detail": {
+        "actual": 1348.633125,
+        "expected": 1348.633125
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 19",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 19/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 19/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 19/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 19/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 19/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 19/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 19",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 20",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 20",
+      "detail": {
+        "actual": 1284.4125000000001,
+        "expected": 1284.4125000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 20",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 20/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 20/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 20/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 20/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 20",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 21",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 21",
+      "detail": {
+        "actual": 1348.633125,
+        "expected": 1348.633125
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 21",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 21/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 21/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 21/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 21/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 21/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 21/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 21",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 22",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 22",
+      "detail": {
+        "actual": 1348.633125,
+        "expected": 1348.633125
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 22",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 22/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 22/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 22/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 22/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 22/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 22/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 22",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 23",
+      "detail": {
+        "actual": 1.2155062500000002,
+        "expected": 1.2155062500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 23",
+      "detail": {
+        "actual": 1416.0647812500004,
+        "expected": 1416.0647812500004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 23",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 23/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 23/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 23/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 23/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 23/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 23/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 23/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 23/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 23",
+      "detail": {
+        "actual": 1.2155062500000002,
+        "expected": 1.2155062500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 24",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 24",
+      "detail": {
+        "actual": 1284.4125000000001,
+        "expected": 1284.4125000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 24",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 24/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 24/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 24/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 24/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 24",
+      "detail": {
+        "actual": 1.1025,
+        "expected": 1.1025
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 25",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 25",
+      "detail": {
+        "actual": 1348.633125,
+        "expected": 1348.633125
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 25",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 25/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 25/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 25/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 25/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 25/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 25/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 25",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 26",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 26",
+      "detail": {
+        "actual": 1348.633125,
+        "expected": 1348.633125
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 26",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 26/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 26/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 26/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 26/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 26/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 26/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 26",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 27",
+      "detail": {
+        "actual": 1.2155062500000002,
+        "expected": 1.2155062500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 27",
+      "detail": {
+        "actual": 1416.0647812500004,
+        "expected": 1416.0647812500004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 27",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 27/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 27/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 27/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 27/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 27/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 27/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 27/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 27/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 27",
+      "detail": {
+        "actual": 1.2155062500000002,
+        "expected": 1.2155062500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 28",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 28",
+      "detail": {
+        "actual": 1348.633125,
+        "expected": 1348.633125
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 28",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 28/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 28/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 28/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 28/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 28/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 28/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 28",
+      "detail": {
+        "actual": 1.1576250000000001,
+        "expected": 1.1576250000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 29",
+      "detail": {
+        "actual": 1.2155062500000002,
+        "expected": 1.2155062500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 29",
+      "detail": {
+        "actual": 1416.0647812500004,
+        "expected": 1416.0647812500004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 29",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 29/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 29/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 29/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 29/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 29/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 29/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 29/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 29/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 29",
+      "detail": {
+        "actual": 1.2155062500000002,
+        "expected": 1.2155062500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 30",
+      "detail": {
+        "actual": 1.2155062500000002,
+        "expected": 1.2155062500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 30",
+      "detail": {
+        "actual": 1416.0647812500004,
+        "expected": 1416.0647812500004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 30",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 30/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 30/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 30/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 30/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 30/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 30/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 30/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 30/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 30",
+      "detail": {
+        "actual": 1.2155062500000002,
+        "expected": 1.2155062500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 31",
+      "detail": {
+        "actual": 1.2762815625000004,
+        "expected": 1.2762815625000004
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 31",
+      "detail": {
+        "actual": 1486.8680203125004,
+        "expected": 1486.8680203125004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 31",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 31/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 31/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 31/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 31/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 31/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 31/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 31/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 31/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 31/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 31/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 31",
+      "detail": {
+        "actual": 1.2762815625000004,
+        "expected": 1.2762815625000004
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 32",
+      "detail": {
+        "actual": 1.1,
+        "expected": 1.1
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 32",
+      "detail": {
+        "actual": 1281.5,
+        "expected": 1281.5
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 32",
+      "detail": {
+        "actual": 42,
+        "expected": 42
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 32/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 32/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 32",
+      "detail": {
+        "actual": 1.1,
+        "expected": 1.1
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 33",
+      "detail": {
+        "actual": 1.1550000000000002,
+        "expected": 1.1550000000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 33",
+      "detail": {
+        "actual": 1345.5750000000003,
+        "expected": 1345.5750000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 33",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 33/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 33/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 33/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 33/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 33",
+      "detail": {
+        "actual": 1.1550000000000002,
+        "expected": 1.1550000000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 34",
+      "detail": {
+        "actual": 1.1550000000000002,
+        "expected": 1.1550000000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 34",
+      "detail": {
+        "actual": 1345.5750000000003,
+        "expected": 1345.5750000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 34",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 34/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 34/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 34/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 34/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 34",
+      "detail": {
+        "actual": 1.1550000000000002,
+        "expected": 1.1550000000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 35",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 35",
+      "detail": {
+        "actual": 1412.8537500000002,
+        "expected": 1412.8537500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 35",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 35/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 35/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 35/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 35/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 35/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 35/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 35",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 36",
+      "detail": {
+        "actual": 1.1550000000000002,
+        "expected": 1.1550000000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 36",
+      "detail": {
+        "actual": 1345.5750000000003,
+        "expected": 1345.5750000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 36",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 36/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 36/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 36/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 36/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 36",
+      "detail": {
+        "actual": 1.1550000000000002,
+        "expected": 1.1550000000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 37",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 37",
+      "detail": {
+        "actual": 1412.8537500000002,
+        "expected": 1412.8537500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 37",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 37/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 37/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 37/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 37/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 37/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 37/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 37",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 38",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 38",
+      "detail": {
+        "actual": 1412.8537500000002,
+        "expected": 1412.8537500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 38",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 38/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 38/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 38/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 38/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 38/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 38/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 38",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 39",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 39",
+      "detail": {
+        "actual": 1483.4964375000004,
+        "expected": 1483.4964375000004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 39",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 39/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 39/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 39/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 39/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 39/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 39/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 39/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 39/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 39",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 40",
+      "detail": {
+        "actual": 1.1550000000000002,
+        "expected": 1.1550000000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 40",
+      "detail": {
+        "actual": 1345.5750000000003,
+        "expected": 1345.5750000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 40",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 40/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 40/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 40/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 40/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 40",
+      "detail": {
+        "actual": 1.1550000000000002,
+        "expected": 1.1550000000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 41",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 41",
+      "detail": {
+        "actual": 1412.8537500000002,
+        "expected": 1412.8537500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 41",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 41/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 41/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 41/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 41/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 41/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 41/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 41",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 42",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 42",
+      "detail": {
+        "actual": 1412.8537500000002,
+        "expected": 1412.8537500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 42",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 42/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 42/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 42/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 42/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 42/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 42/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 42",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 43",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 43",
+      "detail": {
+        "actual": 1483.4964375000004,
+        "expected": 1483.4964375000004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 43",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 43/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 43/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 43/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 43/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 43/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 43/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 43/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 43/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 43",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 44",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 44",
+      "detail": {
+        "actual": 1412.8537500000002,
+        "expected": 1412.8537500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 44",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 44/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 44/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 44/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 44/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 44/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 44/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 44",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 45",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 45",
+      "detail": {
+        "actual": 1483.4964375000004,
+        "expected": 1483.4964375000004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 45",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 45/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 45/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 45/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 45/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 45/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 45/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 45/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 45/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 45",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 46",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 46",
+      "detail": {
+        "actual": 1483.4964375000004,
+        "expected": 1483.4964375000004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 46",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 46/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 46/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 46/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 46/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 46/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 46/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 46/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 46/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 46",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 47",
+      "detail": {
+        "actual": 1.3370568750000003,
+        "expected": 1.3370568750000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 47",
+      "detail": {
+        "actual": 1557.6712593750003,
+        "expected": 1557.6712593750003
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 47",
+      "detail": {
+        "actual": 45,
+        "expected": 45
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 47/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 47/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 47/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 47/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 47/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 47/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 47/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 47/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 47/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 47/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 47",
+      "detail": {
+        "actual": 1.3370568750000003,
+        "expected": 1.3370568750000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 48",
+      "detail": {
+        "actual": 1.1550000000000002,
+        "expected": 1.1550000000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 48",
+      "detail": {
+        "actual": 1345.5750000000003,
+        "expected": 1345.5750000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 48",
+      "detail": {
+        "actual": 43,
+        "expected": 43
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 48/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 48/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 48/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 48/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 48",
+      "detail": {
+        "actual": 1.1550000000000002,
+        "expected": 1.1550000000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 49",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 49",
+      "detail": {
+        "actual": 1412.8537500000002,
+        "expected": 1412.8537500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 49",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 49/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 49/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 49/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 49/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 49/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 49/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 49",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 50",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 50",
+      "detail": {
+        "actual": 1412.8537500000002,
+        "expected": 1412.8537500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 50",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 50/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 50/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 50/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 50/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 50/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 50/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 50",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 51",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 51",
+      "detail": {
+        "actual": 1483.4964375000004,
+        "expected": 1483.4964375000004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 51",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 51/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 51/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 51/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 51/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 51/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 51/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 51/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 51/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 51",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 52",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 52",
+      "detail": {
+        "actual": 1412.8537500000002,
+        "expected": 1412.8537500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 52",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 52/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 52/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 52/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 52/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 52/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 52/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 52",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 53",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 53",
+      "detail": {
+        "actual": 1483.4964375000004,
+        "expected": 1483.4964375000004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 53",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 53/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 53/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 53/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 53/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 53/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 53/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 53/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 53/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 53",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 54",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 54",
+      "detail": {
+        "actual": 1483.4964375000004,
+        "expected": 1483.4964375000004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 54",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 54/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 54/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 54/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 54/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 54/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 54/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 54/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 54/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 54",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 55",
+      "detail": {
+        "actual": 1.3370568750000003,
+        "expected": 1.3370568750000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 55",
+      "detail": {
+        "actual": 1557.6712593750003,
+        "expected": 1557.6712593750003
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 55",
+      "detail": {
+        "actual": 45,
+        "expected": 45
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 55/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 55/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 55/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 55/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 55/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 55/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 55/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 55/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 55/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 55/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 55",
+      "detail": {
+        "actual": 1.3370568750000003,
+        "expected": 1.3370568750000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 56",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 56",
+      "detail": {
+        "actual": 1412.8537500000002,
+        "expected": 1412.8537500000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 56",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 56/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 56/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 56/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 56/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 56/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 56/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 56",
+      "detail": {
+        "actual": 1.2127500000000002,
+        "expected": 1.2127500000000002
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 57",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 57",
+      "detail": {
+        "actual": 1483.4964375000004,
+        "expected": 1483.4964375000004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 57",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 57/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 57/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 57/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 57/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 57/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 57/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 57/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 57/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 57",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 58",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 58",
+      "detail": {
+        "actual": 1483.4964375000004,
+        "expected": 1483.4964375000004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 58",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 58/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 58/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 58/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 58/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 58/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 58/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 58/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 58/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 58",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 59",
+      "detail": {
+        "actual": 1.3370568750000003,
+        "expected": 1.3370568750000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 59",
+      "detail": {
+        "actual": 1557.6712593750003,
+        "expected": 1557.6712593750003
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 59",
+      "detail": {
+        "actual": 45,
+        "expected": 45
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 59/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 59/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 59/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 59/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 59/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 59/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 59/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 59/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 59/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 59/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 59",
+      "detail": {
+        "actual": 1.3370568750000003,
+        "expected": 1.3370568750000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 60",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 60",
+      "detail": {
+        "actual": 1483.4964375000004,
+        "expected": 1483.4964375000004
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 60",
+      "detail": {
+        "actual": 44,
+        "expected": 44
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 60/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 60/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 60/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 60/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 60/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 60/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 60/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 60/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 60",
+      "detail": {
+        "actual": 1.2733875000000003,
+        "expected": 1.2733875000000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 61",
+      "detail": {
+        "actual": 1.3370568750000003,
+        "expected": 1.3370568750000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 61",
+      "detail": {
+        "actual": 1557.6712593750003,
+        "expected": 1557.6712593750003
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 61",
+      "detail": {
+        "actual": 45,
+        "expected": 45
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 61/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 61/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 61/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 61/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 61/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 61/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 61/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 61/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 61/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 61/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 61",
+      "detail": {
+        "actual": 1.3370568750000003,
+        "expected": 1.3370568750000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 62",
+      "detail": {
+        "actual": 1.3370568750000003,
+        "expected": 1.3370568750000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 62",
+      "detail": {
+        "actual": 1557.6712593750003,
+        "expected": 1557.6712593750003
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 62",
+      "detail": {
+        "actual": 45,
+        "expected": 45
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 62/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 62/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 62/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 62/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 62/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 62/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 62/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 62/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 62/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 62/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 62",
+      "detail": {
+        "actual": 1.3370568750000003,
+        "expected": 1.3370568750000003
+      }
+    },
+    {
+      "pass": true,
+      "name": "ownership factor 63",
+      "detail": {
+        "actual": 1.4039097187500005,
+        "expected": 1.4039097187500005
+      }
+    },
+    {
+      "pass": true,
+      "name": "total PPS 63",
+      "detail": {
+        "actual": 1635.5548223437506,
+        "expected": 1635.5548223437506
+      }
+    },
+    {
+      "pass": true,
+      "name": "glove PPS benefit 63",
+      "detail": {
+        "actual": 46,
+        "expected": 46
+      }
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 63/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 63/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 63/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 63/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 63/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 63/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 63/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 63/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 63/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 63/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "collected treat inspectable 63/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "purchased removed from Store 63/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "reload no duplicate 63",
+      "detail": {
+        "actual": 1.4039097187500005,
+        "expected": 1.4039097187500005
+      }
+    },
+    {
+      "pass": true,
+      "name": "locked boundary 0"
+    },
+    {
+      "pass": true,
+      "name": "unaffordable revealed 0"
+    },
+    {
+      "pass": true,
+      "name": "unaffordable no spend 0",
+      "detail": {
+        "actual": 2499,
+        "expected": 2499
+      }
+    },
+    {
+      "pass": true,
+      "name": "unaffordable silent 0"
+    },
+    {
+      "pass": true,
+      "name": "affordable highlighted 0"
+    },
+    {
+      "pass": true,
+      "name": "touch info no accidental purchase 0",
+      "detail": {
+        "actual": 2500,
+        "expected": 2500
+      }
+    },
+    {
+      "pass": true,
+      "name": "touch opens information 0"
+    },
+    {
+      "pass": true,
+      "name": "correct effect 0"
+    },
+    {
+      "pass": true,
+      "name": "no erroneous click-gain text 0"
+    },
+    {
+      "pass": true,
+      "name": "touch Buy deduction 0",
+      "detail": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "pass": true,
+      "name": "immediate effect 0",
+      "detail": {
+        "actual": 105,
+        "expected": 105
+      }
+    },
+    {
+      "pass": true,
+      "name": "one purchase sound 0"
+    },
+    {
+      "pass": true,
+      "name": "duplicate blocked 0"
+    },
+    {
+      "pass": true,
+      "name": "Stats purchased tooltip 0"
+    },
+    {
+      "pass": true,
+      "name": "collection read-only 0"
+    },
+    {
+      "pass": true,
+      "name": "locked boundary 1"
+    },
+    {
+      "pass": true,
+      "name": "unaffordable revealed 1"
+    },
+    {
+      "pass": true,
+      "name": "unaffordable no spend 1",
+      "detail": {
+        "actual": 19999,
+        "expected": 19999
+      }
+    },
+    {
+      "pass": true,
+      "name": "unaffordable silent 1"
+    },
+    {
+      "pass": true,
+      "name": "affordable highlighted 1"
+    },
+    {
+      "pass": true,
+      "name": "touch info no accidental purchase 1",
+      "detail": {
+        "actual": 20000,
+        "expected": 20000
+      }
+    },
+    {
+      "pass": true,
+      "name": "touch opens information 1"
+    },
+    {
+      "pass": true,
+      "name": "correct effect 1"
+    },
+    {
+      "pass": true,
+      "name": "no erroneous click-gain text 1"
+    },
+    {
+      "pass": true,
+      "name": "touch Buy deduction 1",
+      "detail": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "pass": true,
+      "name": "immediate effect 1",
+      "detail": {
+        "actual": 105,
+        "expected": 105
+      }
+    },
+    {
+      "pass": true,
+      "name": "one purchase sound 1"
+    },
+    {
+      "pass": true,
+      "name": "duplicate blocked 1"
+    },
+    {
+      "pass": true,
+      "name": "Stats purchased tooltip 1"
+    },
+    {
+      "pass": true,
+      "name": "collection read-only 1"
+    },
+    {
+      "pass": true,
+      "name": "locked boundary 2"
+    },
+    {
+      "pass": true,
+      "name": "unaffordable revealed 2"
+    },
+    {
+      "pass": true,
+      "name": "unaffordable no spend 2",
+      "detail": {
+        "actual": 174999,
+        "expected": 174999
+      }
+    },
+    {
+      "pass": true,
+      "name": "unaffordable silent 2"
+    },
+    {
+      "pass": true,
+      "name": "affordable highlighted 2"
+    },
+    {
+      "pass": true,
+      "name": "touch info no accidental purchase 2",
+      "detail": {
+        "actual": 175000,
+        "expected": 175000
+      }
+    },
+    {
+      "pass": true,
+      "name": "touch opens information 2"
+    },
+    {
+      "pass": true,
+      "name": "correct effect 2"
+    },
+    {
+      "pass": true,
+      "name": "no erroneous click-gain text 2"
+    },
+    {
+      "pass": true,
+      "name": "touch Buy deduction 2",
+      "detail": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "pass": true,
+      "name": "immediate effect 2",
+      "detail": {
+        "actual": 105,
+        "expected": 105
+      }
+    },
+    {
+      "pass": true,
+      "name": "one purchase sound 2"
+    },
+    {
+      "pass": true,
+      "name": "duplicate blocked 2"
+    },
+    {
+      "pass": true,
+      "name": "Stats purchased tooltip 2"
+    },
+    {
+      "pass": true,
+      "name": "collection read-only 2"
+    },
+    {
+      "pass": true,
+      "name": "locked boundary 3"
+    },
+    {
+      "pass": true,
+      "name": "unaffordable revealed 3"
+    },
+    {
+      "pass": true,
+      "name": "unaffordable no spend 3",
+      "detail": {
+        "actual": 1499999,
+        "expected": 1499999
+      }
+    },
+    {
+      "pass": true,
+      "name": "unaffordable silent 3"
+    },
+    {
+      "pass": true,
+      "name": "affordable highlighted 3"
+    },
+    {
+      "pass": true,
+      "name": "touch info no accidental purchase 3",
+      "detail": {
+        "actual": 1500000,
+        "expected": 1500000
+      }
+    },
+    {
+      "pass": true,
+      "name": "touch opens information 3"
+    },
+    {
+      "pass": true,
+      "name": "correct effect 3"
+    },
+    {
+      "pass": true,
+      "name": "no erroneous click-gain text 3"
+    },
+    {
+      "pass": true,
+      "name": "touch Buy deduction 3",
+      "detail": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "pass": true,
+      "name": "immediate effect 3",
+      "detail": {
+        "actual": 105,
+        "expected": 105
+      }
+    },
+    {
+      "pass": true,
+      "name": "one purchase sound 3"
+    },
+    {
+      "pass": true,
+      "name": "duplicate blocked 3"
+    },
+    {
+      "pass": true,
+      "name": "Stats purchased tooltip 3"
+    },
+    {
+      "pass": true,
+      "name": "collection read-only 3"
+    },
+    {
+      "pass": true,
+      "name": "locked boundary 4"
+    },
+    {
+      "pass": true,
+      "name": "unaffordable revealed 4"
+    },
+    {
+      "pass": true,
+      "name": "unaffordable no spend 4",
+      "detail": {
+        "actual": 12499999,
+        "expected": 12499999
+      }
+    },
+    {
+      "pass": true,
+      "name": "unaffordable silent 4"
+    },
+    {
+      "pass": true,
+      "name": "affordable highlighted 4"
+    },
+    {
+      "pass": true,
+      "name": "touch info no accidental purchase 4",
+      "detail": {
+        "actual": 12500000,
+        "expected": 12500000
+      }
+    },
+    {
+      "pass": true,
+      "name": "touch opens information 4"
+    },
+    {
+      "pass": true,
+      "name": "correct effect 4"
+    },
+    {
+      "pass": true,
+      "name": "no erroneous click-gain text 4"
+    },
+    {
+      "pass": true,
+      "name": "touch Buy deduction 4",
+      "detail": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "pass": true,
+      "name": "immediate effect 4",
+      "detail": {
+        "actual": 105,
+        "expected": 105
+      }
+    },
+    {
+      "pass": true,
+      "name": "one purchase sound 4"
+    },
+    {
+      "pass": true,
+      "name": "duplicate blocked 4"
+    },
+    {
+      "pass": true,
+      "name": "Stats purchased tooltip 4"
+    },
+    {
+      "pass": true,
+      "name": "collection read-only 4"
+    },
+    {
+      "pass": true,
+      "name": "locked boundary 5"
+    },
+    {
+      "pass": true,
+      "name": "unaffordable revealed 5"
+    },
+    {
+      "pass": true,
+      "name": "unaffordable no spend 5",
+      "detail": {
+        "actual": 24999999,
+        "expected": 24999999
+      }
+    },
+    {
+      "pass": true,
+      "name": "unaffordable silent 5"
+    },
+    {
+      "pass": true,
+      "name": "affordable highlighted 5"
+    },
+    {
+      "pass": true,
+      "name": "touch info no accidental purchase 5",
+      "detail": {
+        "actual": 25000000,
+        "expected": 25000000
+      }
+    },
+    {
+      "pass": true,
+      "name": "touch opens information 5"
+    },
+    {
+      "pass": true,
+      "name": "correct effect 5"
+    },
+    {
+      "pass": true,
+      "name": "no erroneous click-gain text 5"
+    },
+    {
+      "pass": true,
+      "name": "touch Buy deduction 5",
+      "detail": {
+        "actual": 0,
+        "expected": 0
+      }
+    },
+    {
+      "pass": true,
+      "name": "immediate effect 5",
+      "detail": {
+        "actual": 110.00000000000001,
+        "expected": 110.00000000000001
+      }
+    },
+    {
+      "pass": true,
+      "name": "one purchase sound 5"
+    },
+    {
+      "pass": true,
+      "name": "duplicate blocked 5"
+    },
+    {
+      "pass": true,
+      "name": "Stats purchased tooltip 5"
+    },
+    {
+      "pass": true,
+      "name": "collection read-only 5"
+    },
+    {
+      "pass": true,
+      "name": "v1.7.0 buff survives migration",
+      "detail": {
+        "actual": 8155,
+        "expected": 8155
+      }
+    },
+    {
+      "pass": true,
+      "name": "original save untouched"
+    },
+    {
+      "pass": true,
+      "name": "original buff deadlines retained"
+    },
+    {
+      "pass": true,
+      "name": "v1.7.0 preference copied music-toggle"
+    },
+    {
+      "pass": true,
+      "name": "v1.7.0 preference copied effects-toggle"
+    },
+    {
+      "pass": true,
+      "name": "v1.7.0 preference copied conveyor-motion-toggle"
+    },
+    {
+      "pass": true,
+      "name": "v1.7.0 preference copied aura-toggle"
+    },
+    {
+      "pass": true,
+      "name": "v1.7.0 preference copied shower-toggle"
+    },
+    {
+      "pass": true,
+      "name": "migrated deadlines expire normally"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 1280/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 1280/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 1280/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 1280/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 1280/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 1280/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 1280/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 1280/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 1280/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 1280/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 1280/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 1280/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "no horizontal overflow 1280"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 390/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 390/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 390/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 390/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 390/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 390/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 390/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 390/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 390/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 390/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 390/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 390/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "no horizontal overflow 390"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 320/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 320/treat-gingerbread-cookies"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 320/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 320/treat-candy-canes"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 320/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 320/treat-iced-sugar-cookies"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 320/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 320/treat-peppermint-bark"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 320/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 320/treat-christmas-pudding"
+    },
+    {
+      "pass": true,
+      "name": "96px artwork 320/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "Store icon aspect/size 320/treat-yule-log-cake"
+    },
+    {
+      "pass": true,
+      "name": "no horizontal overflow 320"
+    },
+    {
+      "pass": true,
+      "name": "no application errors"
+    }
+  ],
+  "issues": [],
+  "method": "Actual shipping HTML/CSS/JavaScript in Chrome iframe fixtures. Fixture clock, visibility and save Map are isolated. Programmatic DOM events except separate native-input review. No normal-game testing hooks."
+}

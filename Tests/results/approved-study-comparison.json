@@ -1,0 +1,8 @@
+{
+  "result": "PASS",
+  "pairedRecommendedRuns": 1024,
+  "maximumCompletionTimeDifferenceSeconds": 0,
+  "upgradePurchaseTimings": "identical",
+  "buildingFirstPurchaseTimings": "identical",
+  "note": "Same approved policies, seed list, attention assumptions, 25-million Yule Log Cake and all existing economy constants. No balance changes."
+}

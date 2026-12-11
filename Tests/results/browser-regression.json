@@ -1,0 +1,3144 @@
+{
+  "result": "PASS",
+  "assertions": 503,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Golden Present appears",
+      "pass": true
+    },
+    {
+      "name": "Lucky bank and effective PPS formula",
+      "pass": true,
+      "detail": {
+        "actual": 101048513,
+        "expected": 101048513
+      }
+    },
+    {
+      "name": "Lucky lifetime",
+      "pass": true,
+      "detail": {
+        "actual": 101048513,
+        "expected": 101048513
+      }
+    },
+    {
+      "name": "Lucky excludes manual",
+      "pass": true,
+      "detail": {
+        "actual": 50000000,
+        "expected": 50000000
+      }
+    },
+    {
+      "name": "No duplicate claim",
+      "pass": true,
+      "detail": {
+        "actual": 101048513,
+        "expected": 101048513
+      }
+    },
+    {
+      "name": "Claim removes present",
+      "pass": true
+    },
+    {
+      "name": "Consumed reward survives reload",
+      "pass": true,
+      "detail": {
+        "actual": 101048513,
+        "expected": 101048513
+      }
+    },
+    {
+      "name": "Reload does not restore claimed gift",
+      "pass": true
+    },
+    {
+      "name": "Correct temporary PPS 0",
+      "pass": true,
+      "detail": {
+        "actual": 8155,
+        "expected": 8155
+      }
+    },
+    {
+      "name": "Correct full manual formula 0",
+      "pass": true,
+      "detail": {
+        "actual": 519,
+        "expected": 519
+      }
+    },
+    {
+      "name": "Temporary multiplier existing label 0",
+      "pass": true
+    },
+    {
+      "name": "100 rapid clicks counted 0",
+      "pass": true,
+      "detail": {
+        "actual": 51900,
+        "expected": 51900
+      }
+    },
+    {
+      "name": "Floating labels bounded 0",
+      "pass": true
+    },
+    {
+      "name": "Main present remains silent 0",
+      "pass": true
+    },
+    {
+      "name": "Unexpired buff loads 0",
+      "pass": true,
+      "detail": {
+        "actual": {
+          "production": 7,
+          "clicking": 1
+        },
+        "expected": {
+          "production": 7,
+          "clicking": 1
+        }
+      }
+    },
+    {
+      "name": "Original absolute buff expiry 0",
+      "pass": true,
+      "detail": {
+        "actual": {
+          "production": 1,
+          "clicking": 1
+        },
+        "expected": {
+          "production": 1,
+          "clicking": 1
+        }
+      }
+    },
+    {
+      "name": "Closed time does not restore full buff 0",
+      "pass": true,
+      "detail": {
+        "actual": {
+          "production": 1,
+          "clicking": 1
+        },
+        "expected": {
+          "production": 1,
+          "clicking": 1
+        }
+      }
+    },
+    {
+      "name": "No offline production 0",
+      "pass": true,
+      "detail": {
+        "actual": 100000000,
+        "expected": 100000000
+      }
+    },
+    {
+      "name": "Correct temporary PPS 1978",
+      "pass": true,
+      "detail": {
+        "actual": 1165,
+        "expected": 1165
+      }
+    },
+    {
+      "name": "Correct full manual formula 1978",
+      "pass": true,
+      "detail": {
+        "actual": 7623,
+        "expected": 7623
+      }
+    },
+    {
+      "name": "Temporary multiplier existing label 1978",
+      "pass": true
+    },
+    {
+      "name": "100 rapid clicks counted 1978",
+      "pass": true,
+      "detail": {
+        "actual": 762300,
+        "expected": 762300
+      }
+    },
+    {
+      "name": "Floating labels bounded 1978",
+      "pass": true
+    },
+    {
+      "name": "Main present remains silent 1978",
+      "pass": true
+    },
+    {
+      "name": "Unexpired buff loads 1978",
+      "pass": true,
+      "detail": {
+        "actual": {
+          "production": 1,
+          "clicking": 77
+        },
+        "expected": {
+          "production": 1,
+          "clicking": 77
+        }
+      }
+    },
+    {
+      "name": "Original absolute buff expiry 1978",
+      "pass": true,
+      "detail": {
+        "actual": {
+          "production": 1,
+          "clicking": 1
+        },
+        "expected": {
+          "production": 1,
+          "clicking": 1
+        }
+      }
+    },
+    {
+      "name": "Closed time does not restore full buff 1978",
+      "pass": true,
+      "detail": {
+        "actual": {
+          "production": 1,
+          "clicking": 1
+        },
+        "expected": {
+          "production": 1,
+          "clicking": 1
+        }
+      }
+    },
+    {
+      "name": "No offline production 1978",
+      "pass": true,
+      "detail": {
+        "actual": 100000000,
+        "expected": 100000000
+      }
+    },
+    {
+      "name": "Partial first production tick",
+      "pass": true,
+      "detail": {
+        "actual": 6407.5,
+        "expected": 6407.5
+      }
+    },
+    {
+      "name": "Exact 10s bonus across delayed calls",
+      "pass": true,
+      "detail": {
+        "actual": 82715,
+        "expected": 82715
+      }
+    },
+    {
+      "name": "Miss has no reward or penalty",
+      "pass": true,
+      "detail": {
+        "actual": 100015145,
+        "expected": 100015145
+      }
+    },
+    {
+      "name": "Miss disappears",
+      "pass": true
+    },
+    {
+      "name": "Waiting restarts after miss",
+      "pass": true
+    },
+    {
+      "name": "12.999s can collect",
+      "pass": true
+    },
+    {
+      "name": "13.000s cannot collect",
+      "pass": true,
+      "detail": {
+        "actual": 100015145,
+        "expected": 100015145
+      }
+    },
+    {
+      "name": "v1.6.10a balance migrates",
+      "pass": true,
+      "detail": {
+        "actual": 100000000,
+        "expected": 100000000
+      }
+    },
+    {
+      "name": "Manual history migrates",
+      "pass": true,
+      "detail": {
+        "actual": 50000000,
+        "expected": 50000000
+      }
+    },
+    {
+      "name": "Stable progress unchanged",
+      "pass": true,
+      "detail": {
+        "actual": "{\"version\":3,\"presents\":100000000,\"lifetimePresents\":100000000,\"lifetimeManualPresents\":50000000,\"buildingCounts\":{\"elf\":1000,\"station\":1,\"belt\":8},\"purchasedUpgrades\":[\"cozy-mittens\",\"golden-ribbon-gloves\",\"enchanted-mittens\",\"cranberry-gloves\",\"evergreen-gloves\",\"frostwoven-gloves\",\"santas-golden-gloves\",\"aurora-gloves\"],\"playtime\":{\"elapsedMs\":1000,\"partial\":false},\"milestone\":{\"progress\":100000000,\"completed\":false}}",
+        "expected": "{\"version\":3,\"presents\":100000000,\"lifetimePresents\":100000000,\"lifetimeManualPresents\":50000000,\"buildingCounts\":{\"elf\":1000,\"station\":1,\"belt\":8},\"purchasedUpgrades\":[\"cozy-mittens\",\"golden-ribbon-gloves\",\"enchanted-mittens\",\"cranberry-gloves\",\"evergreen-gloves\",\"frostwoven-gloves\",\"santas-golden-gloves\",\"aurora-gloves\"],\"playtime\":{\"elapsedMs\":1000,\"partial\":false},\"milestone\":{\"progress\":100000000,\"completed\":false}}"
+      }
+    },
+    {
+      "name": "Purchased upgrades migrate",
+      "pass": true,
+      "detail": {
+        "actual": [
+          "cozy-mittens",
+          "golden-ribbon-gloves",
+          "enchanted-mittens",
+          "cranberry-gloves",
+          "evergreen-gloves",
+          "frostwoven-gloves",
+          "santas-golden-gloves",
+          "aurora-gloves"
+        ],
+        "expected": [
+          "cozy-mittens",
+          "golden-ribbon-gloves",
+          "enchanted-mittens",
+          "cranberry-gloves",
+          "evergreen-gloves",
+          "frostwoven-gloves",
+          "santas-golden-gloves",
+          "aurora-gloves"
+        ]
+      }
+    },
+    {
+      "name": "Setting restored conveyor-motion-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "false",
+        "expected": "false"
+      }
+    },
+    {
+      "name": "Control enabled conveyor-motion-toggle",
+      "pass": true
+    },
+    {
+      "name": "Setting restored aura-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "false",
+        "expected": "false"
+      }
+    },
+    {
+      "name": "Control enabled aura-toggle",
+      "pass": true
+    },
+    {
+      "name": "Setting restored shower-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "true",
+        "expected": "true"
+      }
+    },
+    {
+      "name": "Control enabled shower-toggle",
+      "pass": true
+    },
+    {
+      "name": "Setting restored effects-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "false",
+        "expected": "false"
+      }
+    },
+    {
+      "name": "Control enabled effects-toggle",
+      "pass": true
+    },
+    {
+      "name": "Setting restored music-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "true",
+        "expected": "true"
+      }
+    },
+    {
+      "name": "Control enabled music-toggle",
+      "pass": true
+    },
+    {
+      "name": "Stable audio unchanged",
+      "pass": true,
+      "detail": {
+        "actual": "{\"effects\":false,\"music\":true}",
+        "expected": "{\"effects\":false,\"music\":true}"
+      }
+    },
+    {
+      "name": "Default ON false/conveyor-motion-toggle",
+      "pass": true
+    },
+    {
+      "name": "Toggle OFF false/conveyor-motion-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "false",
+        "expected": "false"
+      }
+    },
+    {
+      "name": "Toggle ON false/conveyor-motion-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "true",
+        "expected": "true"
+      }
+    },
+    {
+      "name": "Default ON false/aura-toggle",
+      "pass": true
+    },
+    {
+      "name": "Toggle OFF false/aura-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "false",
+        "expected": "false"
+      }
+    },
+    {
+      "name": "Toggle ON false/aura-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "true",
+        "expected": "true"
+      }
+    },
+    {
+      "name": "Default ON false/shower-toggle",
+      "pass": true
+    },
+    {
+      "name": "Toggle OFF false/shower-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "false",
+        "expected": "false"
+      }
+    },
+    {
+      "name": "Toggle ON false/shower-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "true",
+        "expected": "true"
+      }
+    },
+    {
+      "name": "Golden Present works reduced motion false",
+      "pass": true
+    },
+    {
+      "name": "Default ON true/conveyor-motion-toggle",
+      "pass": true
+    },
+    {
+      "name": "Toggle OFF true/conveyor-motion-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "false",
+        "expected": "false"
+      }
+    },
+    {
+      "name": "Toggle ON true/conveyor-motion-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "true",
+        "expected": "true"
+      }
+    },
+    {
+      "name": "Default ON true/aura-toggle",
+      "pass": true
+    },
+    {
+      "name": "Toggle OFF true/aura-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "false",
+        "expected": "false"
+      }
+    },
+    {
+      "name": "Toggle ON true/aura-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "true",
+        "expected": "true"
+      }
+    },
+    {
+      "name": "Default ON true/shower-toggle",
+      "pass": true
+    },
+    {
+      "name": "Toggle OFF true/shower-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "false",
+        "expected": "false"
+      }
+    },
+    {
+      "name": "Toggle ON true/shower-toggle",
+      "pass": true,
+      "detail": {
+        "actual": "true",
+        "expected": "true"
+      }
+    },
+    {
+      "name": "Golden Present works reduced motion true",
+      "pass": true
+    },
+    {
+      "name": "12 buildings",
+      "pass": true,
+      "detail": {
+        "actual": 12,
+        "expected": 12
+      }
+    },
+    {
+      "name": "86 permanent upgrades",
+      "pass": true,
+      "detail": {
+        "actual": 86,
+        "expected": 86
+      }
+    },
+    {
+      "name": "Ownership elf",
+      "pass": true,
+      "detail": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "name": "Rounded bulk price elf",
+      "pass": true,
+      "detail": {
+        "actual": 25,
+        "expected": 25
+      }
+    },
+    {
+      "name": "Spending leaves lifetime elf",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "Ownership station",
+      "pass": true,
+      "detail": {
+        "actual": 10,
+        "expected": 10
+      }
+    },
+    {
+      "name": "Rounded bulk price station",
+      "pass": true,
+      "detail": {
+        "actual": 3050,
+        "expected": 3050
+      }
+    },
+    {
+      "name": "Spending leaves lifetime station",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "Ownership candy",
+      "pass": true,
+      "detail": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "name": "Rounded bulk price candy",
+      "pass": true,
+      "detail": {
+        "actual": 325,
+        "expected": 325
+      }
+    },
+    {
+      "name": "Spending leaves lifetime candy",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "Ownership belt",
+      "pass": true,
+      "detail": {
+        "actual": 10,
+        "expected": 10
+      }
+    },
+    {
+      "name": "Rounded bulk price belt",
+      "pass": true,
+      "detail": {
+        "actual": 14217,
+        "expected": 14217
+      }
+    },
+    {
+      "name": "Spending leaves lifetime belt",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "Ownership toy",
+      "pass": true,
+      "detail": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "name": "Rounded bulk price toy",
+      "pass": true,
+      "detail": {
+        "actual": 1450,
+        "expected": 1450
+      }
+    },
+    {
+      "name": "Spending leaves lifetime toy",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "Ownership machine",
+      "pass": true,
+      "detail": {
+        "actual": 10,
+        "expected": 10
+      }
+    },
+    {
+      "name": "Rounded bulk price machine",
+      "pass": true,
+      "detail": {
+        "actual": 60917,
+        "expected": 60917
+      }
+    },
+    {
+      "name": "Spending leaves lifetime machine",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "Ownership magic",
+      "pass": true,
+      "detail": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "name": "Rounded bulk price magic",
+      "pass": true,
+      "detail": {
+        "actual": 12000,
+        "expected": 12000
+      }
+    },
+    {
+      "name": "Spending leaves lifetime magic",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "Ownership gingerbread",
+      "pass": true,
+      "detail": {
+        "actual": 10,
+        "expected": 10
+      }
+    },
+    {
+      "name": "Rounded bulk price gingerbread",
+      "pass": true,
+      "detail": {
+        "actual": 812152,
+        "expected": 812152
+      }
+    },
+    {
+      "name": "Spending leaves lifetime gingerbread",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "Ownership reindeer",
+      "pass": true,
+      "detail": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "name": "Rounded bulk price reindeer",
+      "pass": true,
+      "detail": {
+        "actual": 150000,
+        "expected": 150000
+      }
+    },
+    {
+      "name": "Spending leaves lifetime reindeer",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "Ownership sleigh",
+      "pass": true,
+      "detail": {
+        "actual": 10,
+        "expected": 10
+      }
+    },
+    {
+      "name": "Rounded bulk price sleigh",
+      "pass": true,
+      "detail": {
+        "actual": 15227792,
+        "expected": 15227792
+      }
+    },
+    {
+      "name": "Spending leaves lifetime sleigh",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "Ownership portal",
+      "pass": true,
+      "detail": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "name": "Rounded bulk price portal",
+      "pass": true,
+      "detail": {
+        "actual": 3500000,
+        "expected": 3500000
+      }
+    },
+    {
+      "name": "Spending leaves lifetime portal",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "Ownership star",
+      "pass": true,
+      "detail": {
+        "actual": 10,
+        "expected": 10
+      }
+    },
+    {
+      "name": "Rounded bulk price star",
+      "pass": true,
+      "detail": {
+        "actual": 304555776,
+        "expected": 304555776
+      }
+    },
+    {
+      "name": "Spending leaves lifetime star",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "Upgrade buys elf-training-academy",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price elf-training-academy",
+      "pass": true,
+      "detail": {
+        "actual": 50,
+        "expected": 50
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime elf-training-academy",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase elf-training-academy",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys ribbon-mastery",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price ribbon-mastery",
+      "pass": true,
+      "detail": {
+        "actual": 300,
+        "expected": 300
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime ribbon-mastery",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase ribbon-mastery",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-candy-1",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-candy-1",
+      "pass": true,
+      "detail": {
+        "actual": 650,
+        "expected": 650
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-candy-1",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-candy-1",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys oiled-gears",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price oiled-gears",
+      "pass": true,
+      "detail": {
+        "actual": 1400,
+        "expected": 1400
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime oiled-gears",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase oiled-gears",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-toy-1",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-toy-1",
+      "pass": true,
+      "detail": {
+        "actual": 2900,
+        "expected": 2900
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-toy-1",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-toy-1",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys turbo-gift-press",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price turbo-gift-press",
+      "pass": true,
+      "detail": {
+        "actual": 6000,
+        "expected": 6000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime turbo-gift-press",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase turbo-gift-press",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys enchanted-tools",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price enchanted-tools",
+      "pass": true,
+      "detail": {
+        "actual": 24000,
+        "expected": 24000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime enchanted-tools",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase enchanted-tools",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys extra-ovens",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price extra-ovens",
+      "pass": true,
+      "detail": {
+        "actual": 80000,
+        "expected": 80000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime extra-ovens",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase extra-ovens",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys express-sleighs",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price express-sleighs",
+      "pass": true,
+      "detail": {
+        "actual": 300000,
+        "expected": 300000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime express-sleighs",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase express-sleighs",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-sleigh-1",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-sleigh-1",
+      "pass": true,
+      "detail": {
+        "actual": 1500000,
+        "expected": 1500000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-sleigh-1",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-sleigh-1",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-portal-1",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-portal-1",
+      "pass": true,
+      "detail": {
+        "actual": 7000000,
+        "expected": 7000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-portal-1",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-portal-1",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-star-1",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-star-1",
+      "pass": true,
+      "detail": {
+        "actual": 30000000,
+        "expected": 30000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-star-1",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-star-1",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-elf-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-elf-2",
+      "pass": true,
+      "detail": {
+        "actual": 1050,
+        "expected": 1050
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-elf-2",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-elf-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-station-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-station-2",
+      "pass": true,
+      "detail": {
+        "actual": 6300,
+        "expected": 6300
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-station-2",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-station-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-candy-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-candy-2",
+      "pass": true,
+      "detail": {
+        "actual": 13650,
+        "expected": 13650
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-candy-2",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-candy-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-belt-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-belt-2",
+      "pass": true,
+      "detail": {
+        "actual": 29400,
+        "expected": 29400
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-belt-2",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-belt-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-toy-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-toy-2",
+      "pass": true,
+      "detail": {
+        "actual": 60900,
+        "expected": 60900
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-toy-2",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-toy-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-machine-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-machine-2",
+      "pass": true,
+      "detail": {
+        "actual": 126000,
+        "expected": 126000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-machine-2",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-machine-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-magic-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-magic-2",
+      "pass": true,
+      "detail": {
+        "actual": 504000,
+        "expected": 504000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-magic-2",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-magic-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-gingerbread-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-gingerbread-2",
+      "pass": true,
+      "detail": {
+        "actual": 1680000,
+        "expected": 1680000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-gingerbread-2",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-gingerbread-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-reindeer-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-reindeer-2",
+      "pass": true,
+      "detail": {
+        "actual": 6300000,
+        "expected": 6300000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-reindeer-2",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-reindeer-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-sleigh-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-sleigh-2",
+      "pass": true,
+      "detail": {
+        "actual": 31500000,
+        "expected": 31500000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-sleigh-2",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-sleigh-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-portal-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-portal-2",
+      "pass": true,
+      "detail": {
+        "actual": 147000000,
+        "expected": 147000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-portal-2",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-portal-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-star-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-star-2",
+      "pass": true,
+      "detail": {
+        "actual": 630000000,
+        "expected": 630000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-star-2",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-star-2",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-elf-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-elf-3",
+      "pass": true,
+      "detail": {
+        "actual": 4125,
+        "expected": 4125
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-elf-3",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-elf-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-station-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-station-3",
+      "pass": true,
+      "detail": {
+        "actual": 24750,
+        "expected": 24750
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-station-3",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-station-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-candy-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-candy-3",
+      "pass": true,
+      "detail": {
+        "actual": 53625,
+        "expected": 53625
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-candy-3",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-candy-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-belt-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-belt-3",
+      "pass": true,
+      "detail": {
+        "actual": 115500,
+        "expected": 115500
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-belt-3",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-belt-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-toy-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-toy-3",
+      "pass": true,
+      "detail": {
+        "actual": 239250,
+        "expected": 239250
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-toy-3",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-toy-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-machine-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-machine-3",
+      "pass": true,
+      "detail": {
+        "actual": 495000,
+        "expected": 495000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-machine-3",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-machine-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-magic-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-magic-3",
+      "pass": true,
+      "detail": {
+        "actual": 1980000,
+        "expected": 1980000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-magic-3",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-magic-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-gingerbread-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-gingerbread-3",
+      "pass": true,
+      "detail": {
+        "actual": 6600000,
+        "expected": 6600000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-gingerbread-3",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-gingerbread-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-reindeer-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-reindeer-3",
+      "pass": true,
+      "detail": {
+        "actual": 24750000,
+        "expected": 24750000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-reindeer-3",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-reindeer-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-sleigh-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-sleigh-3",
+      "pass": true,
+      "detail": {
+        "actual": 123750000,
+        "expected": 123750000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-sleigh-3",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-sleigh-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-portal-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-portal-3",
+      "pass": true,
+      "detail": {
+        "actual": 577500000,
+        "expected": 577500000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-portal-3",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-portal-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-star-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-star-3",
+      "pass": true,
+      "detail": {
+        "actual": 2475000000,
+        "expected": 2475000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-star-3",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-star-3",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-elf-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-elf-4",
+      "pass": true,
+      "detail": {
+        "actual": 30000,
+        "expected": 30000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-elf-4",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-elf-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-station-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-station-4",
+      "pass": true,
+      "detail": {
+        "actual": 180000,
+        "expected": 180000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-station-4",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-station-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-candy-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-candy-4",
+      "pass": true,
+      "detail": {
+        "actual": 390000,
+        "expected": 390000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-candy-4",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-candy-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-belt-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-belt-4",
+      "pass": true,
+      "detail": {
+        "actual": 840000,
+        "expected": 840000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-belt-4",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-belt-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-toy-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-toy-4",
+      "pass": true,
+      "detail": {
+        "actual": 1740000,
+        "expected": 1740000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-toy-4",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-toy-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-machine-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-machine-4",
+      "pass": true,
+      "detail": {
+        "actual": 3600000,
+        "expected": 3600000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-machine-4",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-machine-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-magic-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-magic-4",
+      "pass": true,
+      "detail": {
+        "actual": 14400000,
+        "expected": 14400000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-magic-4",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-magic-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-gingerbread-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-gingerbread-4",
+      "pass": true,
+      "detail": {
+        "actual": 48000000,
+        "expected": 48000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-gingerbread-4",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-gingerbread-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-reindeer-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-reindeer-4",
+      "pass": true,
+      "detail": {
+        "actual": 180000000,
+        "expected": 180000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-reindeer-4",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-reindeer-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-sleigh-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-sleigh-4",
+      "pass": true,
+      "detail": {
+        "actual": 900000000,
+        "expected": 900000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-sleigh-4",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-sleigh-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-portal-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-portal-4",
+      "pass": true,
+      "detail": {
+        "actual": 4200000000,
+        "expected": 4200000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-portal-4",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-portal-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-star-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-star-4",
+      "pass": true,
+      "detail": {
+        "actual": 18000000000,
+        "expected": 18000000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-star-4",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-star-4",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-elf-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-elf-5",
+      "pass": true,
+      "detail": {
+        "actual": 93750,
+        "expected": 93750
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-elf-5",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-elf-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-station-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-station-5",
+      "pass": true,
+      "detail": {
+        "actual": 562500,
+        "expected": 562500
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-station-5",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-station-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-candy-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-candy-5",
+      "pass": true,
+      "detail": {
+        "actual": 1218750,
+        "expected": 1218750
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-candy-5",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-candy-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-belt-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-belt-5",
+      "pass": true,
+      "detail": {
+        "actual": 2625000,
+        "expected": 2625000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-belt-5",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-belt-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-toy-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-toy-5",
+      "pass": true,
+      "detail": {
+        "actual": 5437500,
+        "expected": 5437500
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-toy-5",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-toy-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-machine-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-machine-5",
+      "pass": true,
+      "detail": {
+        "actual": 11250000,
+        "expected": 11250000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-machine-5",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-machine-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-magic-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-magic-5",
+      "pass": true,
+      "detail": {
+        "actual": 45000000,
+        "expected": 45000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-magic-5",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-magic-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-gingerbread-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-gingerbread-5",
+      "pass": true,
+      "detail": {
+        "actual": 150000000,
+        "expected": 150000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-gingerbread-5",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-gingerbread-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-reindeer-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-reindeer-5",
+      "pass": true,
+      "detail": {
+        "actual": 562500000,
+        "expected": 562500000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-reindeer-5",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-reindeer-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-sleigh-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-sleigh-5",
+      "pass": true,
+      "detail": {
+        "actual": 2812500000,
+        "expected": 2812500000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-sleigh-5",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-sleigh-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-portal-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-portal-5",
+      "pass": true,
+      "detail": {
+        "actual": 13125000000,
+        "expected": 13125000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-portal-5",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-portal-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-star-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-star-5",
+      "pass": true,
+      "detail": {
+        "actual": 56250000000,
+        "expected": 56250000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-star-5",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-star-5",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-elf-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-elf-6",
+      "pass": true,
+      "detail": {
+        "actual": 550000,
+        "expected": 550000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-elf-6",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-elf-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-station-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-station-6",
+      "pass": true,
+      "detail": {
+        "actual": 3300000,
+        "expected": 3300000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-station-6",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-station-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-candy-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-candy-6",
+      "pass": true,
+      "detail": {
+        "actual": 7150000,
+        "expected": 7150000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-candy-6",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-candy-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-belt-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-belt-6",
+      "pass": true,
+      "detail": {
+        "actual": 15400000,
+        "expected": 15400000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-belt-6",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-belt-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-toy-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-toy-6",
+      "pass": true,
+      "detail": {
+        "actual": 31900000,
+        "expected": 31900000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-toy-6",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-toy-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-machine-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-machine-6",
+      "pass": true,
+      "detail": {
+        "actual": 66000000,
+        "expected": 66000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-machine-6",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-machine-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-magic-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-magic-6",
+      "pass": true,
+      "detail": {
+        "actual": 264000000,
+        "expected": 264000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-magic-6",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-magic-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-gingerbread-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-gingerbread-6",
+      "pass": true,
+      "detail": {
+        "actual": 880000000,
+        "expected": 880000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-gingerbread-6",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-gingerbread-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-reindeer-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-reindeer-6",
+      "pass": true,
+      "detail": {
+        "actual": 3300000000,
+        "expected": 3300000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-reindeer-6",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-reindeer-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-sleigh-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-sleigh-6",
+      "pass": true,
+      "detail": {
+        "actual": 16500000000,
+        "expected": 16500000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-sleigh-6",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-sleigh-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-portal-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-portal-6",
+      "pass": true,
+      "detail": {
+        "actual": 77000000000,
+        "expected": 77000000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-portal-6",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-portal-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys classic-star-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price classic-star-6",
+      "pass": true,
+      "detail": {
+        "actual": 330000000000,
+        "expected": 330000000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime classic-star-6",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase classic-star-6",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys cozy-mittens",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price cozy-mittens",
+      "pass": true,
+      "detail": {
+        "actual": 340,
+        "expected": 340
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime cozy-mittens",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase cozy-mittens",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys golden-ribbon-gloves",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price golden-ribbon-gloves",
+      "pass": true,
+      "detail": {
+        "actual": 2700,
+        "expected": 2700
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime golden-ribbon-gloves",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase golden-ribbon-gloves",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys enchanted-mittens",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price enchanted-mittens",
+      "pass": true,
+      "detail": {
+        "actual": 2500,
+        "expected": 2500
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime enchanted-mittens",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase enchanted-mittens",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys cranberry-gloves",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price cranberry-gloves",
+      "pass": true,
+      "detail": {
+        "actual": 12500,
+        "expected": 12500
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime cranberry-gloves",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase cranberry-gloves",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys evergreen-gloves",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price evergreen-gloves",
+      "pass": true,
+      "detail": {
+        "actual": 100000,
+        "expected": 100000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime evergreen-gloves",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase evergreen-gloves",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys frostwoven-gloves",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price frostwoven-gloves",
+      "pass": true,
+      "detail": {
+        "actual": 750000,
+        "expected": 750000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime frostwoven-gloves",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase frostwoven-gloves",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys santas-golden-gloves",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price santas-golden-gloves",
+      "pass": true,
+      "detail": {
+        "actual": 4000000,
+        "expected": 4000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime santas-golden-gloves",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase santas-golden-gloves",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys aurora-gloves",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price aurora-gloves",
+      "pass": true,
+      "detail": {
+        "actual": 12000000,
+        "expected": 12000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime aurora-gloves",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase aurora-gloves",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys treat-gingerbread-cookies",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price treat-gingerbread-cookies",
+      "pass": true,
+      "detail": {
+        "actual": 2500,
+        "expected": 2500
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime treat-gingerbread-cookies",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase treat-gingerbread-cookies",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys treat-candy-canes",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price treat-candy-canes",
+      "pass": true,
+      "detail": {
+        "actual": 20000,
+        "expected": 20000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime treat-candy-canes",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase treat-candy-canes",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys treat-iced-sugar-cookies",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price treat-iced-sugar-cookies",
+      "pass": true,
+      "detail": {
+        "actual": 175000,
+        "expected": 175000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime treat-iced-sugar-cookies",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase treat-iced-sugar-cookies",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys treat-peppermint-bark",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price treat-peppermint-bark",
+      "pass": true,
+      "detail": {
+        "actual": 1500000,
+        "expected": 1500000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime treat-peppermint-bark",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase treat-peppermint-bark",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys treat-christmas-pudding",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price treat-christmas-pudding",
+      "pass": true,
+      "detail": {
+        "actual": 12500000,
+        "expected": 12500000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime treat-christmas-pudding",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase treat-christmas-pudding",
+      "pass": true
+    },
+    {
+      "name": "Upgrade buys treat-yule-log-cake",
+      "pass": true
+    },
+    {
+      "name": "Upgrade price treat-yule-log-cake",
+      "pass": true,
+      "detail": {
+        "actual": 25000000,
+        "expected": 25000000
+      }
+    },
+    {
+      "name": "Upgrade preserves lifetime treat-yule-log-cake",
+      "pass": true,
+      "detail": {
+        "actual": 10000000000000,
+        "expected": 10000000000000
+      }
+    },
+    {
+      "name": "One-time purchase treat-yule-log-cake",
+      "pass": true
+    },
+    {
+      "name": "All 86 purchased",
+      "pass": true
+    },
+    {
+      "name": "Visible safe target 1920",
+      "pass": true
+    },
+    {
+      "name": "Target within viewport 1920",
+      "pass": true,
+      "detail": {
+        "left": 403.828125,
+        "right": 499.828125,
+        "top": 769.328125,
+        "bottom": 865.328125,
+        "width": 96,
+        "height": 96
+      }
+    },
+    {
+      "name": "Stable hit area 1920",
+      "pass": true,
+      "detail": 96
+    },
+    {
+      "name": "Does not cover #present-button at 1920",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .stats at 1920",
+      "pass": true
+    },
+    {
+      "name": "Does not cover #shop at 1920",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .topline at 1920",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .game-header at 1920",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 1920",
+      "pass": true
+    },
+    {
+      "name": "Visible safe target 1366",
+      "pass": true
+    },
+    {
+      "name": "Target within viewport 1366",
+      "pass": true,
+      "detail": {
+        "left": 121.25,
+        "right": 217.25,
+        "top": 579.09375,
+        "bottom": 675.09375,
+        "width": 96,
+        "height": 96
+      }
+    },
+    {
+      "name": "Stable hit area 1366",
+      "pass": true,
+      "detail": 96
+    },
+    {
+      "name": "Does not cover #present-button at 1366",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .stats at 1366",
+      "pass": true
+    },
+    {
+      "name": "Does not cover #shop at 1366",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .topline at 1366",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .game-header at 1366",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 1366",
+      "pass": true
+    },
+    {
+      "name": "Visible safe target 1024",
+      "pass": true
+    },
+    {
+      "name": "Target within viewport 1024",
+      "pass": true,
+      "detail": {
+        "left": 149.984375,
+        "right": 245.984375,
+        "top": 526.296875,
+        "bottom": 622.296875,
+        "width": 96,
+        "height": 96
+      }
+    },
+    {
+      "name": "Stable hit area 1024",
+      "pass": true,
+      "detail": 96
+    },
+    {
+      "name": "Does not cover #present-button at 1024",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .stats at 1024",
+      "pass": true
+    },
+    {
+      "name": "Does not cover #shop at 1024",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .topline at 1024",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .game-header at 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 1024",
+      "pass": true
+    },
+    {
+      "name": "Visible safe target 390",
+      "pass": true
+    },
+    {
+      "name": "Target within viewport 390",
+      "pass": true,
+      "detail": {
+        "left": 75.234375,
+        "right": 155.234375,
+        "top": 450.953125,
+        "bottom": 530.953125,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "name": "Stable hit area 390",
+      "pass": true,
+      "detail": 80
+    },
+    {
+      "name": "Does not cover #present-button at 390",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .stats at 390",
+      "pass": true
+    },
+    {
+      "name": "Does not cover #shop at 390",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .topline at 390",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .game-header at 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 390",
+      "pass": true
+    },
+    {
+      "name": "Visible safe target 320",
+      "pass": true
+    },
+    {
+      "name": "Target within viewport 320",
+      "pass": true,
+      "detail": {
+        "left": 58.625,
+        "right": 138.625,
+        "top": 394,
+        "bottom": 474,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "name": "Stable hit area 320",
+      "pass": true,
+      "detail": 80
+    },
+    {
+      "name": "Does not cover #present-button at 320",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .stats at 320",
+      "pass": true
+    },
+    {
+      "name": "Does not cover #shop at 320",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .topline at 320",
+      "pass": true
+    },
+    {
+      "name": "Does not cover .game-header at 320",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow 320",
+      "pass": true
+    },
+    {
+      "name": "Lucky triggers victory dialog",
+      "pass": true
+    },
+    {
+      "name": "Victory progress cap",
+      "pass": true,
+      "detail": {
+        "actual": 2400000000,
+        "expected": 2400000000
+      }
+    },
+    {
+      "name": "Continue Playing closes dialog",
+      "pass": true
+    },
+    {
+      "name": "Continue Playing still earns",
+      "pass": true
+    },
+    {
+      "name": "No application errors across fixtures",
+      "pass": true
+    }
+  ],
+  "issues": [],
+  "method": "Actual game in isolated iframe fixtures. Timers advanced through a test-only Date clock; production/reward/save/UI functions are the shipping implementation. Reduced-motion and document-hidden states emulated where stated."
+}

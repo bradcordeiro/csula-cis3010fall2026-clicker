@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "assertions": 50069,
+  "fixtureSeeds": {
+    "frenzy": 0,
+    "lucky": 3,
+    "click": 1978
+  },
+  "sampledMeanSeconds": 121.16427666666814,
+  "spawnSamples": 50000,
+  "selectionSamples": 400000
+}

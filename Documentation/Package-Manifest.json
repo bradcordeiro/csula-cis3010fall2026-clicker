@@ -1,0 +1,1041 @@
+{
+  "version": "1.7.1",
+  "files": {
+    "CHANGELOG.txt": {
+      "bytes": 2032,
+      "sha256": "17000735850f443e7caef6f96bc6d69ca533234fc7c3731c4721335b359fef11"
+    },
+    "Documentation/Approved-Treat-Configuration.json": {
+      "bytes": 1772,
+      "sha256": "c8f658447200ce80bf8fcb9a7c39c7e4ddfbd059ebaf049fd24b5be7f49124a0"
+    },
+    "Documentation/Artwork-Notes.md": {
+      "bytes": 1226,
+      "sha256": "7080c837f772a7624fe91804330aab89495f61ef211c31e8df65404a30a2c74e"
+    },
+    "Documentation/Changelog.md": {
+      "bytes": 2032,
+      "sha256": "17000735850f443e7caef6f96bc6d69ca533234fc7c3731c4721335b359fef11"
+    },
+    "Documentation/Known-Limitations.md": {
+      "bytes": 2351,
+      "sha256": "b1620b7fd525862b44413ef6d53ef4fd8c27de4d223290f4cee4c1853f546ac6"
+    },
+    "Documentation/Runtime-Changes.diff": {
+      "bytes": 18362,
+      "sha256": "0edd7c2f9956fa6fa79e294cadb7acba673ee2ed726c7cb360e52b9b58cf7414"
+    },
+    "Documentation/Screenshots/early-treat-tooltip.jpg": {
+      "bytes": 164123,
+      "sha256": "0bc336fe1486ccfc14b4ea0fb4eb8cc737d847d269a2a14027ddd339a9ee8790"
+    },
+    "Documentation/Screenshots/late-yule-log-tooltip.jpg": {
+      "bytes": 252910,
+      "sha256": "572333d7fd64290de68c4903a40424ee27f8a5b8141ab150659d3489281b09b5"
+    },
+    "Documentation/Screenshots/midgame-peppermint-bark.jpg": {
+      "bytes": 254452,
+      "sha256": "b402454b1dd0c2d42dc273cc63f39eb80fcc56e0be6c0d7d77567aeca38681c5"
+    },
+    "Documentation/Screenshots/mobile-320-store.jpg": {
+      "bytes": 51690,
+      "sha256": "a5d4e5395cccf5b60fdff8a5102823c395f45b983d968252335396cffbd0586b"
+    },
+    "Documentation/Screenshots/purchased-treat-collection.jpg": {
+      "bytes": 141556,
+      "sha256": "9891b6fb04460899db4f530d7a316e9af8b6c3b44f7385ae82984ec7f84ed232"
+    },
+    "Documentation/Simulation-Results.md": {
+      "bytes": 3625,
+      "sha256": "b4dc1d263aa85baf63c1cc261589eefcd1d90f7e89d0d0162c321f41a724f358"
+    },
+    "Documentation/Testing-Results.md": {
+      "bytes": 4842,
+      "sha256": "a5ac6035ddf9a2cfe5c0a9b952097c868b9bffd9673c07cd18012cd207439b1c"
+    },
+    "Documentation/Treat-Icon-Contact-Sheet.png": {
+      "bytes": 103576,
+      "sha256": "7b1eecc14716ff97719ad8dabb2edf40cf60416ad827fc20145c9a90ad153c23"
+    },
+    "Documentation/Treat-Icon-Index.json": {
+      "bytes": 1730,
+      "sha256": "25352dc8948cc553cdb4840e29771bad5ac88b93144af6e59e12d6f1876e364b"
+    },
+    "START-HERE.txt": {
+      "bytes": 1122,
+      "sha256": "632cf2278bb49cb33067a27b4d09b9b469968de3cdc187a0f36500cb6d826152"
+    },
+    "TESTING.txt": {
+      "bytes": 4842,
+      "sha256": "a5ac6035ddf9a2cfe5c0a9b952097c868b9bffd9673c07cd18012cd207439b1c"
+    },
+    "Tests/Node/game-clock.cjs": {
+      "bytes": 4851,
+      "sha256": "bfb59dba1d5c7dae13ec41f35990170d427ebd777cb5bfc14472bb9b07b1ce9e"
+    },
+    "Tests/Node/reference/classic-v1.6.10a.reference.txt": {
+      "bytes": 70523,
+      "sha256": "fa74b7cbd5813cccd41251e7922b864f8fa485de6565c806a59e589e80992a63"
+    },
+    "Tests/Node/reference/classic-v1.7.0.reference.txt": {
+      "bytes": 77519,
+      "sha256": "5ad670fb2a84c7ac32b4caf4305348d2dccfb5cd1d1062c1b01ebbf1edde9af2"
+    },
+    "Tests/Node/run-all.cjs": {
+      "bytes": 460,
+      "sha256": "38424ec8903381eab8709c097928bee53e435bfd980702fc63af2ce5ab02d2ca"
+    },
+    "Tests/Node/test-animation.cjs": {
+      "bytes": 5948,
+      "sha256": "40a8af9fd72c5287bd25d5d91ba1f1e22463facebaabf626e670c5c672e65bf1"
+    },
+    "Tests/Node/test-engine.cjs": {
+      "bytes": 6272,
+      "sha256": "46e53280213b43d763352c33b25855b74a68382f387d7684c633987141f59173"
+    },
+    "Tests/Node/test-gameplay.cjs": {
+      "bytes": 8214,
+      "sha256": "ffd8341e035cd2a53590c9c9b1c45e3915d23be795d96967c5e806d4e7de0202"
+    },
+    "Tests/Node/test-integration.cjs": {
+      "bytes": 10247,
+      "sha256": "b909aa9e1141fcbd01c5d9a1b326ba2911f5d01b77811b1f3c7fe1d762a42067"
+    },
+    "Tests/Node/test-presentation.cjs": {
+      "bytes": 4557,
+      "sha256": "64075420331dcdb3739cc13080a4978ceecf39bd3b7a8ac237022d2cbd80ef9c"
+    },
+    "Tests/Node/test-simulation.cjs": {
+      "bytes": 143,
+      "sha256": "f25294cd70432d05acca5d49cd8ef13ef9bed2ad007625f1e992c378e97a5d70"
+    },
+    "Tests/Node/test-treats.cjs": {
+      "bytes": 10750,
+      "sha256": "36940cc611cd69a03d93769bc34e7078aadc0aa26436b7365a326dc5527cb4f6"
+    },
+    "Tests/README.txt": {
+      "bytes": 2697,
+      "sha256": "3c022a0b443b827baf45b142ee55b56a5a41837eb7954a17d71b4d2692d3f02e"
+    },
+    "Tests/Simulation/compare.cjs": {
+      "bytes": 1845,
+      "sha256": "066cd95bd799b3089c3f0b48ef22d222826fe14100b7bcaa8c3e11c743d1b36e"
+    },
+    "Tests/Simulation/experiment.cjs": {
+      "bytes": 3436,
+      "sha256": "5a3401a40650e220676e2bea45b19ecf0dc15dac9258a908d7b80276d65e1e25"
+    },
+    "Tests/Simulation/final-config.cjs": {
+      "bytes": 1109,
+      "sha256": "9988d621bda03a5bdb8c6854581c812cf1d8ce23e1efe319d8aeed8df94b535c"
+    },
+    "Tests/Simulation/reference/golden-presents.reference.cjs": {
+      "bytes": 12314,
+      "sha256": "67447af9a4374476bc4c8f1ab194ad8e45fae92aedc0f5a8147339bf094844f0"
+    },
+    "Tests/Simulation/simulator/click-economy.cjs": {
+      "bytes": 4332,
+      "sha256": "6706794b90c9c55f627a3f8e2e5aa74c8036730d6c84c6748e44d866963578bc"
+    },
+    "Tests/Simulation/simulator/click-replay.cjs": {
+      "bytes": 4023,
+      "sha256": "35f83cbb108da442784b07c72953d0187ba3e704eacd17844bac8542edea6fba"
+    },
+    "Tests/Simulation/simulator/economy.cjs": {
+      "bytes": 6389,
+      "sha256": "d8b9c3dc82120902a628aa1bc1364271de99d2c35a49ed424eefda14c0775ad3"
+    },
+    "Tests/Simulation/simulator/prior-simulate.cjs": {
+      "bytes": 12378,
+      "sha256": "3e47198db7e7c1c585bb75e1cbf2aec517e7311faa87cc9fad77328401cbe3b3"
+    },
+    "Tests/Simulation/simulator/recommended.json": {
+      "bytes": 941,
+      "sha256": "1f3501bbd73ab95508c9b11e871abcae30533fe254c97ee9bd26f5ac830b7555"
+    },
+    "Tests/Simulation/simulator/treat-economy.cjs": {
+      "bytes": 7353,
+      "sha256": "ff4c7fe72fdb9532266c184f6835d7a8fdebfb794ccbe710a2c21e26a2074c26"
+    },
+    "Tests/Simulation/simulator/treat-replay.cjs": {
+      "bytes": 2941,
+      "sha256": "1aa4279bfc28766e1e6df6a2b7d0e7d3a128c2229e3dd70f95e2c0d647423eb1"
+    },
+    "Tests/Simulation/validate-shipping.cjs": {
+      "bytes": 2564,
+      "sha256": "76728dddd0280fc14d0aab0199e05ff7f4d62c604066acb953f73ee0a68de94f"
+    },
+    "Tests/browser-regression.html": {
+      "bytes": 746,
+      "sha256": "ae7c55035da8c15e3619f04b7b9e9c567bbb1c8748aa4fa123aa7c792f5d8d3f"
+    },
+    "Tests/browser-regression.js": {
+      "bytes": 11016,
+      "sha256": "3a6c5eb4b8f6c9c5deb28897402e3a40274018e664e1af9a63a241eef9ea4ced"
+    },
+    "Tests/fixture-driver.js": {
+      "bytes": 1555,
+      "sha256": "ad3beaa4cc04b1819d499bbf9745adcfefe7a10f7e6f8d4aa132afef46bde7f9"
+    },
+    "Tests/fixture-game.html": {
+      "bytes": 12766,
+      "sha256": "95ddc05be63b3e5fcea666ff2aeae737a3ca9f92c080474448feac28f8554b85"
+    },
+    "Tests/fixture-init.js": {
+      "bytes": 5672,
+      "sha256": "4eab92aa812cf08eae7a78539b5fff1e0ef85022a25cb2d3adce0ced6d4b7541"
+    },
+    "Tests/fixtures.html": {
+      "bytes": 1749,
+      "sha256": "b745c2392a6b52357cee6a15c3b91a36da8acd9f6bbb0e673c5eb56389ec9ddd"
+    },
+    "Tests/results/animation-source-regression.json": {
+      "bytes": 8652,
+      "sha256": "e19c019a934a2e13b98d8f9cd98c198536b93f3681a7f3cc225fecd19bb6515f"
+    },
+    "Tests/results/approved-study-comparison.json": {
+      "bytes": 342,
+      "sha256": "95096266d3c4ba675a462c0d5bd2c11cbf7cdbae55fad520763da0e5cebd385c"
+    },
+    "Tests/results/baseline-preservation.json": {
+      "bytes": 434,
+      "sha256": "3b44e55ccf7e62a2f4b9e9546bbcecf98c87588750ef48605aa966ac807a1598"
+    },
+    "Tests/results/browser-regression.json": {
+      "bytes": 66844,
+      "sha256": "a771f0e69768ec69c0853b1e128b9f0f4da054a7af6ce6b956a9282f46871df9"
+    },
+    "Tests/results/comparative-simulations.json": {
+      "bytes": 11048871,
+      "sha256": "d4f497131594feceea338c07a16fd8b9573273fd7bfb5743bedc8d709aff0d58"
+    },
+    "Tests/results/comparative-summary.csv": {
+      "bytes": 655,
+      "sha256": "03ea8a6fe13d29400f293f34f3dc314899c9d30a566cdd55dd846fa911726296"
+    },
+    "Tests/results/engine-regression.json": {
+      "bytes": 220,
+      "sha256": "5abb17da071811d7e05960230208863abf0f82bf1b3a7e95b7ffee13d36fd25e"
+    },
+    "Tests/results/gameplay-regression.json": {
+      "bytes": 214,
+      "sha256": "4c3930b3fae1f17910d2d75836b21f914c2617d6f41725a9de23001a4e7c45ec"
+    },
+    "Tests/results/integration-regression.json": {
+      "bytes": 195,
+      "sha256": "d66fb454ff5fd848c2509d69d327e3005dd3fce19423c0f1d86fdc14b20535d1"
+    },
+    "Tests/results/integrity.json": {
+      "bytes": 538,
+      "sha256": "51413e515e113ed6dc1a50c5d09fd0d05e551ac7474aa0852b7a711c78c12983"
+    },
+    "Tests/results/native-interaction-review.json": {
+      "bytes": 1095,
+      "sha256": "49a4319261e1b821408caaa1fa58918eed916d538b037f1d6c76c1ec63b09202"
+    },
+    "Tests/results/presentation-regression.json": {
+      "bytes": 308,
+      "sha256": "99134b6d5aba24b4f619a118bb6c3c3c114907b5d65994ad1d3e1082eba341e7"
+    },
+    "Tests/results/shipping-model-comparison.json": {
+      "bytes": 1716,
+      "sha256": "efe36c9681c2567296ea211d6638dcc4fc05bb126ebf25e5e8090b21a754aa13"
+    },
+    "Tests/results/treat-browser-regression.json": {
+      "bytes": 93570,
+      "sha256": "19902207d8fe9d5b73c089b4cbbc1cfab6ea5dec18e42916d4b5f3ab60a3231c"
+    },
+    "Tests/results/treat-regression.json": {
+      "bytes": 369,
+      "sha256": "fe6e250de700dc65e0ea19ec0f9d99028c3995424b8a60bb23e7307b74eb4620"
+    },
+    "Tests/treat-browser-regression.html": {
+      "bytes": 599,
+      "sha256": "9aa89bd4239f193ef1b0b318765cf8d0620633a6ddf22760737988d5106b9f6c"
+    },
+    "Tests/treat-browser-regression.js": {
+      "bytes": 7632,
+      "sha256": "d7d84b7b8cc0a0caa1bcbd52d2372d6ef086fd690f5d00358d20a753a7c2a9a3"
+    },
+    "art/buffs/golden-ribbon.png": {
+      "bytes": 717989,
+      "sha256": "e5c6fcbb5c053dee9c5e2ebe19bf6c02912bd776f63a460ed74f19fd01300578"
+    },
+    "art/buffs/toy-box.png": {
+      "bytes": 1176255,
+      "sha256": "2edb1facdf55b180324735888e87e34d9dea38ff3f72cb898a4eced820acacc7"
+    },
+    "art/buildings/candy-machine/candy-machine-background.png": {
+      "bytes": 173491,
+      "sha256": "fe013bf60fdf26f945cb7371aa69ba499d0b66dacc47a0e225a171186177a196"
+    },
+    "art/buildings/candy-machine/candy-machine-sprite.png": {
+      "bytes": 93997,
+      "sha256": "025d5b2b045b79d192608be39bcb03c2258c3fbfd8557fae03ee0ffc300ed371"
+    },
+    "art/buildings/candy-machine/candy-machine-store.png": {
+      "bytes": 10393,
+      "sha256": "c73c0c4f624609779d72ad64938d01ff3488f13420f24e3d37beaccbac1a5438"
+    },
+    "art/buildings/christmas-star/christmas-star-background.png": {
+      "bytes": 189888,
+      "sha256": "cb3a37f5a319833a4a3c25a28f6a23df3449b207a3b7ccc5402da82e18780b14"
+    },
+    "art/buildings/christmas-star/christmas-star-sprite.png": {
+      "bytes": 106757,
+      "sha256": "bbe74c56bc1662ed7818f3f7be93df77d7baeb32d33221d934b098e5098d0b4a"
+    },
+    "art/buildings/christmas-star/christmas-star-store.png": {
+      "bytes": 10695,
+      "sha256": "80d66a6b0d41389dd6ce4fcb0d4302315f4cec73d02581484295d90285e2d248"
+    },
+    "art/buildings/gift-portal/gift-portal-background.png": {
+      "bytes": 203499,
+      "sha256": "d1060577619123fc3b393e20b6734741d7f14f4c5ffdebfd3635fcee57ffa9ee"
+    },
+    "art/buildings/gift-portal/gift-portal-sprite.png": {
+      "bytes": 128697,
+      "sha256": "026c4767fccd82abcea8d934b20cf4b84123f8afc1bd6a688f72d9b422251460"
+    },
+    "art/buildings/gift-portal/gift-portal-store.png": {
+      "bytes": 10652,
+      "sha256": "326d1df6142ed059b09f277dcdab88bc20914158390f5c7377643524af1d4ada"
+    },
+    "art/buildings/santas-sleigh/santas-sleigh-background.png": {
+      "bytes": 168730,
+      "sha256": "0e9bebbf5143fa34398eed06c312566f3b2dff3bb146fb1c7ec446c2fbf06860"
+    },
+    "art/buildings/santas-sleigh/santas-sleigh-sprite.png": {
+      "bytes": 84144,
+      "sha256": "aa394f8732d5d15f67f5ede8e732d016118dd2e0f40aed815dc0ca95e7bb6ee1"
+    },
+    "art/buildings/santas-sleigh/santas-sleigh-store.png": {
+      "bytes": 10144,
+      "sha256": "9e877086e360299b9b8154e9d5164858c91b37a9b221e446aaf31d28e7953e89"
+    },
+    "art/buildings/toy-factory/toy-factory-background.png": {
+      "bytes": 181787,
+      "sha256": "007b0aba7f7ee042b69fbf0048493427560cc641229cc0d73f652d2ddc1e85c5"
+    },
+    "art/buildings/toy-factory/toy-factory-sprite.png": {
+      "bytes": 106447,
+      "sha256": "e28cc0054565dd183ac4224e078290fac41883880eefe883f7721f5c90969e99"
+    },
+    "art/buildings/toy-factory/toy-factory-store.png": {
+      "bytes": 9791,
+      "sha256": "481faa9f71e26a974e86e10f208e2998086f4e696d4e8f75f5dddfc569ea38ff"
+    },
+    "art/candy.png": {
+      "bytes": 13517,
+      "sha256": "3843d42a6c085ac2de7b11f26f12f2c0e123c4ebf4152112a2ed2547038f37cd"
+    },
+    "art/gingerbread-factory.png": {
+      "bytes": 22555,
+      "sha256": "47e12381a8fab14d4cfade8e5e4a21ba3deb17f07b54c973d9fa6baa5943a887"
+    },
+    "art/gothic/backgrounds/candy-machine.png": {
+      "bytes": 168433,
+      "sha256": "202950df921a23bec3ea4e26356cd831c0e91efbb49f915faee624f0e5cd580b"
+    },
+    "art/gothic/backgrounds/christmas-star.png": {
+      "bytes": 185155,
+      "sha256": "6215e5689619561d358ea1c9ec866809f2c28642b4d505c6d97ef4170dd2e6ea"
+    },
+    "art/gothic/backgrounds/conveyor-belt.png": {
+      "bytes": 170635,
+      "sha256": "26731bb46ff1d5c3ca864c82ae197705335b0dad55c6fffcaa334bd099992510"
+    },
+    "art/gothic/backgrounds/cookie-factory.png": {
+      "bytes": 167902,
+      "sha256": "179318a4364c2e073e9c85dce0c595cbf9e1614a5c50469ba8afee676d86b32a"
+    },
+    "art/gothic/backgrounds/elf-worker.png": {
+      "bytes": 191211,
+      "sha256": "88ee7450ed8a7eeba5097405db0363e6d371eaddf17bd11c34dba99c515847e8"
+    },
+    "art/gothic/backgrounds/gift-machine.png": {
+      "bytes": 167620,
+      "sha256": "3b8b2720b2b02f5004a3c0708d7fd5a389c8354691b6fca1e9815ed4777df138"
+    },
+    "art/gothic/backgrounds/gift-portal.png": {
+      "bytes": 198153,
+      "sha256": "2b7482e630581defe6e7466c8b94017af1e46e73ceed0f43cde8005e2b6bfbdf"
+    },
+    "art/gothic/backgrounds/magic-workshop.png": {
+      "bytes": 136593,
+      "sha256": "ac45b528b8df2b40eba5d7eac68da15d26a99d347d383306fd0294b5ae33ca44"
+    },
+    "art/gothic/backgrounds/reindeer-stable.png": {
+      "bytes": 169785,
+      "sha256": "8d8ce413cfe466b82bfbbd664cc0f6b8cf22139943423f682f1691891ffca889"
+    },
+    "art/gothic/backgrounds/santas-sleigh.png": {
+      "bytes": 163636,
+      "sha256": "d28d514e6f38522659881af6433794a81ae65c3d174c3a6aff762c18f404ad45"
+    },
+    "art/gothic/backgrounds/toy-factory.png": {
+      "bytes": 192106,
+      "sha256": "16bd72b8490a18b6107393575e71e7142af082aff73443f6c2855399bdc9809d"
+    },
+    "art/gothic/backgrounds/wrapping-table.png": {
+      "bytes": 130214,
+      "sha256": "24523d6d6355513561e0a1d4f58d6b8d4b3ec3f6752cce23385f8c97cf01c96b"
+    },
+    "art/gothic/conveyor/clockwork-background.png": {
+      "bytes": 180528,
+      "sha256": "511dce9f6e0797465a92ff5a5c759ea1acf215583a553c7a644b1b44aa06472b"
+    },
+    "art/gothic/conveyor/conveyor-static.png": {
+      "bytes": 117305,
+      "sha256": "31aa4fb4b746b4bb3db839156b93e1b2cce83c0ec8a50ddcff0069301008573b"
+    },
+    "art/gothic/conveyor/frames-0.webp": {
+      "bytes": 2075504,
+      "sha256": "cd07508c4e0767bcc62683bd1b7b91460a8322c45e91e2657b73a7dda51d2713"
+    },
+    "art/gothic/conveyor/frames-1.webp": {
+      "bytes": 2130280,
+      "sha256": "3f4182e06a563e9f755e1bb2348991c6c33bf8178327c088f65323a83234753e"
+    },
+    "art/gothic/sprites/candy-machine.png": {
+      "bytes": 91009,
+      "sha256": "4ef02d1d22cb6cf84557b5930c7b955c4b7bbf709c1b680745f19f18d7d04624"
+    },
+    "art/gothic/sprites/christmas-star.png": {
+      "bytes": 98770,
+      "sha256": "60cf268ca421b28f7704f99658a150d786e5e1fc8aa8f92e25fbabe6d2723096"
+    },
+    "art/gothic/sprites/conveyor-belt.png": {
+      "bytes": 82793,
+      "sha256": "a8707c59dee1b12fe8f8c8fdf409099b796382b3399b3b9cbb48dfea45b91b13"
+    },
+    "art/gothic/sprites/cookie-factory.png": {
+      "bytes": 90373,
+      "sha256": "86e8f00e95c08d49939fdcbd622c573b52c9a4bfc7375e910b6c349c9820a712"
+    },
+    "art/gothic/sprites/elf-worker.png": {
+      "bytes": 68397,
+      "sha256": "beadbf7315a41376fa58e1cb646dc1548145a2e8a17068993874343538e9f1bf"
+    },
+    "art/gothic/sprites/gift-machine.png": {
+      "bytes": 72541,
+      "sha256": "2418d303c15febdf58bec3c2b13075550daf16bd8131107ef8e23ce2909ff899"
+    },
+    "art/gothic/sprites/gift-portal.png": {
+      "bytes": 117241,
+      "sha256": "8970bf2c01a957edb041042ec0ae47141b0c4265146515c4cb8f75adb94e2aca"
+    },
+    "art/gothic/sprites/magic-workshop.png": {
+      "bytes": 92271,
+      "sha256": "02aaa4d3f1840194139e27133c35842e949e80d7e6d2465d7b06b2ade7b53109"
+    },
+    "art/gothic/sprites/reindeer-stable.png": {
+      "bytes": 103147,
+      "sha256": "097149eed0da4ee8f6843d9255882e646d5e24408303b6e331e031dd3cdecb52"
+    },
+    "art/gothic/sprites/santas-sleigh.png": {
+      "bytes": 80033,
+      "sha256": "df71f0a8df4b2f5283641228b94041bf950a706e2f7cc58315340023a85192f7"
+    },
+    "art/gothic/sprites/toy-factory.png": {
+      "bytes": 99329,
+      "sha256": "8e50fb42390e50749794b9622fb4414c83e69504485ac51136d7526860bd65bf"
+    },
+    "art/gothic/sprites/wrapping-table.png": {
+      "bytes": 64062,
+      "sha256": "ddeee10db9ca3669d48e84cf14e88245cfdd4b9043bc67f98f5bf5271cd6cb64"
+    },
+    "art/gothic/store/candy-machine.png": {
+      "bytes": 10393,
+      "sha256": "c73c0c4f624609779d72ad64938d01ff3488f13420f24e3d37beaccbac1a5438"
+    },
+    "art/gothic/store/christmas-star.png": {
+      "bytes": 10695,
+      "sha256": "80d66a6b0d41389dd6ce4fcb0d4302315f4cec73d02581484295d90285e2d248"
+    },
+    "art/gothic/store/conveyor-belt.png": {
+      "bytes": 9551,
+      "sha256": "44cb059fae5243947dcd5fbff782e1d0eff84df96192b434f9e962cd99d8fba9"
+    },
+    "art/gothic/store/cookie-factory.png": {
+      "bytes": 9785,
+      "sha256": "b699afb8829c750d5449708c4b52e6881a6ef33bf3bc7b454711d336f3a619bc"
+    },
+    "art/gothic/store/elf-worker.png": {
+      "bytes": 9510,
+      "sha256": "d77b73a49ef5db322bd0132c1601502646c61d3afb75c92f2b8da71acaf3722d"
+    },
+    "art/gothic/store/gift-machine.png": {
+      "bytes": 8799,
+      "sha256": "88c069df830be7c58c574ec8c685da94ad9dfab097ea3c11e4eef339dd4f78bc"
+    },
+    "art/gothic/store/gift-portal.png": {
+      "bytes": 10652,
+      "sha256": "326d1df6142ed059b09f277dcdab88bc20914158390f5c7377643524af1d4ada"
+    },
+    "art/gothic/store/magic-workshop.png": {
+      "bytes": 9980,
+      "sha256": "5f47afd8d853b06b64823c82da9781a86621651be6feccbf1559730d9478d8bc"
+    },
+    "art/gothic/store/reindeer-stable.png": {
+      "bytes": 10515,
+      "sha256": "3b8b1b108afd1a512f156b5ee561ec88e7d639440ed633249e08be602b5a8ab9"
+    },
+    "art/gothic/store/santas-sleigh.png": {
+      "bytes": 10144,
+      "sha256": "9e877086e360299b9b8154e9d5164858c91b37a9b221e446aaf31d28e7953e89"
+    },
+    "art/gothic/store/toy-factory.png": {
+      "bytes": 10143,
+      "sha256": "a4e13603470f767832f4fe45cea1d58f00a0468729fed6e91fe47b72fde9042e"
+    },
+    "art/gothic/store/wrapping-table.png": {
+      "bytes": 9187,
+      "sha256": "d586761399e4506a58301fab40eda4b99a6b995cb05fd31e12e661d1d49886f0"
+    },
+    "art/gothic/store-cutouts/candy-machine.png": {
+      "bytes": 90313,
+      "sha256": "7546ff5374d0cfa51610a18ecb75def15162ac89ba90cf6caef76066d40926cf"
+    },
+    "art/gothic/store-cutouts/christmas-star.png": {
+      "bytes": 98117,
+      "sha256": "8fe4013ab41ca5a330e1afb04181cf4a70e3f7d7efeb987cfe9ae0c2533c4a66"
+    },
+    "art/gothic/store-cutouts/conveyor-belt.png": {
+      "bytes": 82018,
+      "sha256": "b40c8fe7c0005e61c1ca756e65b51e463b7032fc2b2b5511587611691e5b4deb"
+    },
+    "art/gothic/store-cutouts/cookie-factory.png": {
+      "bytes": 89435,
+      "sha256": "7f9b809b6b4830ce90f8cdc3528896eebcff4993a205289302650a649ff92e52"
+    },
+    "art/gothic/store-cutouts/elf-worker.png": {
+      "bytes": 67363,
+      "sha256": "8dfc7e362b35eba8c75d3318bb6b17c9f5e1cf263861e365a7796403ddc57a0c"
+    },
+    "art/gothic/store-cutouts/gift-machine.png": {
+      "bytes": 71567,
+      "sha256": "362abe7b4dc5cbd69ef7f0ed5bc49c25289f548a0bab8a53531afb312ae56b61"
+    },
+    "art/gothic/store-cutouts/gift-portal.png": {
+      "bytes": 116697,
+      "sha256": "b34058218b7a5764c75d815ef0d71ee6dda5f9c6ddcf19de3bd5dfbdfdc9df25"
+    },
+    "art/gothic/store-cutouts/magic-workshop.png": {
+      "bytes": 91646,
+      "sha256": "1fadd758ef29dc6c87d354608766bad0b63407fa2898d96e2ee1fd40d80c36cc"
+    },
+    "art/gothic/store-cutouts/reindeer-stable.png": {
+      "bytes": 102226,
+      "sha256": "562a522307523db6e1d62beee714875c5474ac84df113ceb69cdfe8129f919ae"
+    },
+    "art/gothic/store-cutouts/santas-sleigh.png": {
+      "bytes": 79148,
+      "sha256": "99a0f093236834ff111106272d3ef74409bcba6f809aca859eca3f0bce187c72"
+    },
+    "art/gothic/store-cutouts/toy-factory.png": {
+      "bytes": 98658,
+      "sha256": "80696bde701aad3124bfc508aade0271955d8a32dad38a57c7fcc3dbe67b5287"
+    },
+    "art/gothic/store-cutouts/wrapping-table.png": {
+      "bytes": 63300,
+      "sha256": "aaf10cbdc6cb4cafacb2cb0dd683499567f55a0f5c36bfdf7eb3bc06a8288407"
+    },
+    "art/gothic/store-ui/present.png": {
+      "bytes": 2742,
+      "sha256": "9054f9a4ea6e01e69845ccf795a1da479da065e94bbae86ee60f8572a02b7309"
+    },
+    "art/gothic/store-ui/stone-locked.png": {
+      "bytes": 15257,
+      "sha256": "32f83864a4d84b44f840dd0298e8fd5db7a3539de5840b73645f81f3bd6c07b9"
+    },
+    "art/gothic/store-ui/stone.png": {
+      "bytes": 15261,
+      "sha256": "eee6ce809d9e58f9e447ef625c9df1f344a369be840de545bf68aec028130fde"
+    },
+    "art/gothic/store-ui/wood.png": {
+      "bytes": 9580,
+      "sha256": "30d01c181532e5c40e3d957dcc9c23fc4ac1c52eddc57822376a3eab15a30c2d"
+    },
+    "art/portal.png": {
+      "bytes": 11213,
+      "sha256": "1084eb3aee27c32b517d7fd037ee3fe196f7fa54c89ada007ab214c9fbc71f06"
+    },
+    "art/reindeer-delivery.png": {
+      "bytes": 41715,
+      "sha256": "867a2396df7c30490a56c97a6399ff60400af3104919042d51d42f7b9257661c"
+    },
+    "art/sleigh.png": {
+      "bytes": 10296,
+      "sha256": "ea4196e51219047d4025a7c804dbe2fbf4cef96cfbcee55cb915f56d51a46623"
+    },
+    "art/star.png": {
+      "bytes": 12416,
+      "sha256": "d90d93ad8322ddc269b6157460af0e3d383a6c2fdd3b8179c04f5a65e3973dfa"
+    },
+    "art/toy.png": {
+      "bytes": 7432,
+      "sha256": "7801d67b58bfecac3a32a790cd64872ac500e71db8d967df2fab83a00f71b975"
+    },
+    "art/upgrades/aurora-amplifier.png": {
+      "bytes": 15251,
+      "sha256": "5f2a64986e8d35a5b3c53f522082278b3b36347772c4be81820720076b1a9c79"
+    },
+    "art/upgrades/aurora-gloves.png": {
+      "bytes": 14745,
+      "sha256": "d708ce6a9086883b6fafac4a3815c1cc9839a590baae7469e9fa86f4c62d3e36"
+    },
+    "art/upgrades/christmas-spirit.png": {
+      "bytes": 14075,
+      "sha256": "7fa71a571c423ba9425b70c3cec3e06e42f58f1c944020aeb444af6aa0d4c099"
+    },
+    "art/upgrades/conveyor-overdrive.png": {
+      "bytes": 10918,
+      "sha256": "65cc0dbb69c8311aaadbd9d9655ddcd132bf015aac852a179db8e6df4df52d66"
+    },
+    "art/upgrades/cozy-mittens.png": {
+      "bytes": 11152,
+      "sha256": "b08a118a5d03f3b6d1eabd5ee85b9dcdb42f9b9a6ee1a44ae5794074cd4a6342"
+    },
+    "art/upgrades/cranberry-gloves.png": {
+      "bytes": 13548,
+      "sha256": "523df113be007a88601b70ed7e559322c4b07bab8820881a72f2a14a3414edff"
+    },
+    "art/upgrades/elf-training-academy.png": {
+      "bytes": 9961,
+      "sha256": "2846837c12eca470e58cf72c419247a11eec2d114fcd90423cf18d52b80254a9"
+    },
+    "art/upgrades/enchanted-mittens.png": {
+      "bytes": 14526,
+      "sha256": "b918fe613f13ea6837107855ee91a77adb1a9ca68c8711ab79ba5860c16e022a"
+    },
+    "art/upgrades/enchanted-tools.png": {
+      "bytes": 15077,
+      "sha256": "fdf67190076ef587896d57e361a46d8ef8fab44b4be63f88c8f0e4066fcc996b"
+    },
+    "art/upgrades/evergreen-gloves.png": {
+      "bytes": 13789,
+      "sha256": "e8d9084d20e66e686e9ff458d8da92ba1222207ebed74f47c4874c1c5526f035"
+    },
+    "art/upgrades/express-sleighs.png": {
+      "bytes": 12526,
+      "sha256": "b3fff1795c37c1b1f24509d2cdb8ef871788f25b6e4abd5fe5b70b12bf513ca4"
+    },
+    "art/upgrades/extra-ovens.png": {
+      "bytes": 12047,
+      "sha256": "1f713e533fc5f1c2074b9dd5d52bdceaca6fcbdc76b7dafb44cb846dc9388ed5"
+    },
+    "art/upgrades/frostwoven-gloves.png": {
+      "bytes": 15057,
+      "sha256": "fb7b507efca73704856b31200292ffbb8055b19368e81afa32af8f07a2a8e982"
+    },
+    "art/upgrades/golden-ribbon-gloves.png": {
+      "bytes": 11800,
+      "sha256": "abacd67a2bb3a1f0a94ec2412c657e5203ca3cd4fa86af1c02a73b5e06a94523"
+    },
+    "art/upgrades/golden-wrapping-paper.png": {
+      "bytes": 14076,
+      "sha256": "571276149d1bf4a137fd8bb0f785067c172ff09650afb7367d91bceeb3f64d9b"
+    },
+    "art/upgrades/master-elf-academy.png": {
+      "bytes": 10917,
+      "sha256": "6c9ec24d4d90b9fc350501bdf91c6012b70a475cf28bb0f88975ac3d60c43d65"
+    },
+    "art/upgrades/midnight-bakers.png": {
+      "bytes": 14884,
+      "sha256": "d16ae51a255dd66b649c989956e90b2a15eb85527e34dba6b3e0cc42dd1dbc5f"
+    },
+    "art/upgrades/oiled-gears.png": {
+      "bytes": 17813,
+      "sha256": "c6e9c6470e97fe8306254cda3ac34dbd1f08a9c91045b9ff161cc6812f7dd5f8"
+    },
+    "art/upgrades/perfect-assembly.png": {
+      "bytes": 10230,
+      "sha256": "55fb88b2c0e0558611c49dcfdf7d56987adb171f5b87420b28dda460f90663c1"
+    },
+    "art/upgrades/ribbon-mastery.png": {
+      "bytes": 12651,
+      "sha256": "7a892eeb17af4f8912848c93708255ccc7740db51fa3c613ec3b628a29bb510f"
+    },
+    "art/upgrades/rudolphs-flight-path.png": {
+      "bytes": 17445,
+      "sha256": "62e62deda5d5e588ee57b0e60992854f747fa4ae25526de0a92ff25b42a04558"
+    },
+    "art/upgrades/santas-golden-gloves.png": {
+      "bytes": 15154,
+      "sha256": "2de81dc073e955e38e9a8d510c7ff937b6594b988a4d42354955453ff676f7eb"
+    },
+    "art/upgrades/standard/classic-belt-2.png": {
+      "bytes": 13599,
+      "sha256": "b81f186f3125fad00903600679857508b5bfb38ebee132834f7cf4e262d1af47"
+    },
+    "art/upgrades/standard/classic-belt-3.png": {
+      "bytes": 14062,
+      "sha256": "25f7bc7812ba0704e2b5f021784c3c5d3915cb93f29d6613126761155dee95a4"
+    },
+    "art/upgrades/standard/classic-belt-4.png": {
+      "bytes": 15452,
+      "sha256": "facd2cfa73ef2dbb3cae03bd8115ffd002e5215506361f26baada873d16ca4c8"
+    },
+    "art/upgrades/standard/classic-belt-5.png": {
+      "bytes": 15253,
+      "sha256": "e5445791b940362f7e5ab096c368b1777f38a299aec54ae8a903f5ebca3fb095"
+    },
+    "art/upgrades/standard/classic-belt-6.png": {
+      "bytes": 15851,
+      "sha256": "ccc76b1a8a91e73b03a710580d7fd01f88ef612f9982f4e3b8602ef224278815"
+    },
+    "art/upgrades/standard/classic-candy-1.png": {
+      "bytes": 8999,
+      "sha256": "e7740359957d54dd261d9436c4f6c04b13ecb844a2e785d47a0e03613a8d14da"
+    },
+    "art/upgrades/standard/classic-candy-2.png": {
+      "bytes": 8925,
+      "sha256": "683843a7c3f582b46da39dca3043d63b470b8d4f22f2dca1d3c4daab45df6073"
+    },
+    "art/upgrades/standard/classic-candy-3.png": {
+      "bytes": 9138,
+      "sha256": "d818e1b457c53495af0805eda8cde36b5315fed73c32b49a7a6f22692360d694"
+    },
+    "art/upgrades/standard/classic-candy-4.png": {
+      "bytes": 9648,
+      "sha256": "02d157cabcc189b0602afa7d21eb3203e251a94b75c0620aa2a07db9c7e17ded"
+    },
+    "art/upgrades/standard/classic-candy-5.png": {
+      "bytes": 9487,
+      "sha256": "f828fb8c2e135fcd1e80972096f438d84bfd5a62befbc70ab10e6aba2149b2de"
+    },
+    "art/upgrades/standard/classic-candy-6.png": {
+      "bytes": 9918,
+      "sha256": "c13556d1cc4059233facf3394d45e567cbb645d4a02db0e9f9d723f4e5a40806"
+    },
+    "art/upgrades/standard/classic-elf-2.png": {
+      "bytes": 10502,
+      "sha256": "92f8d1ae34e06a3dcb932029af30029760248f4ea535ee0cc081a44dd2f950b8"
+    },
+    "art/upgrades/standard/classic-elf-3.png": {
+      "bytes": 12100,
+      "sha256": "d3437bca39949af636afe74eff48beb4322e86788e11190cd3a7d75bb92ed525"
+    },
+    "art/upgrades/standard/classic-elf-4.png": {
+      "bytes": 12680,
+      "sha256": "4bf75c4880e9da87f0cdc8a4d8d7c7fd75e78adf2a1698b8914e1d5aa3d7766d"
+    },
+    "art/upgrades/standard/classic-elf-5.png": {
+      "bytes": 12438,
+      "sha256": "8066ad95e6bd286dd824cff3cbd20b989bf287a8d1f3d47c64157db1c6d215d0"
+    },
+    "art/upgrades/standard/classic-elf-6.png": {
+      "bytes": 13335,
+      "sha256": "56db6c6539d875234f7895daf40c6b6dafc799ae360d6300d3817fb411bbe400"
+    },
+    "art/upgrades/standard/classic-gingerbread-2.png": {
+      "bytes": 12863,
+      "sha256": "7e14977016446a042a20af1cc207697fff0c313f40585f3606d37183a77d9e83"
+    },
+    "art/upgrades/standard/classic-gingerbread-3.png": {
+      "bytes": 12913,
+      "sha256": "a83f62be89f8a626c74cd03fe2ada8003cebf26c140ff0d65f3a867683bb6122"
+    },
+    "art/upgrades/standard/classic-gingerbread-4.png": {
+      "bytes": 13297,
+      "sha256": "af63fa8cd31a00200f7a38bc42e6611e20c1260e1c3804ed712d329e53331ef1"
+    },
+    "art/upgrades/standard/classic-gingerbread-5.png": {
+      "bytes": 13524,
+      "sha256": "45fdebb7911adcb74368bdaab65a5c5fd9ceb19040dd796436d98e8aa1a08465"
+    },
+    "art/upgrades/standard/classic-gingerbread-6.png": {
+      "bytes": 13707,
+      "sha256": "d20e8711370befd9a243b6ceb3aa8ae95fc6061e5888a2a920be279f5c35526d"
+    },
+    "art/upgrades/standard/classic-machine-2.png": {
+      "bytes": 12317,
+      "sha256": "31704ffceac0d20dd082507baa06cd6d1e5134888efad1534bba44ff9170ff49"
+    },
+    "art/upgrades/standard/classic-machine-3.png": {
+      "bytes": 13047,
+      "sha256": "66c61b0bd4888cf47d8424d855da5e8fec54bd60a151c2a4660248abf88373dc"
+    },
+    "art/upgrades/standard/classic-machine-4.png": {
+      "bytes": 14459,
+      "sha256": "6dbc4ddb9475f8dd1219d9ee304eaee415ac550c1d94df5bf189602b2e481800"
+    },
+    "art/upgrades/standard/classic-machine-5.png": {
+      "bytes": 13794,
+      "sha256": "9b2061e37a0236cff9a7e3c15ce6f7a50ad5771683b6fa674050ae9859f96d0d"
+    },
+    "art/upgrades/standard/classic-machine-6.png": {
+      "bytes": 15005,
+      "sha256": "b754a42b1311a6449c2bbd19f690ba7f0ac96d36c9be790bc84898852e99dc78"
+    },
+    "art/upgrades/standard/classic-magic-2.png": {
+      "bytes": 14366,
+      "sha256": "ec16fbcc046c044766c680faa49c454968705c8b916d7e0e89d7140b1a9ac354"
+    },
+    "art/upgrades/standard/classic-magic-3.png": {
+      "bytes": 14852,
+      "sha256": "9f2043bdc2117a0bd2859fe02f20262ff7f001ab584dd49088f7e79867aab0c8"
+    },
+    "art/upgrades/standard/classic-magic-4.png": {
+      "bytes": 15715,
+      "sha256": "bd158bb2b0ada8134f898bb0617b7f61eb10125ba8707212632ebe592e5ceff3"
+    },
+    "art/upgrades/standard/classic-magic-5.png": {
+      "bytes": 15511,
+      "sha256": "ce9f8dd01c4778fb9e8b7289f43b172bb69ade50999e4f4d0628688552a615b5"
+    },
+    "art/upgrades/standard/classic-magic-6.png": {
+      "bytes": 15694,
+      "sha256": "f4ea5c47a67fd3da430cbaa23f888bb7491cc21b108ab9ad8be7289e03a33576"
+    },
+    "art/upgrades/standard/classic-portal-1.png": {
+      "bytes": 10514,
+      "sha256": "28a7a1dfe1e9209193a306788fb66fc5e5d5bb20d97ab8f64805c21e9a3747b5"
+    },
+    "art/upgrades/standard/classic-portal-2.png": {
+      "bytes": 11331,
+      "sha256": "a3f52ff3a9355ae8d45946c732fd83798649c41b1a43c4089ffd411d4b617295"
+    },
+    "art/upgrades/standard/classic-portal-3.png": {
+      "bytes": 11638,
+      "sha256": "6b03da0c3b0ebee328d8197f2d0e724bafa753bb90df93ed39915482241eeca4"
+    },
+    "art/upgrades/standard/classic-portal-4.png": {
+      "bytes": 13810,
+      "sha256": "fdaaaba3107e6697b859d1367218e9a8f23e7bd1e60d0090236c60f6d216b8f1"
+    },
+    "art/upgrades/standard/classic-portal-5.png": {
+      "bytes": 13355,
+      "sha256": "6fdc5653e9616b17563b9424d03aeea587b491a6141caeb9b3ac58dda8b8c722"
+    },
+    "art/upgrades/standard/classic-portal-6.png": {
+      "bytes": 15580,
+      "sha256": "906de7daba1d9e9cad4a80bfed69dc88045f6073139cb34303e17e80e276aa3b"
+    },
+    "art/upgrades/standard/classic-reindeer-2.png": {
+      "bytes": 11171,
+      "sha256": "433f3835b480c0bae09063e282070288392b185eeb0fc33173b651fb553c63af"
+    },
+    "art/upgrades/standard/classic-reindeer-3.png": {
+      "bytes": 11229,
+      "sha256": "ccab9c642d5b8f548a2ad65a15f337abc3458478c75a03d5f9bffddcb0b9ce82"
+    },
+    "art/upgrades/standard/classic-reindeer-4.png": {
+      "bytes": 12403,
+      "sha256": "8b5892f06f6b32b884dac23a43efa6bb93fd5dd4b4d549ae09a3d4bf114324af"
+    },
+    "art/upgrades/standard/classic-reindeer-5.png": {
+      "bytes": 12486,
+      "sha256": "d65539cab396a39f03181ee7048f41065b97b70b4319c66488c611a24e473a0c"
+    },
+    "art/upgrades/standard/classic-reindeer-6.png": {
+      "bytes": 13024,
+      "sha256": "03d5accfc539cee5fd70685f44019d36cff9d99229cc6391c031be0cee09b57d"
+    },
+    "art/upgrades/standard/classic-sleigh-1.png": {
+      "bytes": 10695,
+      "sha256": "88ba131673037e9c26ec02b24c165fe470cb578d9b66acda6c9104ad177d7b61"
+    },
+    "art/upgrades/standard/classic-sleigh-2.png": {
+      "bytes": 10810,
+      "sha256": "15c9433303c0e2de7b6c6bd1edeeb71a2eaa39b13524b2d148f3292a6efe7b85"
+    },
+    "art/upgrades/standard/classic-sleigh-3.png": {
+      "bytes": 11102,
+      "sha256": "058e82b979232d2d1cdd23ac8e5e56f4e0e409ade432a6e57d82b0097dbffc6d"
+    },
+    "art/upgrades/standard/classic-sleigh-4.png": {
+      "bytes": 11804,
+      "sha256": "456d4ecaa2ba4b459eb8a1bad966ac0c6e40cbeb389d1e48e1b9dba2e23f7d17"
+    },
+    "art/upgrades/standard/classic-sleigh-5.png": {
+      "bytes": 11641,
+      "sha256": "77f3fa76d5a1ee5f7a65f2b0d7d8528bbfb839536fe1ac0912dfae3720aba543"
+    },
+    "art/upgrades/standard/classic-sleigh-6.png": {
+      "bytes": 12037,
+      "sha256": "ed1aae95d2a8e031f2070fe006bef669945088955e6d7c23c7a0f080b10985d2"
+    },
+    "art/upgrades/standard/classic-star-1.png": {
+      "bytes": 10328,
+      "sha256": "013a45a786a9e0f7fe49a1c08a48501503e3370352f167feb62c3a87171c3fc4"
+    },
+    "art/upgrades/standard/classic-star-2.png": {
+      "bytes": 10541,
+      "sha256": "a3ead462e8e825a03c4c7719285328151a13cfc322cd085f9856704a1d2bacbc"
+    },
+    "art/upgrades/standard/classic-star-3.png": {
+      "bytes": 11282,
+      "sha256": "f5fd735e6f9d41cede0fa9eb30ea382daaf80ff76f67b2ac20121ce7868d8895"
+    },
+    "art/upgrades/standard/classic-star-4.png": {
+      "bytes": 11015,
+      "sha256": "39a87d73a9f778f79b7e5add872bdc5be09e055ae91de3a4eadb8ec4894536de"
+    },
+    "art/upgrades/standard/classic-star-5.png": {
+      "bytes": 10917,
+      "sha256": "f460376e389a6a54100eed282e3f990905dab5d75eea2d0a6984c3150c80e113"
+    },
+    "art/upgrades/standard/classic-star-6.png": {
+      "bytes": 11158,
+      "sha256": "20cf9fd1ee394c07cc51c91f823c6a03238ad5669d461eddc1bd97f9eae93bd8"
+    },
+    "art/upgrades/standard/classic-station-2.png": {
+      "bytes": 11426,
+      "sha256": "cb98911a79ebf57397ca367e9818e21bae2de34a22dd7c1249521b10f890d252"
+    },
+    "art/upgrades/standard/classic-station-3.png": {
+      "bytes": 12474,
+      "sha256": "e76810ea0c4889915768ddd74300c1ea20feca519973d7e392c3833da9ab609a"
+    },
+    "art/upgrades/standard/classic-station-4.png": {
+      "bytes": 13192,
+      "sha256": "fc5a200d325713c64df5571cf9f784109da2638827b90b043aae7a539d8aaedd"
+    },
+    "art/upgrades/standard/classic-station-5.png": {
+      "bytes": 12880,
+      "sha256": "9110ada7073b16ef4851fdff963bb0fec104527eaf801dd0b0e4df4a1a68cee8"
+    },
+    "art/upgrades/standard/classic-station-6.png": {
+      "bytes": 13714,
+      "sha256": "1280266213872588c172b80371d6e6fbb1c1a84224fbea1191fdbc3c13375500"
+    },
+    "art/upgrades/standard/classic-toy-1.png": {
+      "bytes": 11346,
+      "sha256": "67a9d287311a1fc3330cdff547766c4bebb5af80f08042e382ad2341a5d92420"
+    },
+    "art/upgrades/standard/classic-toy-2.png": {
+      "bytes": 11998,
+      "sha256": "d895fccd86fd1b6cb790dd3e49cba7840d82f8375ae82756ccfbd3416f69eb82"
+    },
+    "art/upgrades/standard/classic-toy-3.png": {
+      "bytes": 12122,
+      "sha256": "72dfbeefffcc2e4a0f86b345b911c986c6eb7e2902b542aea2362a73a2a24ac7"
+    },
+    "art/upgrades/standard/classic-toy-4.png": {
+      "bytes": 13687,
+      "sha256": "e72cd513e82935e82ffe6fdb6f255fb34515e0c592bb60bce855b89d962a156e"
+    },
+    "art/upgrades/standard/classic-toy-5.png": {
+      "bytes": 13767,
+      "sha256": "c4da99b942344f805de1a376a465cb07031bc4db7e1c589b2d3eb64b84d3fda0"
+    },
+    "art/upgrades/standard/classic-toy-6.png": {
+      "bytes": 14164,
+      "sha256": "7e860c0a18930b9d903cbb78d142bfc9b991377c6f766c9859f03bb30fdeeed3"
+    },
+    "art/upgrades/standard/elf-training-academy.png": {
+      "bytes": 11064,
+      "sha256": "6f3a03b6766dae313cbc39f939d02675774bfabc4c13e593cdb759ddede8ea67"
+    },
+    "art/upgrades/standard/enchanted-tools.png": {
+      "bytes": 13880,
+      "sha256": "e33d438d4e97dde5f413c9a69cb23546285fcc55faee3719a4f31431cbdcd9ac"
+    },
+    "art/upgrades/standard/express-sleighs.png": {
+      "bytes": 10679,
+      "sha256": "17251cb3d608a5dedef25a44e8e5084de98369ba512c57175e38d325c8f7ac9c"
+    },
+    "art/upgrades/standard/extra-ovens.png": {
+      "bytes": 12302,
+      "sha256": "0b9db9e096f74326052f3e1f4491090676cb5fcdfcd0e7b3b034a90054cad5b8"
+    },
+    "art/upgrades/standard/oiled-gears.png": {
+      "bytes": 13447,
+      "sha256": "635591d550c919e97b0e89ceebd5ce1c7dca95e2c18c87b7231b1e037b7c36ba"
+    },
+    "art/upgrades/standard/ribbon-mastery.png": {
+      "bytes": 10485,
+      "sha256": "03693cb7461be328ce1c4edb4b37f1c1e4621f581a1119fe49f369ee89d96e56"
+    },
+    "art/upgrades/standard/turbo-gift-press.png": {
+      "bytes": 12118,
+      "sha256": "348bc46c6ba03395ed1c15b9421ce643e7dbde2926988f2d986e2f7251031f33"
+    },
+    "art/upgrades/treats/treat-candy-canes.png": {
+      "bytes": 15251,
+      "sha256": "2d80d62ed3b2bfdaa36d85e386da833b5f4d15b240dc84254dcc208eb924d65b"
+    },
+    "art/upgrades/treats/treat-christmas-pudding.png": {
+      "bytes": 12257,
+      "sha256": "d447e18136de876137d53f0d59cdd879b686c85a96bc84c0a99fee34ab7ba082"
+    },
+    "art/upgrades/treats/treat-gingerbread-cookies.png": {
+      "bytes": 13192,
+      "sha256": "24e7bae32da185eb793fb3aeabd917d33856174e3ac39037c9c84fc7c0301981"
+    },
+    "art/upgrades/treats/treat-iced-sugar-cookies.png": {
+      "bytes": 13409,
+      "sha256": "fa51651917408b0f188084fbdb6af66a03922f3141a135eec4c28606ab0bc565"
+    },
+    "art/upgrades/treats/treat-peppermint-bark.png": {
+      "bytes": 17537,
+      "sha256": "4ff6bcb06817e2b642e3f2932343bdf677fa9ecdc9212414e921c79f147d2636"
+    },
+    "art/upgrades/treats/treat-yule-log-cake.png": {
+      "bytes": 14643,
+      "sha256": "e0aeb1422c6611fa5f1041e19788c1a41045d9e1ccacbd0a6f17cc5c68540036"
+    },
+    "art/upgrades/turbo-gift-press.png": {
+      "bytes": 8539,
+      "sha256": "60d4e6241234cac2f1e75d646e1333af5f8942998090a45c467466953bc144c1"
+    },
+    "atmosphere.css": {
+      "bytes": 2033,
+      "sha256": "db89177d69a0185240535e93049d53ed300f6b033fb34a883fb6c577cff9a85f"
+    },
+    "atmosphere.js": {
+      "bytes": 3065,
+      "sha256": "218058518941129b87b6aa15a6f50085bffdf1b40788300066b8650156fb24a9"
+    },
+    "audio/background-music.mp3": {
+      "bytes": 1763109,
+      "sha256": "05526961bd537b2000c9c2a990c5fe575a40cb4b695d980f28ef107b72f9271b"
+    },
+    "audio/bong_001.ogg": {
+      "bytes": 4848,
+      "sha256": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710"
+    },
+    "audio/present_click_sound.mp3": {
+      "bytes": 23405,
+      "sha256": "33e60bf9c9b0b6982a5534044a268a879bc717c7bd85fecb4189a23bdbbdc08b"
+    },
+    "classic-ui.js": {
+      "bytes": 10319,
+      "sha256": "675aa3f9f1b6ef5f2a6a0d76cb635c2b1d8b719c5e0c95de0416ab22fe339939"
+    },
+    "classic.css": {
+      "bytes": 42990,
+      "sha256": "55f3602f199f3036912b6484c1a31b97d8bf2f1e7ff1fe8eabfc69c2fac5a39a"
+    },
+    "classic.js": {
+      "bytes": 80370,
+      "sha256": "eeb44e5028db343e0f0b184846eef9172f2c771c842369cced0516087d7d15a7"
+    },
+    "conveyor-motion.js": {
+      "bytes": 5892,
+      "sha256": "95af5416e156fad800a19c32f4fa1cf07f9ffeb57c93b34737045bd4c7a03222"
+    },
+    "demo.js": {
+      "bytes": 773,
+      "sha256": "bb0ca9913c77548bb499041115bf1550f96dbb8b2d2eab6c127c14e4711599ec"
+    },
+    "golden-presents.css": {
+      "bytes": 1589,
+      "sha256": "d492bef6d0a119f2ad968fd818c7b4baeff0fb1d1ba413c7ef4b2a806eded9d5"
+    },
+    "golden-presents.js": {
+      "bytes": 12314,
+      "sha256": "67447af9a4374476bc4c8f1ab194ad8e45fae92aedc0f5a8147339bf094844f0"
+    },
+    "index.html": {
+      "bytes": 12642,
+      "sha256": "9725f2cdbf5343e752dbcd236af1e591946c4de8ee1a1ce75df8800d1461584c"
+    },
+    "style.css": {
+      "bytes": 569166,
+      "sha256": "4aab6e11f819f024c8f359b17fecb27746c1e1c67a1642134a97e117eebf60dd"
+    }
+  }
+}

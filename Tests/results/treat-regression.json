@@ -1,0 +1,8 @@
+{
+  "result": "PASS",
+  "assertions": 2370,
+  "ownershipSubsets": 64,
+  "temporaryModifierStatesPerSubset": 3,
+  "boundaryCases": 54,
+  "scope": "Shipping classic.js and shipping Golden Present module, isolated browser shell and controllable clock. Includes sub-tick purchase accounting, existing-schema migration, reset, independent buying and duplicate protection."
+}

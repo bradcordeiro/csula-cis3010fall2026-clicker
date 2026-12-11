@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="../">
+  <script src="Tests/fixture-init.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wrap presents, hire elves, and grow a workshop that makes gifts every second. Help Santa make 2,400,000,000 presents for Christmas!">
+  <title>Santa's Workshop: Save Christmas! — v1.7.1 Christmas Treat Upgrades Test</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="classic.css">
+  <link rel="stylesheet" href="atmosphere.css">
+  <link rel="stylesheet" href="golden-presents.css">
+  <script src="demo.js"></script>
+  <script src="golden-presents.js" defer></script>
+  <script src="classic.js" defer></script>
+  <script src="classic-ui.js" defer></script>
+  <script src="conveyor-motion.js" defer></script>
+  <script src="atmosphere.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <div class="topline">
+      <span><span class="topline-star" aria-hidden="true">✦</span> NORTH POLE WORKSHOP</span>
+<nav class="classic-nav" aria-label="Game views"><button data-view="workshop" aria-pressed="true">Workshop</button><button data-view="stats" aria-pressed="false">Stats</button><button data-view="options" aria-pressed="false">Options</button></nav>
+      <span class="version-tag" id="version-tag">1.7.1 · CHRISTMAS TREATS TEST</span>
+    </div>
+
+    <main class="game-layout" aria-label="Christmas workshop game">
+      <section class="clicker" id="clicker" aria-label="Present production">
+        <div class="snowfall" aria-hidden="true"></div>
+        <div id="gift-shower" aria-hidden="true"></div>
+        <section class="stats" aria-label="Your production totals">
+          <div class="stat-card">
+            <span class="stat-label" id="presents-label">Presents</span>
+            <strong class="present-total" id="present-count" aria-labelledby="presents-label"><span class="present-amount" id="present-amount">0</span></strong>
+          </div>
+          <div class="stat-card click-stat">
+            <span class="stat-label" id="rate-label" aria-label="per click">/ click</span>
+            <strong class="click-total" id="per-click" aria-labelledby="rate-label">1</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label" id="production-label" aria-label="per second">/ sec</span>
+            <strong class="click-total" id="per-second" aria-labelledby="production-label">0</strong>
+          </div>
+        </section>
+
+
+
+          <div class="present-station">
+            <button class="present-button" id="present-button" type="button" aria-label="Make a present" aria-describedby="click-instructions">
+              <span class="gift sprite sprite-gift" id="present-art" aria-hidden="true"></span>
+              <span class="present-effects" aria-hidden="true">
+                <span id="present-labels"></span>
+                <span id="present-particles"></span>
+              </span>
+            </button>
+            <p id="click-instructions">Click the present to wrap a gift</p>
+            <p class="click-feedback" id="click-feedback" role="status" aria-live="polite" aria-atomic="true">Ready when you are.</p>
+          </div>
+
+      </section>
+
+      <section class="workshop" aria-labelledby="game-title" tabindex="0">
+        <header class="game-header">
+          <h1 id="game-title">Santa's Workshop<span>Save Christmas!</span></h1>
+
+        <section class="progress-card" aria-labelledby="progress-title">
+          <div class="progress-heading">
+            <h2 id="progress-title">Christmas readiness</h2>
+            <span id="progress-percent">0%</span>
+          </div>
+          <progress id="christmas-progress" value="0" max="2400000000" aria-label="Lifetime presents toward the Christmas goal">0%</progress>
+
+        </section>
+        </header>
+
+        <ul class="production-rows" id="production-rows" aria-label="Production departments"></ul>
+        <section id="stats-panel" class="secondary-view" hidden><h2>Workshop statistics</h2>          <div class="progress-details">
+            <span>Lifetime presents produced <strong id="lifetime-count">0</strong> / <span id="lifetime-goal" title="2,400,000,000">2.4 billion</span></span>
+            <span id="goal-status" role="status">Every present counts.</span>
+            <span class="playtime" id="playtime">Active playtime 0:00</span>
+          </div>        <section class="active-buffs" id="active-buffs" aria-labelledby="active-buffs-title">
+          <h2 id="active-buffs-title">Handmade presents</h2>
+          <dl class="clicking-ledger">
+            <div><dt>Lifetime wrapped by hand</dt><dd id="manual-total">0</dd></div>
+            <div><dt>Workshop bonus per click</dt><dd id="scaling-bonus">+0 · 0% of PPS</dd></div>
+          </dl>
+          <div class="glove-milestone">
+            <div class="glove-milestone-heading">
+              <span id="glove-next">Next glove · Enchanted Mittens</span>
+              <span id="glove-progress-count">0 / 750</span>
+            </div>
+            <progress id="glove-progress" value="0" max="750" aria-labelledby="glove-next"></progress>
+            <p id="glove-offer" hidden></p>
+          </div>
+          <ul class="buff-list" id="buff-list" style="display:none"></ul>
+        </section>            <details class="purchased-upgrades" id="purchased-upgrades" hidden>
+              <summary>Purchased Upgrades</summary>
+              <p class="upgrade-empty" id="purchased-empty">No upgrades purchased yet.</p>
+              <ul class="upgrade-grid purchased-grid" id="purchased-upgrade-grid" aria-label="Purchased upgrades"></ul>
+            </details><section class="collection" aria-labelledby="collection-title"><header class="collection-header"><h2 id="collection-title">Upgrade collection</h2><strong id="collection-total">0 / 86</strong></header><label class="collection-filter"><input type="checkbox" id="collected-only"> Show collected only</label><div id="collection-groups"></div></section></section><section id="options-panel" class="secondary-view" hidden><h2>Options</h2>      <div class="audio-controls" role="group" aria-label="Game settings">
+        <button class="audio-toggle" id="effects-toggle" type="button" aria-label="Sound Effects" aria-pressed="true">Sound Effects: ON</button>
+        <button class="audio-toggle" id="music-toggle" type="button" aria-label="Music" aria-pressed="false">Music: OFF</button>
+        <button class="audio-toggle" id="conveyor-motion-toggle" type="button" aria-label="Conveyor animation" aria-pressed="true" hidden>Conveyor: ON</button>
+      </div>    <section class="atmosphere-options" aria-labelledby="atmosphere-options-title"><h3 id="atmosphere-options-title">Clicking area atmosphere</h3><div role="group" aria-label="Decorative effects"><button type="button" class="audio-toggle" id="aura-toggle" aria-pressed="true">Golden glow: ON</button><button type="button" class="audio-toggle" id="shower-toggle" aria-pressed="true">Falling presents: ON</button></div><p>Decorative only. Gift rain grows with automatic production. These effects follow your saved ON/OFF settings.</p></section><footer class="page-footer">
+      <span id="save-status" role="status">Progress saves automatically in this browser.</span>
+      <button class="reset-button" id="reset-progress" type="button">Reset Progress</button>
+    </footer><p>This version keeps a separate save and copies compatible earlier progress when first opened.</p></section>
+      </section>
+
+      <aside class="shop" id="shop" aria-labelledby="shop-title" tabindex="0">
+        <header class="shop-header">
+          <h2 id="shop-title">Store</h2>
+        </header>
+
+        <section class="store-upgrades" aria-labelledby="available-upgrades-title">
+          <h3 class="store-section-title" id="available-upgrades-title" tabindex="-1"><button type="button" id="upgrade-expand" aria-controls="upgrade-tray" aria-expanded="false">Upgrades <span id="upgrade-count">(0)</span><span class="expand-arrow" aria-hidden="true">▾</span></button></h3>
+          <div class="upgrade-tray" id="upgrade-tray">
+            <p class="upgrade-empty" id="upgrade-empty">No upgrades available yet.</p>
+            <ul class="upgrade-grid" id="upgrade-grid" aria-label="Unlocked upgrades"></ul>
+
+          </div>
+        </section>
+
+        <section class="store-buildings" aria-labelledby="store-buildings-title">
+          <div class="building-section-header">
+            <h3 class="store-section-title" id="store-buildings-title">Buy</h3>
+            <div class="purchase-quantity" id="purchase-quantity" role="group" aria-label="Building purchase quantity">
+              <label><input type="radio" name="purchase-quantity" value="1" checked><span>1</span></label>
+              <label><input type="radio" name="purchase-quantity" value="10"><span>10</span></label>
+              <label><input type="radio" name="purchase-quantity" value="100"><span>100</span></label>
+            </div>
+          </div>
+          <div class="building-scroll" aria-label="Buildings for sale" tabindex="0">
+            <ul class="building-list" id="building-list" aria-label="Buildings for sale"></ul>
+            
+          </div>
+        </section>
+      </aside>
+    </main>
+
+
+  </div>
+  <div class="upgrade-purchase-flashes" id="upgrade-purchase-flashes" aria-hidden="true"></div>
+  <aside class="upgrade-info" id="upgrade-info" role="tooltip" hidden>
+    <div class="upgrade-info-heading">
+      <img id="upgrade-info-art" width="48" height="48" alt="">
+      <div>
+        <h4 id="upgrade-info-name"></h4><span id="upgrade-info-meta" class="upgrade-info-meta"></span>
+      </div>
+      <strong id="upgrade-info-cost" class="compact-upgrade-price"></strong>
+    </div>
+    <div class="compact-upgrade-effect" id="upgrade-info-effect"></div>
+    <p class="upgrade-info-description" id="upgrade-info-description"></p>
+    <div class="collection-requirement" id="upgrade-info-requirement"></div>
+    <p class="upgrade-info-status" id="upgrade-info-status"></p>
+    <div class="upgrade-info-actions" id="upgrade-info-actions" hidden>
+      <button type="button" class="buy-button" id="upgrade-info-buy"></button>
+      <button type="button" class="reset-button" id="upgrade-info-close">Close</button>
+    </div>
+  </aside>
+  <aside class="upgrade-info building-info" id="building-info" role="tooltip" hidden>
+    <div class="upgrade-info-heading building-summary-heading">
+      <span class="store-icon" aria-hidden="true"><span id="building-info-art"></span></span>
+      <div class="building-summary-title"><h4 id="building-info-name"></h4><span class="building-summary-owned">Owned: <span id="building-info-owned"></span></span></div>
+      <div class="building-summary-cost"><span id="building-info-price"></span><small id="building-info-lot" hidden></small></div>
+    </div>
+    <p class="upgrade-info-description" id="building-info-description"></p>
+    <ul class="building-summary-facts">
+      <li>Each produces <strong id="building-info-each"></strong> presents per second.</li>
+      <li>Together they produce <strong id="building-info-production"></strong> presents per second (<strong id="building-info-share"></strong> of total PPS).</li>
+      <li id="building-info-gain-row" hidden>Buying this lot adds <strong id="building-info-gain"></strong> presents per second.</li>
+    </ul>
+    <div id="building-info-extra" hidden>
+      <dl class="upgrade-info-facts"><dt>Upgrades</dt><dd id="building-info-upgrades"></dd><dt>Next milestone</dt><dd id="building-info-next"></dd></dl>
+      <p class="upgrade-info-status" id="building-info-status"></p>
+    </div>
+    <div class="upgrade-info-actions" id="building-info-actions" hidden>
+      <button type="button" class="reset-button" id="building-info-close">Close</button>
+    </div>
+  </aside>
+  <dialog class="victory-dialog" id="victory-dialog" aria-labelledby="victory-title" aria-describedby="victory-description victory-time">
+    <div class="victory-snow snowfall" aria-hidden="true"></div>
+    <span class="victory-gift sprite sprite-gift" aria-hidden="true"></span>
+    <h2 id="victory-title">CHRISTMAS IS SAVED!</h2>
+    <p id="victory-description">You've produced 2,400,000,000 presents and helped Santa save Christmas!</p>
+    <p class="victory-time" id="victory-time"></p>
+    <button class="victory-continue" id="continue-playing" type="button" autofocus>Continue Playing</button>
+  </dialog>
+  <noscript>This game needs JavaScript. Enable JavaScript in your browser to start wrapping presents.</noscript>
+  <script src="Tests/fixture-driver.js" defer></script>
+</body>
+</html>

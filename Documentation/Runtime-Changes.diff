@@ -1,0 +1,299 @@
+--- v1.7.0/demo.js
++++ v1.7.1/demo.js
+@@ -1,2 +1,2 @@
+ // Optional, isolated midgame demonstration; never seeded by normal startup.
+-(() => {if(location.search !== '?playtest=demo') return; const mode=location.pathname.toLowerCase().endsWith('before.html')?'before':'after'; const key='santas-workshop-v1.7.0-golden-presents-demo'; try {if(!localStorage.getItem(key)){localStorage.setItem(key,JSON.stringify({version:3,presents:24750000,lifetimePresents:32180000,lifetimeManualPresents:1200000,buildingCounts:{elf:32,station:20,candy:18,belt:12,toy:10,machine:8,magic:7,gingerbread:3,reindeer:1},purchasedUpgrades:['elf-training-academy','ribbon-mastery','oiled-gears','cozy-mittens','golden-ribbon-gloves','enchanted-mittens','cranberry-gloves','evergreen-gloves'],playtime:{elapsedMs:732000,partial:false}}));}}catch(e){}})();+(() => {if(location.search !== '?playtest=demo') return; const mode=location.pathname.toLowerCase().endsWith('before.html')?'before':'after'; const key='santas-workshop-v1.7.1-christmas-treats-demo'; try {if(!localStorage.getItem(key)){localStorage.setItem(key,JSON.stringify({version:3,presents:24750000,lifetimePresents:32180000,lifetimeManualPresents:1200000,buildingCounts:{elf:32,station:20,candy:18,belt:12,toy:10,machine:8,magic:7,gingerbread:3,reindeer:1},purchasedUpgrades:['elf-training-academy','ribbon-mastery','oiled-gears','cozy-mittens','golden-ribbon-gloves','enchanted-mittens','cranberry-gloves','evergreen-gloves'],playtime:{elapsedMs:732000,partial:false}}));}}catch(e){}})();--- v1.7.0/conveyor-motion.js
++++ v1.7.1/conveyor-motion.js
+@@ -6,7 +6,7 @@
+   const toggle = document.getElementById("conveyor-motion-toggle");
+   if (!track || !toggle) return;
+ 
+-  const preferenceKey = "santas-workshop-v1.7.0-conveyor-motion";
++  const preferenceKey = "santas-workshop-v1.7.1-conveyor-motion";
+   const frameWidth = 336;
+   const frameHeight = 260;
+   const framesPerSecond = 30;
+@@ -19,7 +19,7 @@
+ 
+   let preference = null;
+   try {
+-    for (const key of [preferenceKey, "santas-workshop-v1.6.10-conveyor-motion", "santas-workshop-ui-final-conveyor-motion", "santas-workshop-v1.6.7-conveyor-motion"]) {
++    for (const key of [preferenceKey, "santas-workshop-v1.7.0-conveyor-motion", "santas-workshop-v1.6.10-conveyor-motion", "santas-workshop-ui-final-conveyor-motion", "santas-workshop-v1.6.7-conveyor-motion"]) {
+       const saved = localStorage.getItem(key);
+       if (saved !== "on" && saved !== "off") continue;
+       preference = saved === "on";
+--- v1.7.0/atmosphere.js
++++ v1.7.1/atmosphere.js
+@@ -5,10 +5,10 @@
+   const auraToggle = document.getElementById('aura-toggle');
+   const showerToggle = document.getElementById('shower-toggle');
+   if (!panel || !shower || !auraToggle || !showerToggle) return;
+-  const key = 'santas-workshop-v1.7.0-atmosphere';
++  const key = 'santas-workshop-v1.7.1-atmosphere';
+   const prefs = {aura:true,shower:true};
+   try {
+-    for (const source of [key, 'santas-workshop-ui-atmosphere-v1']) {
++    for (const source of [key, 'santas-workshop-v1.7.0-atmosphere', 'santas-workshop-ui-atmosphere-v1']) {
+       const raw = localStorage.getItem(source); if (raw === null) continue;
+       let saved; try { saved = JSON.parse(raw); } catch { continue; }
+       if (!saved || typeof saved !== 'object' || Array.isArray(saved)) continue;
+--- v1.7.0/classic-ui.js
++++ v1.7.1/classic-ui.js
+@@ -55,10 +55,10 @@
+  star:["A little gold makes the night brighter.","The longest night has a thousand faces.","Delicately woven from starlight.","Every color of the winter sky.","A crown for the brightest light of all.","Somewhere, every Christmas begins with a little light."]
+ };
+ const gloveFlavors=["Warm hands, faster wrapping.","Every ribbon deserves a golden touch.","A little enchantment at your fingertips.","As festive as they are practical.","A touch of evergreen magic.","Even the coldest night cannot slow these hands.","The finest gloves in Santa's workshop.","Woven from the northern lights themselves."];
+-window.upgradeFlavor=u=>u.building?flavors[u.building.id]?.[u.tier-1]:gloveFlavors[clickingUpgrades.indexOf(u)];
++window.upgradeFlavor=u=>u.treat?u.flavor:u.building?flavors[u.building.id]?.[u.tier-1]:gloveFlavors[clickingUpgrades.indexOf(u)];
+ // Collection uses read-only buttons. It never calls a purchase handler.
+ const collectionRoot=document.getElementById('collection-groups'),collectedOnly=document.getElementById('collected-only');
+-const collectionGroups=[{name:'Clicking upgrades',items:clickingUpgrades},...buildings.map(b=>({name:b.name,building:b,items:b.upgrades}))].map(g=>{
++const collectionGroups=[{name:'Workshop upgrades',items:[...clickingUpgrades,...treatUpgrades].sort((a,b)=>a.cost-b.cost)},...buildings.map(b=>({name:b.name,building:b,items:b.upgrades}))].map(g=>{
+  const section=document.createElement('section');section.className='collection-group';
+  const heading=document.createElement('h3');heading.className='collection-group-heading';const label=document.createTextNode(g.name);heading.append(label);const total=document.createElement('span');heading.append(total);section.append(heading);
+  const list=document.createElement('div');list.className='collection-icons';section.append(list);collectionRoot.append(section);
+--- v1.7.0/index.html
++++ v1.7.1/index.html
+@@ -4,7 +4,7 @@
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta name="description" content="Wrap presents, hire elves, and grow a workshop that makes gifts every second. Help Santa make 2,400,000,000 presents for Christmas!">
+-  <title>Santa's Workshop: Save Christmas! — v1.7.0 Golden Presents Test</title>
++  <title>Santa's Workshop: Save Christmas! — v1.7.1 Christmas Treat Upgrades Test</title>
+   <link rel="icon" href="data:,">
+   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="classic.css">
+@@ -22,7 +22,7 @@
+     <div class="topline">
+       <span><span class="topline-star" aria-hidden="true">✦</span> NORTH POLE WORKSHOP</span>
+ <nav class="classic-nav" aria-label="Game views"><button data-view="workshop" aria-pressed="true">Workshop</button><button data-view="stats" aria-pressed="false">Stats</button><button data-view="options" aria-pressed="false">Options</button></nav>
+-      <span class="version-tag" id="version-tag">1.7.0 · GOLDEN PRESENTS TEST</span>
++      <span class="version-tag" id="version-tag">1.7.1 · CHRISTMAS TREATS TEST</span>
+     </div>
+ 
+     <main class="game-layout" aria-label="Christmas workshop game">
+@@ -98,7 +98,7 @@
+               <summary>Purchased Upgrades</summary>
+               <p class="upgrade-empty" id="purchased-empty">No upgrades purchased yet.</p>
+               <ul class="upgrade-grid purchased-grid" id="purchased-upgrade-grid" aria-label="Purchased upgrades"></ul>
+-            </details><section class="collection" aria-labelledby="collection-title"><header class="collection-header"><h2 id="collection-title">Upgrade collection</h2><strong id="collection-total">0 / 80</strong></header><label class="collection-filter"><input type="checkbox" id="collected-only"> Show collected only</label><div id="collection-groups"></div></section></section><section id="options-panel" class="secondary-view" hidden><h2>Options</h2>      <div class="audio-controls" role="group" aria-label="Game settings">
++            </details><section class="collection" aria-labelledby="collection-title"><header class="collection-header"><h2 id="collection-title">Upgrade collection</h2><strong id="collection-total">0 / 86</strong></header><label class="collection-filter"><input type="checkbox" id="collected-only"> Show collected only</label><div id="collection-groups"></div></section></section><section id="options-panel" class="secondary-view" hidden><h2>Options</h2>      <div class="audio-controls" role="group" aria-label="Game settings">
+         <button class="audio-toggle" id="effects-toggle" type="button" aria-label="Sound Effects" aria-pressed="true">Sound Effects: ON</button>
+         <button class="audio-toggle" id="music-toggle" type="button" aria-label="Music" aria-pressed="false">Music: OFF</button>
+         <button class="audio-toggle" id="conveyor-motion-toggle" type="button" aria-label="Conveyor animation" aria-pressed="true" hidden>Conveyor: ON</button>
+--- v1.7.0/classic.js
++++ v1.7.1/classic.js
+@@ -4,8 +4,8 @@
+ const BUILDING_PRICE_MULTIPLIER = 1.15;
+ // Copy compatible earlier progress into this version; never change the older slot.
+ const LEGACY_SAVE_KEY = "santas-workshop-v1.6.4-twelve-building-test";
+-const LEGACY_SAVE_KEYS = ["santas-workshop-v1.6.10-stability-usability", "santas-workshop-ui-final-after", LEGACY_SAVE_KEY];
+-const TEST_SAVE_KEY = "santas-workshop-v1.7.0-golden-presents";
++const LEGACY_SAVE_KEYS = ["santas-workshop-v1.7.0-golden-presents", "santas-workshop-v1.6.10-stability-usability", "santas-workshop-ui-final-after", LEGACY_SAVE_KEY];
++const TEST_SAVE_KEY = "santas-workshop-v1.7.1-christmas-treats";
+ const freshPlaytest = window.location.search === "?playtest=fresh";
+ const demoPlaytest = window.location.search === "?playtest=demo";
+ const SAVE_KEY = freshPlaytest ? `${TEST_SAVE_KEY}-fresh` : demoPlaytest ? `${TEST_SAVE_KEY}-demo` : TEST_SAVE_KEY;
+@@ -299,7 +299,65 @@
+   effect: "Add 1% of automatic presents per second to every manual click."
+ }));
+ const clickingUpgrades = [cozyMittens, goldenGloves, ...scalingGloves];
+-const upgrades = [...standardUpgrades, ...clickingUpgrades];
++// Treat bonuses are derived from owned IDs, never accumulated or stored separately.
++const treatUpgrades = [
++  {
++    "id": "treat-gingerbread-cookies",
++    "name": "Gingerbread Cookies",
++    "cost": 2500,
++    "power": 5,
++    "lifetimeRequired": 125,
++    "flavor": "A warm batch keeps every department in good spirits."
++  },
++  {
++    "id": "treat-candy-canes",
++    "name": "Candy Canes",
++    "cost": 20000,
++    "power": 5,
++    "lifetimeRequired": 1000,
++    "flavor": "A little peppermint puts a spring in every elf’s step."
++  },
++  {
++    "id": "treat-iced-sugar-cookies",
++    "name": "Iced Sugar Cookies",
++    "cost": 175000,
++    "power": 5,
++    "lifetimeRequired": 8750,
++    "flavor": "Snowflake icing, shared around the whole workshop."
++  },
++  {
++    "id": "treat-peppermint-bark",
++    "name": "Peppermint Bark",
++    "cost": 1500000,
++    "power": 5,
++    "lifetimeRequired": 75000,
++    "flavor": "A crisp little break for a very busy Christmas Eve."
++  },
++  {
++    "id": "treat-christmas-pudding",
++    "name": "Christmas Pudding",
++    "cost": 12500000,
++    "power": 5,
++    "lifetimeRequired": 625000,
++    "flavor": "A spoonful of tradition for everyone on the night shift."
++  },
++  {
++    "id": "treat-yule-log-cake",
++    "name": "Yule Log Cake",
++    "cost": 25000000,
++    "power": 10,
++    "lifetimeRequired": 1250000,
++    "flavor": "One festive slice, and the whole workshop glows a little brighter."
++  }
++].map(treat => ({
++  ...treat, treat: true, artwork: `art/upgrades/treats/${treat.id}.png`,
++  description: treat.flavor,
++  effect: `All departments produce ${treat.power}% more presents.`
++}));
++const upgrades = [...standardUpgrades, ...clickingUpgrades, ...treatUpgrades];
++function treatProductionMultiplier() {
++  return treatUpgrades.reduce((factor, upgrade) => hasUpgrade(upgrade) ? factor * (1 + upgrade.power / 100) : factor, 1);
++}
+ const hasUpgrade = upgrade => game.purchasedUpgrades.has(upgrade.id);
+ const upgradeArtwork = upgrade => upgrade.artwork ?? `art/upgrades/${upgrade.id}.png`;
+ 
+@@ -472,12 +530,12 @@
+       <img src="${artwork}" width="52" height="52" alt="">
+       ${upgrade.tier ? `<span class="tier-badge" aria-hidden="true">${upgrade.tier}/6</span>` : ""}
+       <span class="upgrade-label">${upgrade.name}</span>
+-      ${upgrade.building ? "" : '<span class="upgrade-click-gain"></span>'}
++      ${clickingUpgrades.includes(upgrade) ? '<span class="upgrade-click-gain"></span>' : ""}
+       <span class="upgrade-price" title="${formatPresents(upgrade.cost)} presents">${displayPresents(upgrade.cost)} presents</span>
+     </button>
+   `;
+   const button = card.querySelector("button");
+-  const gainLabel = upgrade.building ? null : card.querySelector(".upgrade-click-gain");
++  const gainLabel = clickingUpgrades.includes(upgrade) ? card.querySelector(".upgrade-click-gain") : null;
+   const entry = { upgrade, card, button, artwork, gainLabel, lastStatus: null, highlighted: false };
+   attachInfoTriggers(entry);
+   let pointerType;
+@@ -588,11 +646,15 @@
+ 
+ function recalculateProduction() {
+   let total = 0;
++  const treatMultiplier = treatProductionMultiplier();
+   for (const building of buildings) {
+     building.purchasedTiers = building.upgrades.filter(hasUpgrade).length;
+     building.effectiveProduction = building.production * 2 ** building.purchasedTiers;
+-    total += buildingOutput(building);
+-  }
++    // Sum the original exact department rates before the common multiplier.
++    total += building.owned * building.effectiveProduction;
++    building.effectiveProduction *= treatMultiplier;
++  }
++  total *= treatMultiplier;
+   unbuffedPresentsPerSecond = total;
+   const modifiers = goldenPresents.modifiers(Date.now());
+   for (const building of buildings) building.effectiveProduction *= modifiers.production;
+@@ -612,7 +674,7 @@
+ }
+ 
+ function clickGainFromPurchase(upgrade) {
+-  if (hasUpgrade(upgrade)) return 0;
++  if (hasUpgrade(upgrade) || !clickingUpgrades.includes(upgrade)) return 0;
+   if (upgrade.manualRequired !== undefined) {
+     const nextPower = (baseClickPower() + workshopClickBonus(game.presentsPerSecond, game.scalingGloves + 1)) * goldenPresents.modifiers(Date.now()).clicking;
+     return nextPower - game.presentsPerClick;
+@@ -820,6 +882,9 @@
+ // Count elapsed seconds so a delayed timer still pays every tick while open.
+ let lastProductionTick = null;
+ let productionTimer = null;
++// Keep the pre-purchase fraction of an unfinished tick at its old treat rate.
++// This is session-only: loading begins a new clock and earns nothing offline.
++let pendingTreatAdjustment = 0;
+ 
+ function startProduction() {
+   if (productionTimer !== null || game.presentsPerSecond === 0) return;
+@@ -833,6 +898,7 @@
+   clearInterval(productionTimer);
+   productionTimer = null;
+   lastProductionTick = null;
++  pendingTreatAdjustment = 0;
+ }
+ 
+ function collectProduction() {
+@@ -855,7 +921,9 @@
+   const seconds = goldenPresents.productionSeconds(lastProductionTick, through);
+   lastProductionTick = through;
+   goldenPresents.prune(through);
+-  earnPresents(seconds * unbuffedPresentsPerSecond);
++  const earned = seconds * unbuffedPresentsPerSecond + pendingTreatAdjustment;
++  pendingTreatAdjustment = 0;
++  earnPresents(earned);
+   render();
+   // A production tick may discover a spawn/expiry before its timeout runs.
+   // Checkpoint that transition immediately, rather than waiting for autosave.
+@@ -1012,9 +1080,14 @@
+   collectProduction();
+   if (getUpgradeStatus(upgrade) !== "available") return;
+ 
++  const previousPPS = unbuffedPresentsPerSecond;
+   game.presents = roundPresents(game.presents - upgrade.cost);
+   game.purchasedUpgrades.add(upgrade.id);
+   recalculateProduction();
++  if (upgrade.treat && lastProductionTick !== null) {
++    const oldSeconds = goldenPresents.productionSeconds(lastProductionTick, Date.now());
++    pendingTreatAdjustment += oldSeconds * (previousPPS - unbuffedPresentsPerSecond);
++  }
+   renderClickingTools(upgrade);
+   progressNeedsSaving = true;
+   ui.clickFeedback.textContent = `Bought ${upgrade.name}`;
+@@ -1143,8 +1216,9 @@
+   for (const upgrade of upgrades) {
+     if (savedUpgrades.has(upgrade.id) && isUpgradeUnlocked(upgrade)) game.purchasedUpgrades.add(upgrade.id);
+   }
+-  // Earlier versions have no feature state. Copy progress, never resurrect old rewards.
+-  if (!migrated) goldenPresents.load(save.goldenPresents, Date.now());
++  // v1.7.0 already has Golden Presents: retain its RNG and original deadlines.
++  // The engine safely initializes missing or invalid state from older versions.
++  goldenPresents.load(save.goldenPresents, Date.now());
+   if (migrated || save.version === 2) {
+     progressNeedsSaving = true;
+     writeProgress();
+@@ -1372,7 +1446,7 @@
+ 
+   upgradeInfo.artwork.src = artwork;
+   upgradeInfo.name.textContent = upgrade.name;
+-  document.getElementById("upgrade-info-meta").textContent = upgrade.building ? `Tier ${upgrade.tier}/6 · ${STANDARD_TIERS[upgrade.tier-1].finish}` : "Clicking upgrade";
++  document.getElementById("upgrade-info-meta").textContent = upgrade.building ? `Tier ${upgrade.tier}/6 · ${STANDARD_TIERS[upgrade.tier-1].finish}` : upgrade.treat ? "" : "Clicking upgrade";
+   upgradeInfo.description.textContent = window.upgradeFlavor?.(upgrade) || upgrade.description || "";
+   upgradeInfo.cost.textContent = `${displayPresents(upgrade.cost)}`;
+   upgradeInfo.cost.title = `${formatPresents(upgrade.cost)} presents`;
+@@ -1402,7 +1476,7 @@
+   }
+ 
+   const affordable = status === "available";
+-  if (!upgrade.building) {
++  if (clickingUpgrades.includes(upgrade)) {
+     let effect = upgrade.effect;
+     if (status !== "purchased") {
+       const gain = clickGainFromPurchase(upgrade);
+@@ -1622,7 +1696,7 @@
+ }
+ 
+ function readAudioSettings() {
+-  const keys = [AUDIO_KEY, "santas-workshop-v1.6.10-stability-usability-audio", "santas-workshop-ui-final-after-audio", `${LEGACY_SAVE_KEY}-audio`,
++  const keys = [AUDIO_KEY, "santas-workshop-v1.7.0-golden-presents-audio", "santas-workshop-v1.6.10-stability-usability-audio", "santas-workshop-ui-final-after-audio", `${LEGACY_SAVE_KEY}-audio`,
+     "santas-workshop-v1.6.2-staged-workshop-test-audio", "santas-workshop-audio"];
+   for (const key of keys) {
+     try {
+@@ -1739,8 +1813,8 @@
+   serviceGoldenPresents();
+ });
+ 
+-if (freshPlaytest) document.getElementById("version-tag").textContent = "1.7.0 · FRESH PLAYTEST";
+-if (demoPlaytest) document.getElementById("version-tag").textContent = "1.7.0 · DEMO";
++if (freshPlaytest) document.getElementById("version-tag").textContent = "1.7.1 · FRESH PLAYTEST";
++if (demoPlaytest) document.getElementById("version-tag").textContent = "1.7.1 · DEMO";
+ if (document.body?.append) goldenView = window.SantaGoldenPresents.mount({ onClaim: collectGoldenPresent, onLayout: serviceGoldenPresents });
+ loadProgress();
+ recalculateProduction();

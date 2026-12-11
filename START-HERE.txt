@@ -1,0 +1,19 @@
+SANTA’S WORKSHOP: SAVE CHRISTMAS! — v1.7.1 CHRISTMAS TREAT UPGRADES TEST
+
+1. Right-click the ZIP in Windows and choose Extract All.
+2. Open the extracted folder, then double-click index.html.
+3. Keep all files and subfolders together. No install or internet is required to play.
+
+QUICK REVIEW — NO COMPLETE PLAYTHROUGH NEEDED
+Open Tests/fixtures.html. Choose Early, Mid or Late and click Open scenario.
+Expand the existing Upgrades tray, hover an icon, and purchase a treat.
+Inspect bought treats in Stats > Upgrade collection. Each fixture saves separately.
+Restart this fixture resets only that selected test scene. Normal index.html has no cheats.
+
+VERSION SAFETY
+v1.7.0 files and saves are not edited. v1.7.1 uses its own save and settings keys.
+When the browser exposes the old save, v1.7.1 copies it, retaining Golden Present deadlines.
+Moving/extracting to a different path can change file:// storage access; see Known-Limitations.md.
+
+For sharing, send this complete ZIP. Personal browser saves are not included in it.
+Documentation/ contains the changelog, test results, simulation details and screenshots.

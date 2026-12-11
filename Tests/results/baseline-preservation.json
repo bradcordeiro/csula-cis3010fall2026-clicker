@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "originalAssetsByteIdentical": 178,
+  "stylesheetsAndGoldenEngineByteIdentical": true,
+  "originalZipSHA256": "6b9bd38327ea49fe6e6b1956bb729d10a15c9a882b4b2d0f3bc1fa71270c153d",
+  "modifiedRootFiles": [
+    "CHANGELOG.txt",
+    "TESTING.txt",
+    "demo.js",
+    "conveyor-motion.js",
+    "atmosphere.js",
+    "START-HERE.txt",
+    "classic-ui.js",
+    "index.html",
+    "classic.js"
+  ],
+  "newTreatIcons": 6
+}

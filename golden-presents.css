@@ -1,0 +1,24 @@
+/* A temporary collectible, using existing original artwork. No permanent panel. */
+.golden-present {
+  position: fixed; z-index: 50; width: 96px; height: 96px; padding: 10px;
+  border: 2px solid #ffe4a0; border-radius: 50%; cursor: pointer; touch-action: manipulation;
+  background: radial-gradient(circle, #fff4bcbb 0%, #dfaa3a55 52%, #5a351b22 74%);
+  box-shadow: 0 0 18px #f7c66088, inset 0 0 12px #fff2b855;
+  -webkit-tap-highlight-color: transparent;
+}
+.golden-present[hidden] { display: none; }
+.golden-present img { display: block; width: 100%; height: 100%; object-fit: contain; pointer-events: none;
+  filter: sepia(1) saturate(3.3) brightness(1.35) drop-shadow(0 2px 2px #33210b); }
+.golden-present:hover { box-shadow: 0 0 24px #ffe8a8bb, inset 0 0 15px #fff4d077; }
+.golden-present:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+#production-label[data-golden], #rate-label[data-golden] { color: #ffe3a0; }
+/* The baseline hides ordinary click-status text visually. Reveal that same
+   element briefly for a Golden Present message without moving the main gift. */
+#click-feedback[data-golden-feedback] {
+  position: absolute; left: 6%; top: calc(100% + 4px); width: 88%; height: auto;
+  max-width: none; margin: 0; padding: 5px 7px; box-sizing: border-box;
+  overflow: visible; clip-path: none; z-index: 3; pointer-events: none;
+  border-radius: 4px; background: #12291fe8; color: #ffe3a0;
+  font: 600 13px/1.35 system-ui, sans-serif; text-shadow: 0 1px 2px #08110c;
+}
+@media (max-width: 600px) { .golden-present { width: 80px; height: 80px; padding: 8px; } }

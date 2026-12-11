@@ -1,0 +1,16 @@
+/* Independent decorative layers. No interaction targets or economy changes. */
+#gift-shower {position:absolute;inset:0;overflow:hidden;z-index:-1;pointer-events:none;mask-image:linear-gradient(180deg,transparent 0%,transparent 13%,#000 26%,#000 88%,transparent 100%)}
+#gift-shower .gift-fall {position:absolute;top:0;height:100%;width:var(--size);left:var(--left);animation:gift-fall var(--duration) linear var(--delay) infinite;pointer-events:none}
+#gift-shower .gift-fall img {display:block;width:100%;height:auto;opacity:var(--opacity);filter:brightness(.91) saturate(.87);animation:gift-tumble var(--tumble) ease-in-out var(--delay) infinite alternate;pointer-events:none}
+@keyframes gift-fall {from{transform:translate3d(-12px,-9%,0)}to{transform:translate3d(14px,109%,0)}}
+@keyframes gift-tumble {from{transform:rotate(-22deg)}to{transform:rotate(24deg)}}
+.present-button::after {content:none;position:absolute;pointer-events:none;z-index:-1;inset:-12%;border-radius:50%;background:repeating-conic-gradient(from 0deg,transparent 0deg 12deg,#ffcf7460 22deg,transparent 35deg 45deg);mask-image:radial-gradient(circle,transparent 0%,#000 25%,#000 48%,transparent 72%);opacity:.6;animation:aura-spin 36s linear infinite}
+.clicker[data-aura=on] .present-button::after{content:"";opacity:var(--aura-opacity,.5)}
+@keyframes aura-spin{to{transform:rotate(360deg)}}
+.clicker[data-atmosphere-paused=true] #gift-shower .gift-fall,.clicker[data-atmosphere-paused=true] #gift-shower img,.clicker[data-atmosphere-paused=true] .present-button::after{animation-play-state:paused}
+.atmosphere-options{padding:12px 0;border-top:1px solid #8c744b88;margin-top:12px}
+.atmosphere-options h3{font:700 16px Georgia,serif;margin:0 0 8px;color:#f2dfb5}
+.atmosphere-options [role=group]{display:flex;flex-wrap:wrap;gap:7px}
+.atmosphere-options p{font-size:12px;color:#cfc7ac;line-height:1.5;margin:8px 0 0}
+/* The three optional decorative effects use their own saved controls.
+   Unrelated reduced-motion rules remain in style.css and classic.css. */

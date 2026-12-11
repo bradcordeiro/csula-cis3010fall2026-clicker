@@ -1,0 +1,445 @@
+/* Classic presentation prototype. All economy and original artwork remain in place. */
+[hidden]{display:none!important}
+.page-shell{grid-template-rows:auto minmax(0,1fr)}
+.topline{padding:5px 12px;min-height:36px;gap:10px;letter-spacing:.8px}
+.classic-nav{display:flex;gap:3px;margin-left:auto}
+.classic-nav button,.compare-link{font-size:12px;color:#fff0ce;background:transparent;border:1px solid #688577;padding:4px 9px;border-radius:3px;text-decoration:none;cursor:pointer}
+.classic-nav button[aria-pressed=true]{background:#325e48;border-color:#dcb873}
+.game-layout{grid-template-columns:minmax(260px,30%) minmax(0,1fr) 288px}
+.stats{display:flex;flex-direction:column;gap:0;padding:28px 15px 0;max-width:none}
+.stat-card,.stat-card:first-child{background:transparent;color:#fff8e8;border:0;box-shadow:none;padding:0;text-align:center}
+.stat-card:first-child{order:0;padding:3px 0 8px}
+.stat-card:first-child .stat-label{font-size:13px;text-transform:none;letter-spacing:.5px}
+.stat-card:nth-child(3){order:1}.stat-card:nth-child(2){order:2}
+.stat-card:not(:first-child){display:flex;align-items:baseline;justify-content:center;gap:6px;flex-direction:row-reverse}
+.stat-card:not(:first-child) .stat-label{color:#e6efde;font-size:13px;font-weight:500;letter-spacing:0}
+.click-total{font-size:16px;margin:0;line-height:1.5}
+.present-total{font-size:clamp(35px,4.2vw,62px);margin:4px 0;line-height:1.15}
+.present-station{padding:0;position:absolute;top:46%;left:50%;transform:translate(-50%,-35%);width:100%}
+.present-button{width:min(84%,400px)}
+#click-instructions,.click-feedback{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.game-header{padding:8px 12px 5px;background:#fff4df}
+.game-header h1{font-size:24px;letter-spacing:0;line-height:1.2}
+.game-header h1 span{display:inline;font-size:13px;margin:0 0 0 8px}
+.progress-card{margin:7px 8px;padding:5px 9px;border-radius:3px}
+.progress-card progress{height:5px;margin:4px 0 2px}
+.production-rows{margin:0 3px 8px;gap:3px}
+.production-row{border-radius:2px;box-shadow:none}
+.production-heading{padding:1px 6px}
+.department-icon{width:22px;flex-basis:22px}
+.department-name h2{font-size:14px}
+.shop{padding:0 5px 4px;background:#f7e8cc}
+.shop-header{margin:0;padding:5px 5px 6px;text-align:center;border-bottom:2px solid #c39b56;background:#f7e8cc}
+.shop-header h2{font-size:26px}
+.store-upgrades{padding:4px 2px;margin:0;border:0;border-radius:0;background:transparent;max-height:min(29%,180px)}
+.store-section-title{font-size:10px;letter-spacing:.6px;margin:0 0 3px}
+.upgrade-tray{margin:0;padding:2px;overflow-y:auto}
+.upgrade-grid:not(.purchased-grid){grid-template-columns:repeat(auto-fill,48px);gap:3px;justify-content:start}
+.upgrade-grid:not(.purchased-grid) .upgrade-icon{width:48px;height:48px;min-height:48px;padding:3px;border-radius:3px;display:grid;place-items:center}
+.upgrade-grid:not(.purchased-grid) .upgrade-icon img{width:40px;height:40px;flex:none}
+.upgrade-grid:not(.purchased-grid) :is(.upgrade-label,.upgrade-price,.upgrade-click-gain,.tier-badge){display:none}
+.upgrade-card[data-status=available] .upgrade-icon{box-shadow:0 0 0 1px #d7a749;background:#fff2c9;border:1px solid #b58738}
+.upgrade-card[data-status=unaffordable] .upgrade-icon{background:#b6ac98;border-color:#998c72}
+.building-section-header{margin:0;padding:3px 4px;background:#e7d3ae;border-block:1px solid #c9a46a;gap:2px}
+.purchase-quantity{gap:2px}.purchase-quantity span{min-height:23px;padding:2px 8px;border-radius:3px;font-size:11px}
+.building-scroll{padding:0;overflow-y:auto}.building-list{gap:1px}
+.building-card{height:56px;padding:0;border:1px solid #cbb98e;border-left:1px solid #cbb98e;border-radius:1px;position:relative;box-shadow:none;background:linear-gradient(110deg,#e4dac1,#f1e6d0);color:#273e32;transition:none}
+.building-card.is-affordable{background:linear-gradient(110deg,#fff6db,#ecedcf);border-color:#bea979;box-shadow:none}
+.building-card.is-affordable:hover{background:#fff9e8;border-color:#9b7738}
+.building-card.is-locked{background:#37453b;color:#eadfc5;border-color:#5c6650}
+.building-top{position:absolute;inset:0;display:block;pointer-events:none;z-index:2}
+.building-top .store-icon{position:absolute;width:51px;height:51px;left:2px;top:1px;border-radius:2px;background:transparent}
+.building-top h3{position:absolute;top:3px;left:58px;right:56px;font-family:Georgia,serif;font-size:17px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0}
+.building-top .building-rate{display:none}
+.building-owned{position:absolute;right:5px;top:2px;font:700 28px/1.2 Georgia,serif;color:#857d65;opacity:.9}
+.building-card>.buy-button{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;padding:24px 51px 1px 58px;display:flex;align-items:center;justify-content:flex-start;border:0;background:transparent;box-shadow:none;border-radius:0;color:#8c3c32;font-size:12px;text-align:left;white-space:nowrap;overflow:hidden}
+.building-card>.buy-button:not(:disabled){color:#20653d;cursor:pointer;background:transparent;box-shadow:none}
+.building-card>.buy-button:focus-visible{outline-offset:-2px}
+.building-card.is-locked>.buy-button{color:#f0d8b0;font-size:10px;padding-right:3px}
+.building-details{pointer-events:auto;position:absolute;right:4px;bottom:3px;width:19px;height:19px;min-height:0;font-size:12px;padding:0;background:transparent;border:0;opacity:.65;z-index:3}
+.tier-progress{position:absolute;z-index:2;pointer-events:none;right:27px;bottom:4px;padding:0;border:0;font-size:10px;color:#7e745e;margin:0}
+.tier-next,.tier-state{display:none!important}.tier-progress[data-state=available] .tier-count{color:#1e7245}
+.tier-count{font-weight:600}
+.secondary-view{padding:14px 18px;color:#233c31}.secondary-view h2{font:700 23px Georgia,serif;margin:0 0 15px}
+.secondary-view .active-buffs{max-width:none;background:#fff9eb;border:1px solid #d8bd86;border-radius:4px;padding:12px;margin:12px 0;color:#233c31}
+.secondary-view :is(.clicking-ledger dt,.clicking-ledger dd,.glove-milestone-heading,#glove-progress-count,#glove-offer,.active-buffs h2){color:#233c31}
+.secondary-view .audio-controls{margin:0;flex-wrap:wrap}.secondary-view .audio-toggle{background:#245a43;color:#fff7dd}.secondary-view .page-footer{margin-top:16px;padding:9px 0;background:none;display:flex;justify-content:space-between}
+.secondary-view .progress-details{display:grid;gap:6px;font-size:13px}.secondary-view .purchased-upgrades{padding:12px 0}
+@media(max-width:1100px){.game-layout{grid-template-columns:minmax(220px,35%) minmax(0,1fr)}.shop{padding:6px;grid-column:1/-1}.present-station{position:relative;top:auto;left:auto;transform:none;padding:12px 0}.building-list{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.store-upgrades{max-height:145px}}
+@media(max-width:760px){.game-layout{grid-template-columns:1fr}.clicker{min-height:390px}.stats{padding-top:16px}.present-button{width:min(78%,300px)}.topline{flex-wrap:wrap}.classic-nav{margin-left:0}.version-tag{display:none}.production-rows{margin-inline:3px}}
+
+/* Refinement: a quiet click zone, one-click store, detail on demand. */
+@media(min-width:1101px){
+ .game-layout{grid-template-columns:minmax(265px,29%) minmax(0,1fr) 302px}
+ .present-station{top:43%;transform:translate(-50%,-50%)}
+ .present-button{width:min(86%,400px,52vh)}
+ .stats{padding-top:24px}
+}
+.stat-card:first-child{padding:3px 0 2px}
+.stat-card:first-child .stat-label{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#f2dda8}
+.present-total{font-size:clamp(30px,3.5vw,58px);margin:4px 0 3px;font-variant-numeric:tabular-nums}
+.stat-card:not(:first-child) .stat-label{font-size:12px}
+.click-total{font-size:15px}
+.game-header{padding:6px 10px;background:#f4e6cd}
+.game-header h1{font-size:22px}
+.progress-card{margin:4px 6px;padding:4px 8px;background:transparent;border:0;box-shadow:none}
+.progress-heading h2{font-size:11px}
+.production-rows{gap:2px;margin:0 3px 5px}
+.production-heading{padding:1px 6px;background:#f4e7cf;color:#254534}
+.production-heading .production-totals{font-size:10px}
+.shop{padding:0 4px 4px;background:#e9dcc1}
+.shop-header{padding:6px 0;background:#193e32;border-bottom:2px solid #cda762}
+.shop-header h2{color:#fff4db;font-size:25px}
+.store-upgrades{padding:5px 2px 4px;max-height:136px;flex:none}
+.store-upgrades h3{display:flex;justify-content:space-between;align-items:center;margin:0 2px 3px}
+#upgrade-count{font-size:10px;font-weight:600;letter-spacing:0;text-transform:none}
+.upgrade-tray{max-height:106px;scrollbar-width:thin;padding:2px;scrollbar-color:#af976d #e9dcc1}
+.upgrade-grid:not(.purchased-grid){grid-template-columns:repeat(auto-fill,48px);gap:3px;justify-content:center}
+.upgrade-grid:not(.purchased-grid) .upgrade-icon{border-radius:3px;box-shadow:none;transition:background .12s,border-color .12s}
+.upgrade-card[data-status=available] .upgrade-icon{background:#fff3d0;border:1px solid #bc944b;box-shadow:none}
+.upgrade-card[data-status=available] .upgrade-icon:hover{background:#fff9e8;border-color:#2c7550;box-shadow:inset 0 0 0 1px #2c7550}
+.upgrade-card[data-status=unaffordable] .upgrade-icon{background:#c9bfad;border-color:#a99d88;opacity:.76}
+.building-section-header{padding:4px 6px;background:#203f32;color:#f5e8cf;border-block:1px solid #b99b63}
+.building-section-header .store-section-title{color:#f5e8cf;margin:0}
+.purchase-quantity span{min-width:36px;padding:3px 8px;min-height:25px}
+.building-list{gap:1px}
+.building-card{height:54px;background:#e1d6bd;border:0;border-bottom:1px solid #bfae8d;overflow:hidden}
+.building-card.is-affordable{background:linear-gradient(90deg,#f5e9d0,#f6eedc);border-color:#bfae8d}
+.building-card.is-affordable:hover{background:#fff8e4;box-shadow:inset 3px 0 #318254}
+.building-card.is-locked{background:#38493e}
+.building-top .store-icon{width:48px;height:48px;top:2px;left:3px}
+.building-top h3{left:57px;right:64px;top:4px;font-size:18px;line-height:1.12}
+.building-owned{right:8px;top:3px;color:#736e5d;font-size:28px;font-variant-numeric:tabular-nums}
+.building-card>.buy-button{padding:25px 51px 1px 57px;font-size:13px;font-weight:700}
+.building-card>.buy-button:not(:disabled){color:#216a41}
+.building-card>.buy-button:disabled{color:#963f37}
+.building-card.is-locked>.buy-button{color:#e9d8b8}
+.building-details{right:3px;bottom:2px;width:22px;height:22px;opacity:.75}
+.tier-progress{right:29px;bottom:9px;width:8px;height:8px;border-radius:50%;background:#c8bba1}
+.tier-count{display:none}
+.tier-progress[data-state=available]{background:#2d8655;box-shadow:0 0 0 2px #c5dfb7}
+.tier-progress[data-state=unaffordable]{background:#b98435}
+.tier-progress[data-state=completed]{background:transparent;border:1px solid #5a765b}
+.upgrade-info{background:#17372d;color:#fff2d8;border:1px solid #c2a061;border-radius:4px;padding:10px 12px;box-shadow:0 6px 15px #17170d50;font-size:12px;line-height:1.35}
+.upgrade-info-heading h4{color:#fff5df;font-size:17px}
+.upgrade-info-description{color:#e2d6bb;margin:5px 0 8px}
+.upgrade-info-description:empty{display:none}
+.upgrade-info-facts{border-color:#547062;gap:5px 10px}
+.upgrade-info-facts dt{color:#dfc58b}
+.upgrade-info-status{color:#b6e5bc}
+@media(max-width:1100px){.store-upgrades{max-height:136px}.present-station{padding:12px 0}.building-card{height:58px}}
+@media(max-width:760px){.game-layout{display:flex;flex-direction:column}.clicker{order:0;min-height:360px}.shop{order:1}.workshop{order:2}.present-total{font-size:clamp(30px,9vw,52px)}.present-button{width:min(75%,260px)}.building-list{grid-template-columns:1fr}.building-scroll{max-height:420px}.classic-nav{gap:3px}.topline{position:sticky;top:0;z-index:6}.workshop{scroll-margin-top:80px}}
+.upgrade-tray{max-height:103px;box-sizing:border-box}
+
+/* v1.6.9c: stable one-row Store, expandable overlay, grouped collection. */
+.store-upgrades{position:relative;z-index:7;overflow:visible;max-height:none;min-height:76px;flex:none;padding:3px 2px 4px}
+.store-upgrades h3{margin:0;display:block}
+#upgrade-expand{display:flex;align-items:center;gap:6px;width:100%;padding:3px 4px;border:0;background:transparent;color:#634a2c;font:700 12px/1.3 system-ui;text-align:left;cursor:pointer}
+#upgrade-expand #upgrade-count{margin-left:auto;color:#28634a;font-size:11px}
+.expand-arrow{font-size:13px;line-height:1;transition:transform .12s}
+#upgrade-expand[aria-expanded=true] .expand-arrow{transform:rotate(180deg)}
+.upgrade-tray{max-height:53px;min-height:53px;overflow:hidden;padding:2px;scrollbar-width:thin;margin:0;box-sizing:border-box}
+.store-upgrades.is-expanded .upgrade-tray{position:absolute;top:24px;left:0;right:0;background:#eee1c5;border:1px solid #b49660;box-shadow:0 5px 10px #20251e50;max-height:min(45vh,330px);min-height:53px;overflow:auto;padding:3px 1px 5px}
+.store-upgrades.is-expanded{min-height:76px}
+.store-upgrades:not(.is-expanded) .upgrade-card[data-overflow=true]{visibility:hidden}
+.upgrade-grid:not(.purchased-grid){grid-template-columns:repeat(auto-fill,48px);justify-content:center;gap:3px}
+.upgrade-empty{padding:6px 3px;margin:0}
+#upgrade-expand:focus-visible,.collection-icon:focus-visible{outline:2px solid #1d7146;outline-offset:1px}
+.collection{margin:20px 0 0;border-top:1px solid #d2ba88;padding-top:12px}
+.collection-header{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.collection-header h2{margin:0}.collection-header strong{color:#28634a;font-size:15px;white-space:nowrap}
+.collection-filter{display:flex;gap:6px;align-items:center;margin:8px 0 12px;color:#5d634f;font-size:12px;cursor:pointer}
+.collection-filter input{accent-color:#245a43}
+.collection-group{padding:7px 0;border-bottom:1px solid #e5d8bd}
+.collection-group-heading{display:flex;align-items:center;justify-content:space-between;margin:0 0 5px;font-size:13px;color:#2c4b39;font-weight:700}
+.collection-group-heading span{font:600 11px system-ui;color:#77694e}
+.collection-icons{display:flex;flex-wrap:wrap;gap:4px}
+.collection-icon{display:grid;place-items:center;width:42px;height:42px;border:1px solid #b6a67e;border-radius:3px;padding:3px;background:#fff3d3;cursor:pointer}
+.collection-icon img{width:34px;height:34px;object-fit:contain}
+.collection-icon[data-collected=false]{background:#ded7c5;cursor:default;border-color:#c7bca4}
+.collection-icon[data-collected=false] img{filter:brightness(0);opacity:.35}
+.collection-icon[data-collected=true]:hover{border-color:#28634a;background:#fff8e6}
+#stats-panel .active-buffs{border:0;border-top:1px solid #d2ba88;background:transparent;padding:10px 0 0;border-radius:0}
+#stats-panel .active-buffs h2{font:700 16px Georgia,serif;text-transform:none;letter-spacing:0;margin-bottom:8px}
+#stats-panel .progress-details{margin:0;line-height:1.5}
+.upgrade-info-description{font-style:italic;text-align:right;color:#e8d6ad;line-height:1.4}
+.upgrade-info-facts{border-top:1px solid #557366;padding-top:7px;grid-template-columns:auto minmax(0,1fr)}
+.upgrade-info-status{border-top:1px solid #557366;padding-top:6px}
+@media(max-width:760px){.store-upgrades.is-expanded .upgrade-tray{max-height:min(44dvh,300px)}.collection-icon{width:44px;height:44px}.store-upgrades{min-height:79px}}
+/* Reserve exactly the same space whether the overlay is open or closed. */
+.store-upgrades,.store-upgrades.is-expanded{box-sizing:border-box;height:80px;min-height:80px;max-height:80px;flex:0 0 80px}
+.upgrade-info-meta{display:block;font-size:10px;color:#d1c19d;margin-top:3px}
+
+/* v1.6.9d — compact building hover */
+.building-info{padding:10px 11px;background:#17372d;border-radius:3px;font-size:12px;line-height:1.35}
+.building-summary-heading{align-items:flex-start;gap:8px}
+.building-summary-heading .store-icon{width:40px;height:40px;flex:0 0 40px}
+.building-summary-title{flex:1;min-width:0}
+.building-summary-title h4{font-size:16px;line-height:1.1;overflow-wrap:normal}
+.building-summary-owned{display:inline-block;font-size:11px;color:#e7d5ad;margin-top:3px}
+.building-summary-cost{flex:0 1 auto;text-align:right;font-weight:700;max-width:45%;font-variant-numeric:tabular-nums}
+.building-summary-cost small{display:block;color:#ddc99f;font-weight:400;font-size:10px}
+.building-summary-cost [data-affordable=true]{color:#a4e7a3}
+.building-summary-cost [data-affordable=false]{color:#ffad9d}
+.building-info .upgrade-info-description{font-style:italic;text-align:right;font-size:12px;color:#ded0b0;margin:8px 0;padding:7px 0 0;border-top:1px solid #587064}
+.building-summary-facts{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.building-summary-facts li{background:#ffffff0b;border-radius:3px;padding:3px 6px 3px 13px;position:relative;line-height:1.35}
+.building-summary-facts li::before{content:'•';position:absolute;left:5px;color:#dfc58b}
+.building-summary-facts strong{color:#fff5df;font-weight:700}
+.building-info #building-info-extra{margin-top:8px}
+.building-info [hidden]{display:none!important}
+/* v1.6.9e — compact upgrade summaries, in-flow expansion and tactile Store. */
+.store-upgrades,.store-upgrades.is-expanded{height:auto;min-height:0;max-height:none;flex:0 0 auto;z-index:2}
+.store-upgrades.is-expanded .upgrade-tray{position:static;max-height:min(36vh,262px);min-height:53px;overflow:auto;background:transparent;border:0;box-shadow:none;padding:2px}
+.store-upgrades:not(.is-expanded) .upgrade-tray{height:53px;min-height:53px;max-height:53px}
+.store-upgrades:not(.is-expanded) .upgrade-card[data-overflow=true]{display:none}
+.store-upgrades.is-expanded .upgrade-card[data-overflow=true]:not([hidden]){display:list-item}
+.store-upgrades .upgrade-icon{background-image:linear-gradient(145deg,#fff8de45,transparent 50%,#90682c20),repeating-linear-gradient(0deg,#77522206 0 1px,transparent 1px 3px)!important;box-shadow:inset 0 1px #fff9e8,inset 0 -2px #8a652935!important}
+.building-card,.building-card.is-affordable{background-image:linear-gradient(110deg,#ffffff35,transparent 45%,#8c71451c),repeating-linear-gradient(0deg,#9577450b 0 1px,transparent 1px 4px);box-shadow:inset 0 1px #fff7df,inset 0 -2px #a38a5f42}
+.building-card.is-affordable{background-color:#f3e6c7}
+.building-card:not(.is-affordable):not(.is-locked){background-color:#dfd1b7}
+.building-card.is-affordable:hover{background-color:#fff7df;background-image:linear-gradient(110deg,#ffffff70,transparent);box-shadow:inset 3px 0 #318254,inset 0 -2px #b89d65}
+.building-card.is-affordable:active{box-shadow:inset 0 2px 5px #67552b70;background-color:#e9d6ad}
+.building-top .store-icon{width:50px;height:50px;top:1px;border:0;box-shadow:none}
+.building-card>.buy-button:not(:disabled){color:#176a36}
+.building-card>.buy-button:disabled{color:#9e302e}
+.building-card.is-locked{height:46px;background:#38483c;box-shadow:none}
+.building-card.is-locked .building-top .store-icon{width:40px;height:40px;left:7px}
+.building-card.is-locked>.buy-button{color:#ebcf9b;padding-top:21px}
+.tier-progress{width:6px;height:6px;right:10px;bottom:6px;box-shadow:none!important}
+@media(hover:hover) and (pointer:fine){.building-details:not(:focus-visible):not([aria-expanded=true]){opacity:0;pointer-events:none}.building-details:focus-visible,.building-details[aria-expanded=true]{opacity:1;right:3px;bottom:1px}.building-card>.buy-button{padding-right:20px}}
+@media(hover:none),(pointer:coarse){.tier-progress{right:30px}.building-details{opacity:1}}
+.production-heading{display:block;padding:2px 7px;background:#254336;border-bottom:1px solid #b99857}
+.production-heading .department-name h2{font:600 11px/1.2 system-ui;color:#f5e7c8;letter-spacing:.15px}
+.production-heading .department-icon,.production-heading .production-totals{display:none}
+.production-row{border-color:#a58c5c;border-radius:2px}
+#upgrade-info{padding:10px 11px;width:300px;line-height:1.35}
+#upgrade-info .upgrade-info-heading{align-items:flex-start;gap:7px}
+#upgrade-info .upgrade-info-heading img{width:39px;height:39px;flex:0 0 39px}
+#upgrade-info .upgrade-info-heading>div{min-width:0;flex:1}
+#upgrade-info .upgrade-info-heading h4{font-size:15px;line-height:1.15}
+.compact-upgrade-price{font:700 12px/1.3 system-ui;text-align:right;color:#ffad9d;max-width:43%;flex:0 1 auto}
+.compact-upgrade-price[data-affordable=true]{color:#a4e7a3}
+.compact-upgrade-price[data-purchased=true]{color:#dfc58b}
+.compact-upgrade-effect{margin-top:8px;border-top:1px solid #557366;padding-top:7px;font-weight:600;font-size:12px}
+#upgrade-info .upgrade-info-description{font-size:11px;margin:6px 0 0;color:#ded0b0}
+#upgrade-info:not(.collection-detail) .upgrade-info-meta,#upgrade-info:not(.collection-detail) .collection-requirement{display:none}
+.collection-requirement{font-size:11px;color:#d8c6a4;margin-top:6px}
+#upgrade-info .upgrade-info-status{font-size:11px;margin:6px 0 0}
+/* v1.6.9f — Store visual refinement. */
+.shop{padding:0 0 4px;background:#172b25;border-left:4px ridge #a47b42;scrollbar-color:#907044 #182c25}
+.shop-header{padding:6px 0 7px;background:radial-gradient(ellipse at 50% 0,#2f5247,#132a23 78%);border-bottom:5px ridge #9e7542}
+.shop-header h2{font:700 29px/1.05 Georgia,serif;color:#fff6dc;text-shadow:0 2px 2px #081610}
+.store-upgrades,.store-upgrades.is-expanded{padding:0 3px 3px;background:#211c17;border:0;border-bottom:4px ridge #997344;border-radius:0;margin:0}
+#upgrade-expand{padding:3px 4px;color:#e4c899;font:600 10px/1.2 system-ui;letter-spacing:.25px}
+#upgrade-expand #upgrade-count{color:#dcc494;font-size:10px;font-weight:500}
+.store-upgrades:has(#upgrade-empty:not([hidden])) .upgrade-tray{height:0;min-height:0;max-height:0;padding:0;overflow:hidden}
+.store-upgrades:has(#upgrade-empty:not([hidden])){padding-bottom:0;border-bottom:2px ridge #997344}
+.store-upgrades .upgrade-icon{border:2px solid #a77b3f!important;border-radius:0!important;background:#131c18!important;background-image:linear-gradient(140deg,#45392377,transparent 65%)!important;box-shadow:inset 0 0 0 1px #654721,0 1px 2px #080b08!important}
+.store-upgrades .upgrade-card[data-status=available] .upgrade-icon{border-color:#d2a654!important;background-color:#24382c!important}
+.store-upgrades .upgrade-card[data-status=available] .upgrade-icon:hover{background-color:#4b5739!important;border-color:#ffe0a0!important}
+.store-upgrades .upgrade-card[data-status=unaffordable] .upgrade-icon{opacity:.65;filter:saturate(.7)}
+.building-section-header{margin:0;padding:3px 6px;min-height:30px;flex-wrap:nowrap;background:linear-gradient(#283d32,#14251e);border-block:1px solid #a68148;gap:6px}
+.building-section-header .store-section-title{color:#ebdbb9;font:700 13px Georgia,serif;text-transform:none;letter-spacing:.2px}
+.purchase-quantity{gap:2px;flex:1;justify-content:flex-end}
+.purchase-quantity label{flex:0 1 49px}
+.purchase-quantity span{border:1px solid transparent;min-width:0;min-height:22px;padding:2px 5px;background:transparent;color:#b8bcb0;font:700 14px Georgia,serif;border-radius:1px}
+.purchase-quantity input:checked+span{background:#364b38;border-color:#9b8150;color:#fff3d3;text-shadow:0 1px #112119}
+.purchase-quantity input:hover+span{border-color:#c4a675;color:#fff3d3}
+.purchase-quantity input:focus-visible+span{outline-color:#eac87e}
+.building-scroll{padding:0;scrollbar-width:thin;scrollbar-color:#9b7d4e #1c2c24}
+.building-list{gap:0}
+.building-card,.building-card.is-affordable,.building-card:not(.is-affordable):not(.is-locked){height:60px;border:0;border-radius:0;border-bottom:3px ridge #7c6744;background-color:#46564c;background-image:radial-gradient(ellipse at 36% 15%,#98a28c44,transparent 75%),linear-gradient(165deg,#6e7c6c66 0%,transparent 36%,#152b2455 96%),repeating-linear-gradient(115deg,#c2b58c0a 0 2px,transparent 2px 12px);box-shadow:inset 0 1px #b9bda666,inset 0 -2px #17292066;color:#fff6dc}
+.building-card:not(.is-affordable):not(.is-locked){background-color:#35433e;background-image:linear-gradient(145deg,#929e9630,transparent 55%,#121d1b66);box-shadow:inset 0 1px #929e9633}
+.building-card.is-affordable:hover{background-color:#617361;background-image:radial-gradient(ellipse at 40% 30%,#b3cba54d,transparent 85%);box-shadow:inset 0 0 0 1px #cfb878,inset 0 -2px #192f2380}
+.building-card.is-affordable:active{background-color:#3b4a40;box-shadow:inset 0 3px 9px #101c17ba}
+.building-card .building-top .store-icon{left:1px;top:0;width:65px;height:57px;background:transparent;border-radius:0;box-shadow:none}
+.building-card .store-icon .sprite{background-size:contain;background-position:center bottom;filter:drop-shadow(0 1px 1px #101910);transition:none}
+.building-card:not(.is-affordable) .store-icon .sprite{filter:brightness(.70) saturate(.65) drop-shadow(0 1px 1px #101910)}
+.building-top h3{top:4px;left:68px;right:49px;color:#fff5df;font:700 20px/1.13 Georgia,serif;text-shadow:0 1px 2px #17251d;letter-spacing:-.45px}
+.building-card:not(.is-affordable):not(.is-locked) h3{color:#c7cfc6}
+.building-owned{right:5px;top:7px;font:700 33px/1.15 Georgia,serif;color:#c7cbbb80;text-shadow:none;opacity:1;max-width:46px;text-align:right}
+.building-card>.buy-button,.building-card>.buy-button:not(:disabled),.building-card>.buy-button:disabled{padding:24px 45px 1px 68px;font:700 13px/1.2 system-ui;color:#a4f1a5;background:transparent;text-shadow:0 1px 1px #15251a}
+.building-card>.buy-button:disabled{color:#ffaaa1}
+.building-card>.buy-button:focus-visible{outline:2px solid #f6d37e;outline-offset:-3px}
+.tier-progress{right:8px;bottom:5px;opacity:.8;background:#a8b29d66}
+.tier-progress[data-state=completed]{border-color:#8f9c8d;opacity:.4}
+.building-card.is-locked{height:60px;background:#273633;box-shadow:inset 0 1px #94a39536;color:#a6b0a9}
+.building-card.is-locked .building-top .store-icon{width:64px;height:57px;left:1px;background:none}
+.building-card.is-locked .store-icon .sprite{filter:brightness(0);opacity:.7}
+.building-card.is-locked .building-top h3{color:#bfc8c0}
+.building-card.is-locked>.buy-button{padding:24px 6px 1px 68px;color:#d8bfa0;font-size:10px}
+@media(hover:none),(pointer:coarse){.building-details{color:#fff1d3;background:#223d30;border:1px solid #8c784f;border-radius:2px}.tier-progress{right:29px}}
+@media(max-width:760px){.building-card .building-top h3{right:66px}.building-card>.buy-button{padding-right:60px}}
+.building-card .store-icon .sprite-elf{background-image:url("art/gothic/store-cutouts/elf-worker.png")}
+.building-card .store-icon .sprite-station{background-image:url("art/gothic/store-cutouts/wrapping-table.png")}
+.building-card .store-icon .sprite-candy{background-image:url("art/gothic/store-cutouts/candy-machine.png")}
+.building-card .store-icon .sprite-belt{background-image:url("art/gothic/store-cutouts/conveyor-belt.png")}
+.building-card .store-icon .sprite-toy{background-image:url("art/gothic/store-cutouts/toy-factory.png")}
+.building-card .store-icon .sprite-machine{background-image:url("art/gothic/store-cutouts/gift-machine.png")}
+.building-card .store-icon .sprite-magic{background-image:url("art/gothic/store-cutouts/magic-workshop.png")}
+.building-card .store-icon .sprite-gingerbread{background-image:url("art/gothic/store-cutouts/cookie-factory.png")}
+.building-card .store-icon .sprite-reindeer{background-image:url("art/gothic/store-cutouts/reindeer-stable.png")}
+.building-card .store-icon .sprite-sleigh{background-image:url("art/gothic/store-cutouts/santas-sleigh.png")}
+.building-card .store-icon .sprite-portal{background-image:url("art/gothic/store-cutouts/gift-portal.png")}
+.building-card .store-icon .sprite-star{background-image:url("art/gothic/store-cutouts/christmas-star.png")}
+/* Soft mottled stone rather than obvious stripe patterns. */
+.building-card.is-affordable{background-image:radial-gradient(ellipse at 20% 10%,#b8baa42a,transparent 55%),radial-gradient(ellipse at 83% 70%,#b7b69b22,transparent 60%),linear-gradient(165deg,#6e7c6c66 0%,transparent 36%,#152b2455 96%)}
+.building-owned{font-size:30px;max-width:50px;color:#c7cbbb9c}
+
+/* v1.6.9g — original textured surfaces and a small gift currency icon. */
+.shop-header{background:radial-gradient(ellipse at 50% 0,#305446,#142b25 85%);border-bottom:6px solid #76502d;border-image:url('art/gothic/store-ui/wood.png') 10 stretch;box-shadow:inset 0 -1px #b08d55}
+.store-upgrades,.store-upgrades.is-expanded{background:linear-gradient(#120e0b66,#120e0b88),url('art/gothic/store-ui/wood.png') center/320px 80px;border-bottom:4px solid #916b3e;box-shadow:inset 0 -1px #302018}
+.building-section-header{background:linear-gradient(#16261dc9,#13231ce8),url('art/gothic/store-ui/wood.png') center/320px 80px;border-block-color:#98784d}
+.building-card,.building-card.is-affordable{background-color:#536256;background-image:linear-gradient(180deg,#ffffff17 0%,transparent 18%,#12221b25 87%,#0e1d1550 100%),url('art/gothic/store-ui/stone.png');background-size:100% 100%,320px 80px;border-bottom:4px solid #745434;border-image:url('art/gothic/store-ui/wood.png') 7 stretch;box-shadow:inset 0 1px #c4c6af77,inset 0 -2px #18291f80}
+.building-card:nth-child(3n+2){background-position:0 0,40px -22px}.building-card:nth-child(3n){background-position:0 0,100px -9px}
+.building-card:not(.is-affordable):not(.is-locked),.building-card.is-locked{background-image:linear-gradient(#1a262133,#101a1955),url('art/gothic/store-ui/stone-locked.png');background-size:100% 100%,320px 80px;border-bottom:4px solid #59482f;border-image:url('art/gothic/store-ui/wood.png') 7 stretch}
+.building-card.is-affordable:hover{background-image:linear-gradient(#d5e8b42a,#96bd851a),url('art/gothic/store-ui/stone.png');box-shadow:inset 0 0 0 1px #d1b575,inset 0 -2px #192f2380}
+.building-card.is-affordable:active{background-image:linear-gradient(#0c191a66,#0c191a44),url('art/gothic/store-ui/stone.png');box-shadow:inset 0 3px 9px #101c17ba}
+.building-card .building-top .store-icon{width:70px;height:56px;left:0;top:0}
+.building-card .store-icon .sprite{background-position:center bottom;filter:drop-shadow(0 1px 1px #0b1712)}
+.building-top h3{left:73px;right:46px;top:4px;font-size:20px;letter-spacing:-.45px;text-shadow:0 1px 2px #101a14,0 0 2px #101a1440}
+.building-owned{top:6px;right:6px;color:#d2d4c19e;font-size:30px}
+.building-card>.buy-button,.building-card>.buy-button:not(:disabled),.building-card>.buy-button:disabled{padding-left:73px;padding-top:24px;padding-right:42px;gap:4px;color:#b1f5a6}
+.building-card>.buy-button:disabled{color:#ffaaa1}
+.building-card:not(.is-locked)>.buy-button::before,#building-info-price::before,#upgrade-info-cost::before{content:'';display:inline-block;flex:0 0 13px;width:13px;height:13px;background:url('art/gothic/store-ui/present.png') center/contain no-repeat;vertical-align:-2px;margin-right:1px}
+#building-info-price::before,#upgrade-info-cost::before{margin-right:4px}
+.building-card.is-locked>.buy-button{padding-left:73px;padding-right:5px;color:#e1c7a7}
+@media(hover:none),(pointer:coarse){.building-card>.buy-button{padding-right:48px}.building-top h3{right:54px}}
+@media(prefers-reduced-motion:reduce){.building-card{transition:none}}
+
+/* v1.6.9h — one cohesive evergreen, timber and antique-bronze interface.
+   Presentation only: preserve track geometry, sprites, purchase targets and game logic. */
+:root{--ui-wood:url('art/gothic/store-ui/wood.png');--ui-stone:url('art/gothic/store-ui/stone.png');--ui-dark-stone:url('art/gothic/store-ui/stone-locked.png');--ui-bronze:#a57d42;--ui-ivory:#fff1d5}
+.topline{background:linear-gradient(#112b24e8,#10251eea),var(--ui-wood) center/320px 80px;border-bottom:4px solid #8a6033;border-image:var(--ui-wood) 7 stretch;color:var(--ui-ivory);box-shadow:inset 0 -1px #b39156}
+.classic-nav button{font:700 13px/1.25 Georgia,serif;padding:4px 12px;border:1px solid #937044;border-radius:2px;color:#d9c8a7;background:linear-gradient(#152c24c9,#0a1d18e8),var(--ui-wood) center/320px 80px;box-shadow:inset 0 1px #c7a36d4d,0 1px 2px #07130e}
+.classic-nav button[aria-pressed=true]{background:linear-gradient(#61805b55,#203b28aa),var(--ui-stone) center/320px 80px;border-color:#d5b36e;color:#fff7df;box-shadow:inset 0 0 0 1px #594c2b}
+.classic-nav button:hover,.classic-nav button:focus-visible{border-color:#f4d58a;color:#fff7df}
+.clicker{border-right:6px solid #8a6033;border-image:var(--ui-wood) 7 stretch;box-shadow:inset -1px 0 #c09c5c}
+.workshop{background:#1b2f27;color:#efe1c4}
+.shop{border-left:6px solid #8a6033;border-image:var(--ui-wood) 7 stretch}
+.game-header{background:linear-gradient(#17362cd9,#10281fe8),var(--ui-wood) center/320px 80px;border-bottom:2px solid #a57d42;padding:7px 11px 6px}
+.game-header h1{color:#fff1d5;text-shadow:0 1px 2px #0b1a13}
+.game-header h1 span{color:#dfbc80}
+.progress-card{margin:0;padding:5px 11px 6px;background:linear-gradient(#2c4837,#21392c);border-bottom:1px solid #745534;border-radius:0}
+.progress-heading h2,#progress-percent{color:#e8d8b3}
+.progress-card progress{height:6px;background:#13261d;border:1px solid #86683c;border-radius:1px}
+.progress-card progress::-webkit-progress-bar{background:#13261d;border-radius:0}
+.progress-card progress::-webkit-progress-value{background:linear-gradient(90deg,#688f50,#b1c97d);border-radius:0}
+.progress-card progress::-moz-progress-bar{background:#91b86c;border-radius:0}
+.production-rows{margin:0;gap:0}
+.production-row{border:0;border-bottom:4px solid #825831;border-image:var(--ui-wood) 7 stretch;border-radius:0;box-shadow:inset 0 -1px #c6a163}
+.production-heading,.production-row.is-locked .production-heading{background:linear-gradient(#183128d9,#14271ee8),var(--ui-wood) center/320px 80px;border-bottom:1px solid #8c6b40;padding:2px 9px;box-shadow:inset 0 1px #c09c5c40}
+.production-heading .department-name h2{font:700 12px/1.1 Georgia,serif;color:#f0dfbd;text-shadow:0 1px #111b13}
+.production-purchase-glow{border-radius:0}
+/* Inset bronze frames retain the existing icon target dimensions. */
+.store-upgrades .upgrade-icon{border:2px solid #b0874c!important;background:#15251c!important;background-image:radial-gradient(ellipse at 45% 28%,#56634455,transparent 80%)!important;box-shadow:inset 0 0 0 1px #392513,inset 0 0 0 2px #a67d3c55,0 1px 2px #080d09!important}
+.store-upgrades .upgrade-card[data-status=available] .upgrade-icon{border-color:#e0b76c!important;background-color:#263d2b!important;box-shadow:inset 0 0 0 1px #4b361d,inset 0 0 0 2px #dcb46f55,0 0 3px #e1b45b44!important}
+.store-upgrades .upgrade-card[data-status=unaffordable] .upgrade-icon{opacity:1;filter:none;border-color:#796343!important;background:#15201c!important;box-shadow:inset 0 0 0 1px #33271a!important}
+.store-upgrades .upgrade-card[data-status=unaffordable] .upgrade-icon img{filter:brightness(.52) saturate(.65)}
+.store-upgrades .upgrade-icon:focus-visible{outline:2px solid #ffe3a0;outline-offset:-2px}
+.building-top h3{font-weight:700;text-shadow:0 1px 2px #111b15;letter-spacing:-.4px}
+.building-owned{color:#d5ddcaad;font-variant-numeric:tabular-nums}
+.building-card:not(.is-affordable) .building-owned{color:#a3aea38c}
+/* Compact tooltip layout unchanged, only the material and contrast change. */
+.upgrade-info,.building-info{background:linear-gradient(155deg,#112b24ee,#101f19f5),var(--ui-dark-stone) center/320px 80px;border:2px solid #ad854b;border-radius:2px;box-shadow:inset 0 0 0 1px #e3ba7040,0 5px 14px #08140db0;color:#f6ead2}
+.upgrade-info-heading h4{color:#fff4da;text-shadow:0 1px #101a14}
+.building-summary-facts li{background:#c7d5b413;border-radius:2px}
+.building-info .upgrade-info-description,.compact-upgrade-effect,.upgrade-info-facts,.upgrade-info-status{border-color:#9d804b70}
+.secondary-view{color:#efe1c4;background:linear-gradient(#173129ed,#1c3228f5),var(--ui-dark-stone) center/320px 80px;min-height:calc(100% - 45px)}
+.secondary-view h2,.secondary-view .collection-group-heading,.secondary-view .collection-header strong{color:#f2dfb5}
+.secondary-view :is(.clicking-ledger dt,.clicking-ledger dd,.glove-milestone-heading,#glove-progress-count,#glove-offer,.active-buffs h2){color:#e9dabc}
+.secondary-view .progress-details,.secondary-view .collection-filter,.secondary-view .collection-group-heading span,.secondary-view .page-footer{color:#cfc7ac}
+.secondary-view .collection,.secondary-view .collection-group,#stats-panel .active-buffs,.secondary-view .page-footer{border-color:#8c744b88}
+.secondary-view .collection-icon{border:2px solid #a68147;border-radius:2px;background:#273c2c;box-shadow:inset 0 0 0 1px #39291c}
+.secondary-view .collection-icon[data-collected=false]{background:#17271f;border-color:#675940}
+.secondary-view .collection-icon[data-collected=false] img{opacity:.7}
+.secondary-view .collection-icon[data-collected=true]:hover{background:#405840;border-color:#e5be72}
+.secondary-view .audio-toggle,.secondary-view .reset-button{border:1px solid #a5824b;border-radius:2px;background:linear-gradient(#31513d,#203729);color:#fff1d5}
+.secondary-view .audio-toggle[aria-pressed=false]{background:#172820;color:#c5c2ab}
+.secondary-view a{color:#f0d190}
+.clicker,.workshop,.shop,.building-scroll,.upgrade-tray{scrollbar-width:thin;scrollbar-color:#9e7844 #14241d}
+@media(max-width:1100px){.shop{border-left:0;border-top:4px solid #8a6033;border-image:var(--ui-wood) 7 stretch}}
+@media(max-width:760px){.clicker{border-right:0}.classic-nav button{padding:4px 9px}.workshop{border-top:4px solid #8a6033;border-image:var(--ui-wood) 7 stretch}}
+.secondary-view #lifetime-count{color:#fff1d5}
+
+/* v1.6.9i — quieter hierarchy. Reversible, presentation-only. */
+.stat-card:first-child{display:flex;flex-direction:column-reverse;align-items:stretch;gap:0;padding:0 0 5px}
+.stat-card:first-child .stat-label{font:600 15px/1.15 Georgia,serif;text-transform:lowercase;letter-spacing:.1px;color:#f4ecd7}
+.present-total{margin:0;line-height:1.05}
+.stat-card:not(:first-child){gap:4px}
+.stat-card:not(:first-child) .stat-label{font-size:12px;color:#d9e6d8}
+.click-total{font-size:14px;line-height:1.45}
+.present-button::before{opacity:.74}
+@media(min-width:1101px){
+ .stats{padding-top:29px}
+ .present-button{width:min(95%,440px,52vh)}
+ .present-station{top:max(40%,calc(145px + min(13.775vw,220px,26vh)));transform:translate(-50%,-50%)}
+}
+.game-header{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;padding:7px 11px 7px;border-bottom:2px solid #735b39}
+.game-header h1{font-size:21px;line-height:1.15;flex:0 0 auto;margin:0}
+.game-header h1 span{font-size:11px;margin-left:6px}
+.game-header .progress-card{flex:0 1 41%;min-width:180px;max-width:355px;padding:0;margin:0;background:none;border:0}
+.game-header .progress-heading h2{font-size:11px;font-weight:600}
+.game-header #progress-percent{font-size:11px}
+.game-header .progress-card progress{height:5px;margin:3px 0 0}
+@media(max-width:760px){.game-header{justify-content:space-between;flex-wrap:wrap;text-align:left}.game-header h1{font-size:19px}.game-header h1 span{display:none}.game-header .progress-card{min-width:130px;flex:1 1 130px}.stats{padding-top:19px}}
+.production-row{border-bottom-width:3px;box-shadow:none;border-image:none;border-bottom-color:#5e4a30}
+.production-heading,.production-row.is-locked .production-heading{padding:2px 8px;border-bottom-color:#5c4c32;box-shadow:none;background:linear-gradient(#1c3329ee,#182c24ee),var(--ui-wood) center/320px 80px}
+.production-heading .department-name h2{font:600 11px/1.1 Georgia,serif;color:#d9ceb4}
+/* Scenery filter affects only the backdrop, not the purchased machine sprites. */
+.production-row:not(.is-locked) .production-track{background-image:none;--scene-brightness:.85;--scene-saturation:.90}
+.production-row:not(.is-locked) .production-track::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(180deg,var(--scenery-dim) 65%,#10191c92),var(--department-tile);background-position:center,center bottom;background-repeat:no-repeat,repeat-x;background-size:100% 100%,auto 100%;filter:brightness(var(--scene-brightness)) saturate(var(--scene-saturation))}
+.building-card,.building-card.is-affordable{background-image:linear-gradient(#45564ac0,#35473bb8),var(--ui-stone);border-image:none;border-bottom:4px solid #604b34;box-shadow:inset 0 1px #bdc2af35,inset 0 -1px #17271e70}
+.building-card:not(.is-affordable):not(.is-locked),.building-card.is-locked{background-image:linear-gradient(#22322caa,#1c2c27b5),var(--ui-dark-stone);border-image:none;border-bottom-color:#51432f}
+.building-card.is-affordable:hover{background-image:linear-gradient(#637b58a0,#405e40a0),var(--ui-stone);box-shadow:inset 0 0 0 1px #bba474}
+.building-card.is-affordable:active{background-image:linear-gradient(#223b29bd,#213426c9),var(--ui-stone);box-shadow:inset 0 3px 8px #111e17a0}
+.building-card.is-affordable .store-icon .sprite{filter:brightness(.92) saturate(.90) drop-shadow(0 1px 1px #0b1712)}
+.building-card.is-affordable:hover .store-icon .sprite{filter:drop-shadow(0 1px 1px #0b1712)}
+.building-owned{font-size:33px;color:#c9cfbf90;top:5px;max-width:50px}
+.building-card:not(.is-affordable) .building-owned{color:#9ba79e8c}
+
+/* v1.6.10: focused usability fixes; no added gameplay or progress widgets. */
+.building-owned,.building-card:not(.is-affordable) .building-owned{
+ color:#e3e8d8;text-shadow:0 1px 2px #102019,0 0 3px #102019;
+}
+.building-card:not(.is-affordable) .building-owned{color:#cbd4ca}
+.purchase-quantity span{min-height:32px;min-width:40px;padding:5px 7px}
+.building-section-header{min-height:40px}
+.collection-icon[data-revealed=true][data-collected=false]{cursor:pointer;border-color:#9e895e}
+.collection-icon[data-revealed=true][data-collected=false] img{filter:brightness(.75) saturate(.85);opacity:1}
+.collection-icon[data-revealed=true]:hover{border-color:#d3b877}
+@media(hover:none),(pointer:coarse){
+ .purchase-quantity span{min-height:44px;min-width:44px}
+ .classic-nav button{min-height:40px}
+ .upgrade-info-actions button{min-height:44px}
+}
+/* At a normal tablet/laptop width keep the Store beside the workshop. */
+@media(min-width:961px) and (max-width:1100px){
+ .page-shell{height:100dvh;min-height:0}
+ .game-layout{grid-template-columns:minmax(208px,26%) minmax(0,1fr) 280px}
+ .clicker,.workshop,.shop{overflow-y:auto;min-height:0}
+ .shop{grid-column:auto;border-top:0;border-left:6px solid #8a6033;border-image:var(--ui-wood) 7 stretch;padding:0 0 4px}
+ .building-list{grid-template-columns:minmax(0,1fr)}
+ .building-scroll{max-height:none}
+ .present-station{position:absolute;top:48%;left:50%;transform:translate(-50%,-50%);padding:0}
+ .present-button{width:min(95%,320px,48vh)}
+ .stats{padding-top:24px}
+}
+@media(min-width:761px) and (max-width:960px){
+ .game-layout{grid-template-columns:minmax(0,1fr)}
+ .clicker{min-height:390px}
+ .shop{grid-column:1;grid-row:2}
+ .workshop{grid-column:1;grid-row:3}
+ .present-button{width:min(78%,300px)}
+ .building-list{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:960px){
+ .store-buildings{min-height:0}
+ .building-scroll{max-height:55dvh;overflow-y:auto}
+ .building-list{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){.expand-arrow{transition:none}}
+
+/* Decorative glow and particles must not create a horizontal click-column scrollbar. */
+.clicker{overflow-x:hidden}

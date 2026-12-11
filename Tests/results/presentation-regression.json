@@ -1,0 +1,5 @@
+{
+  "result": "PASS",
+  "assertions": 2042,
+  "scope": "Synthetic bounding rectangles and event callbacks for actual shipping renderer: 500 placements, stable hit target, keyboard/typing guards, duplicate event and no-space behavior. No browser rendering, touchscreen or visual accessibility verification."
+}

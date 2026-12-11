@@ -1,0 +1,86 @@
+[
+  {
+    "id": "treat-gingerbread-cookies",
+    "path": "art/upgrades/treats/treat-gingerbread-cookies.png",
+    "size": [
+      96,
+      96
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "24e7bae32da185eb793fb3aeabd917d33856174e3ac39037c9c84fc7c0301981"
+  },
+  {
+    "id": "treat-candy-canes",
+    "path": "art/upgrades/treats/treat-candy-canes.png",
+    "size": [
+      96,
+      96
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "2d80d62ed3b2bfdaa36d85e386da833b5f4d15b240dc84254dcc208eb924d65b"
+  },
+  {
+    "id": "treat-iced-sugar-cookies",
+    "path": "art/upgrades/treats/treat-iced-sugar-cookies.png",
+    "size": [
+      96,
+      96
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "fa51651917408b0f188084fbdb6af66a03922f3141a135eec4c28606ab0bc565"
+  },
+  {
+    "id": "treat-peppermint-bark",
+    "path": "art/upgrades/treats/treat-peppermint-bark.png",
+    "size": [
+      96,
+      96
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "4ff6bcb06817e2b642e3f2932343bdf677fa9ecdc9212414e921c79f147d2636"
+  },
+  {
+    "id": "treat-christmas-pudding",
+    "path": "art/upgrades/treats/treat-christmas-pudding.png",
+    "size": [
+      96,
+      96
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "d447e18136de876137d53f0d59cdd879b686c85a96bc84c0a99fee34ab7ba082"
+  },
+  {
+    "id": "treat-yule-log-cake",
+    "path": "art/upgrades/treats/treat-yule-log-cake.png",
+    "size": [
+      96,
+      96
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "e0aeb1422c6611fa5f1041e19788c1a41045d9e1ccacbd0a6f17cc5c68540036"
+  }
+]
